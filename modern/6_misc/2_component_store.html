@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Component Store — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="1_misc.html">Misc</a></li><li><a href="2_component_store.html" aria-current="page">Component Store</a></li><li><a href="3_data_importexport.html">Data Import/Export</a></li><li><a href="4_find_and_replace.html">Find And Replace</a></li><li><a href="5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Misc</span><span aria-hidden="true">/</span><span aria-current="page">Component Store</span></nav>
+    <p class="original-link"><a href="../../6_misc/2_component_store.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_misc_all_contents.html"> Misc </a>   &gt;   Component Store</p>
+
+<h2 id="componentstore" name="componentstore">Component Store</h2>
+<p>The <strong>F3 Components Store</strong> is where you get window and report objects when designing windows and reports.</p>
+<p>You can modify the existing classes and design objects in the <strong>F3 Component Store</strong>, or add your own objects and classes. You can even add your own class group/icon to show up in the <strong>Component Store</strong>'s first level toolbar.</p>
+<p>To modify the <strong>Component Store</strong> you need to get inside of it.</p>
+<ol>
+ <li>Double-click any window or report class in the <strong>F2 Browser</strong>.</li>
+ <li>Press <kbd>F3</kbd> to open the <strong>Component Store</strong>.</li>
+ <li>Right-click anywhere on the <strong>Component Store</strong> &gt; select <strong>Show Component Store in Browser</strong>.</li>
+ <li>Press <kbd>F2</kbd> to open the <strong>Browser</strong>.</li>
+ <li>Select the <code>Component Library</code> in the <strong>F2 Browser.</strong></li>
+</ol>
+<p>There are a number of different things you can do with the <code>Component Library</code>. Read the other topics in this section for further instructions.</p>
+<p>When you finish making your modifications to the <code>Component Library</code> click the <strong>Hide Comps.lbs</strong> button in the <strong>F2 Browser</strong>.</p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>When a new version of Omnis Studio is released, it's a bit of a hassle saving and moving your previous Component Store to the newer version. Be careful on how much time you invest into customizing the Component Store.</p>
+</aside>
+
+<h3 id="modifyingexistingcomponen" name="modifyingexistingcomponen">Modifying Existing Components</h3>
+<p>With the <code>Component Library</code> open in your <strong>F2 Browser</strong>:</p>
+<ol>
+ <li>Click on the <strong>Name</strong> column header a couple times until the <code>_Field Components</code> window class sorts to the top section of the list.</li>
+ <li>Double-click the <code>_Field Components</code> window class to open it up. You will see all the window field components which you can drag out of the <strong>Component Store</strong> onto your design window.</li>
+ <li>Click on any window object. Press <kbd>F6</kbd> to look at/change the object's properties.</li>
+</ol>
+<p>You can modify the object's properties to suit your preference. You can double-click on the object and modify it's <code>$event</code> method, add you own <code>$construct</code> method, etc.</p>
+<p>You can also duplicate a window object to create two flavours of the same object. The objects are listed in the <strong>Component Store</strong> in field order, so you should renumber the duplicate component to be next in order to the one you duplicated. That way they'll show up next to each other in the <strong>Component Store</strong>.</p>
+<p>The duplicate object will have the same tooltip name in the <strong>Component Store</strong>, that is the type of object which it is, so you can only tell them apart by their order in the <strong>Component Store</strong>.</p>
+<p>To test what you've done.</p>
+<ol>
+ <li>Close the <code>_Field Components</code> window class</li>
+ <li>Click the <strong>Hide Comps.lbs</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Open any window in design mode.</li>
+ <li>Press <kbd>F3</kbd> to open the <strong>Component Store</strong>.</li>
+ <li>Drag and drop the object you modified and confirm that the changes you made now show up in the object you just dragged from the <strong>Component Store</strong>.</li>
+</ol>
+<p>Congratulations you just modified the <strong>Component Store</strong> to your own preferences! You can do the same thing for <code>_Report Components</code>, etc.</p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>When a new version of Omnis Studio is released, it's a hassle saving and moving your previous <strong>Component Store</strong> objects to the newer version. Be careful on how much time you invest into modifying <em>existing</em> objects in the <code>Component Library</code>. I recommend that you add your own components to a separate class. That way you can quickly copy and paste them into a newer version of Omnis Studio when it is released. Uniquely name or describe your classes so they'll sort together in the list.</p>
+</aside>
+
+<h3 id="addingyourownclasses" name="addingyourownclasses">Adding your own Classes</h3>
+<p>With the <code>Component Library</code> open in the <strong>F2 Browser</strong>:</p>
+<ol>
+ <li>Drag and drop any class from your own library onto the <code>Component Library</code>.</li>
+ <li>Press <kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Optionally you can set the <code>$iconcomponent</code> property for your class to some unique icon.</li>
+ <li>Right-click on the class, select <strong>Component Store Type...</strong>, set to <strong>Template</strong>.</li>
+</ol>
+<p>To test what you've done.</p>
+<ol>
+ <li>Click the <strong>Hide Comps.lbs</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Select a library and then click the <strong>Class Wizard</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Click the respective class which you added as a template to the <code>Component Library</code>.</li>
+ <li>Click the <strong>Templates</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Select the template class which you added, enter the class name near the bottom of the <strong>F2 Browser</strong> and click the <strong>Create</strong> button. A copy of the template class will be added to the selected library.</li>
+</ol>
+
+<h3 id="addingyourowndesignobject" name="addingyourowndesignobject">Adding your own Design Objects</h3>
+<p>To add your own <em>Design objects</em> (window or report objects) to the <strong>Component Library</strong>.</p>
+<p>With the <code>Component Library</code> open in the <strong>F2 Browser</strong>:</p>
+<ol>
+ <li>Drag and drop any window class from your own library onto the <code>Component Library</code>, or create a new one in the <code>Component Library</code> and add some window objects to it. A quick way to create your own design components is to right-click on <code>_Field Components</code> in the <code>Components Library</code> and &gt; select <strong>Duplicate</strong>.</li>
+ <li>Press <kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Set the <code>$name</code> property. The name you assign will be the tooltip in the <strong>Component Store</strong>.</li>
+ <li>Set the <code>$iconcomponent</code> property for the window class to some unique icon. It will be the icon that shows up in the Component Store's window objects toolbar.</li>
+ <li>Right-click on the class, select <strong>Component Store Type...</strong>, set to <strong>Design objects</strong>.</li>
+ <li>Set the properties on any of the window objects inside the window class.</li>
+</ol>
+<p>To test what you've done.</p>
+<ol>
+ <li>Click the <strong>Hide Comps.lbs</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Open any window in design mode.</li>
+ <li>Press <kbd>F3</kbd> to open the <strong>Component Store</strong>. Your icon/name class should be in the <strong>Component Store</strong>'s toolbar. When you click on it, your design objects should be displayed in the <strong>Component Store</strong>.</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>I recommend adding your own design objects vs. modifying existing components. When a newer version of Omnis Studio is released, you simply copy and paste your own field components classes from the <code>Component Library</code> in the older version to the <code>Component Library</code> in the newer version. Doing this is a lot easier than hunting through the <code>_Field Components</code> and <code>_Report Components</code> classes and copy/pasting the individual objects from the older version to the newer version.</p>
+</aside>
+
+<h3 id="addingyourowngroup" name="addingyourowngroup">Adding your own Group</h3>
+<p>You can add your own <em>Group</em> to the <strong>Component Store</strong>, so that it will show up with it's own icon in the <strong>Component Store</strong>'s main toolbar.</p>
+<p>With the <code>Component Library</code> open in your <strong>F2 Browser</strong>:</p>
+<ol>
+ <li>Add/create a new class in the <code>Component Library</code>. (any class will work)</li>
+ <li>Right-click on the new class &gt; select <strong>Template</strong>.</li>
+ <li><kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Select <code>$componenticon</code> and select any icon by clicking on the droplist arrow.</li>
+ <li>Set the <code>$desc</code> property to something like, <kbd>My Group/1715~</kbd>. The word(s) preceeding the <code>/</code> (backslash) will be the group name, the number between the <code>/</code> and <code>~</code> is the iconid of the icon which will be displayed in the <strong>Component Store</strong> toolbar.</li>
+ <li>Add/create additional classes (must be of the same class type) to include in your group. Set their <code>$desc</code> property to <kbd>My Group/1715~</kbd></li>
+</ol>
+<p>To test what you've done.</p>
+<ol>
+ <li>Click the <strong>Hide Comps.lbs</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Open any window in design mode.</li>
+ <li>By Omnis Studio magic the <strong>My Group</strong> icon 1715 appears at the end of the <strong>Component Store</strong> toolbar.</li>
+ <li>Click on the <strong>My Group</strong> icon in the toolbar. Your classes should show up in the <strong>Component Store</strong> with their own icons and tooltip names.</li>
+</ol>
+
+<h3 id="supercomponents" name="supercomponents">Super Components</h3>
+<p>If you are using multiple libraries and storing your superclasses in the main library, you will have discovered that creating subclasses of your superclasses in the other libraries is a bit of a pain.</p>
+<p>You right-click on the superclass and select <strong>Create subclass</strong>, and then name it. But then have to drag the subclass to the destination library, change the <code>$superclass</code> property to include the source library name, and then go back to the source library and delete the extra copy.</p>
+<p><em>Supercomponents</em> solves the problem and makes it really easy to create subclasses in any library! All you do is set the <code>$issupercomponent</code> property of the superclass to <code>kTrue</code>.</p>
+<p>After you have set the <code>$issupercomponent</code> property to <code>kTrue</code>, you can create a subclass of your supercomponent in any library as follows:</p>
+<ol>
+ <li>Select the target library or folder for the subclass in the <strong>F2 Browser</strong>.</li>
+ <li>Click the <strong>Class Wizard</strong> button.</li>
+ <li>Click the type of class you wish to create.</li>
+ <li>Click the <strong>Subclasses</strong> button. Omnis Studio will display all of the supercompoent classes it finds in the open libraries.</li>
+ <li>Select a supercomponent, enter the subclass class name, and click the <strong>Create</strong> button.<br>
+<br>
+Omnis Studio creates a subclass of the supercomponent you selected in the target library or folder you selected. Easy, eh?!</li>
+</ol>
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="1_misc.html"><span>Previous</span><strong>Misc</strong></a><a class="pager-next" href="3_data_importexport.html"><span>Next</span><strong>Data Import/Export</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#componentstore">Component Store</a></li><li class="outline-level-3"><a href="#modifyingexistingcomponen">Modifying Existing Components</a></li><li class="outline-level-3"><a href="#addingyourownclasses">Adding your own Classes</a></li><li class="outline-level-3"><a href="#addingyourowndesignobject">Adding your own Design Objects</a></li><li class="outline-level-3"><a href="#addingyourowngroup">Adding your own Group</a></li><li class="outline-level-3"><a href="#supercomponents">Super Components</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Versions — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="0_about_all_contents.html">About (All Contents)</a></li><li><a href="1_about_studio_tips.html">About StudioTips</a></li><li><a href="2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="5_books.html">Books</a></li><li><a href="6_omnis_organization.html">Omnis Organizations</a></li><li><a href="7_versions.html" aria-current="page">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>About</span><span aria-hidden="true">/</span><span aria-current="page">Versions</span></nav>
+    <p class="original-link"><a href="../../1_about/7_versions.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_about_all_contents.html"> About </a>   &gt;   Versions</p>
+
+<h2 id="versions" name="versions">Versions</h2>
+This section describes the changes, fixes, and enhancements that are include with each new release of StudioTips and the StudioTips.
+
+<h3 id="version20080319" name="version20080319">Version 2008-03-19</h3>
+<p>The following is a summary of the key updates included with this version of StudioTips.</p>
+<ol>
+ <li><strong>Search StudioTips</strong> - The search function in StudioTips has been overhauled and enhanced. Enhancements include:</li><ul>
+ <li>StudioTips now <strong>searches all groups</strong>, not just the currently selected group. </li>
+ <li><strong>Fast Searches!</strong> The first time you run a search the StudioTips contents are cached. Subsequent searches are lightning fast.</li>
+ <li><strong>Case-insensitive searches</strong> are now standard.</li>
+ <li><strong>Multiple word or phrase searches</strong> are supported by separating words or phrases with the &amp; character.</li>
+</ul>	<li><strong>Unicode Version of OMST</strong> - StudioTips has been updated to work with the unicode version of Omnis Studio. A separate unicode ready release is now available for download. The only difference in the unicode version is that the libraries have been opened with the unicode version of Omnis Studio and converted to unicode. If you are switching back and forth between unicode and non-unicode you will want to have separate unicode and non-unicode versions of StudioTips on your computer.</li>
+ <li><strong>Unicode Tips</strong> - A section on unicode has been added. All the gotchas that I ran into when debugging StudioTips for the unicode version of Omnis Studio are listed in this new section.</li>
+ <li><strong>Screen Coordinates</strong> - A screen coordinates demo and a set of classes are included with this release. This was a lot of work! If you need to position a window over a field in another window, or if you need to know the screen size including extra monitors on the Mac platform, this information and these new classes are worth twice the price of StudioTips!</li>
+ <li><strong>Platform Folder Paths</strong> - A new object, <code>oPaths_PlatformFolder</code>, is included with this release of StudioTips. You can find it in the <code>tipsBase</code> library. The object returns the path to various standard folders on the current platform. e.g. <span>Desktop</span>, <span>My Documents</span> or <span>Documents</span>, <span>Program Files</span> or <span>Applications</span>, <span>Temp</span> files, User <span>Preferences</span>, etc. The object handles <code>Register DLL</code> differences between the unicode and non-unicode versions of Omnis Studio. Feel free to copy this object to your own applications.</li>
+ <li><strong>FTP</strong> - A section on the Omnis FTP commands has been added. It includes sample code, a demo, and explanation of the new <code>oFTP</code> object class which is available for free to StudioTips members.</li>
+ <li><strong>TCP</strong> - A section on the Omnis TCP commands has been added. Tips, sample code, and demos are include for: <code>TCPName2Addr</code>, <code>TCPPing</code>, and getting <code>whois</code> domain name information. (code snip thanks to Rainer Greim)</li>
+</ol>
+
+<h3 id="version20080319details" name="version20080319details">Version 2008-03-19 Details</h3>
+<p></p><h4 id="tipsbase-modifications">tipsBase - Modifications</h4><p></p>
+<p><code>oFTP/$#About</code> <span>(2008-03-19 Doug K.)</span><br>
+Review all methods and use the local 'logError' method for reporting errors to remove 'errhndlr' dependency. Review all methods and remove early exits.</p>
+<p><code>oFTP/$:FilesList_longformat</code> <span>(2008-03-19 Doug K.)</span><br>
+Removed early exits. Use local 'logError' method for reporting errors to remove 'errhndlr' dependency.</p>
+<p><code>oFTP/$:FilesList_shortformat</code> <span>(2008-03-19 Doug K.)</span><br>
+Removed early exits. Use local 'logError' method for reporting errors.</p>
+<p><code>oFTP/$:PingTimeout</code> <span>(2008-02-06 Doug K.)</span><br>
+Added ping timeout property which can be assigned. Default 15 seconds. If set to zero the pinging the server will be skipped.</p>
+<p><code>oFTP/$:PingTimeout.$assign</code> <span>(2008-02-05 Doug K.)</span><br>
+Added method to allow developers to assign the $:PingTimeout value. If timeout is set to zero then this object skips pinging the server.</p>
+<p><code>oFTP/$connect</code> <span>(2008-03-19 Doug K.)</span><br>
+Use local 'logError' method for reporting errors to remove 'errhndlr' dependency.</p>
+<p><code>oFTP/$initialize</code> <span>(2008-02-06 Doug K.)</span><br>
+Corrected the method description. Remove the sentence that said this method opens a connection with the FTP server as that is no longer true.</p>
+<p><code>oFTP/$initialize</code> <span>(2008-02-06 Doug K.)</span><br>
+Added parameter pPingTimeoutSeconds_opt which can be used to set this object's $:PingTimeout property via the $initialize method.</p>
+<p><code>oFTP/$initialize</code> <span>(2008-03-19 Doug K.)</span><br>
+Added ivar ibInitOK and set it at the end of the initialize method.</p>
+<p><code>oFTP/$pingServer</code> <span>(2008-02-06 Doug K.)</span><br>
+Use the $:PingTimeout value to ping the server. If timeout is zero ping is skipped and zero returned.</p>
+<p><code>oFTP/logError</code> <span>(2008-03-19 Doug K.)</span><br>
+Added local 'logError' and $:ErrorText error handling methods so that this object can be shared independent of tvar 'errhndlr'.</p>
+<p><code>oObjectClassErrorHandlerMethods/$#About</code> <span>(2008-03-19 Doug K.)</span><br>
+Added an error handler template methods object class. The methods can be copied to objects which can operate independent of oErrorHandler and 'errhndlr'.</p>
+<p><code>oPaths_PlatformFolders/$:OmnisStudioFolder</code> <span>(2008-01-02 Doug K.)</span><br>
+Use sys(215), if available, rather than sys(115) to indicate the Omnis Studio executable directory. This ensures that on Vista that we will be in the real 'Program Files' directory for the Omnis Studio executable parent folder.</p>
+<p><code>oPaths_studiotips/$:LogFilesFolderPath</code> <span>(2008-03-05 Doug K.)</span><br>
+Call the new $:PathUserAppPreferenceFolder method. Put the log folder inside that folder.</p>
+<p><code>oPaths_studiotips/$:PathApplicationsFolder</code> <span>(2008-01-02 Doug K.)</span><br>
+Added method which returns the path to the 'Program Files' or 'Applications' directory, based on the operating system.</p>
+<p><code>oPaths_studiotips/$:PathApplicationsFolder</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathOmnisStudioFolder</code> <span>(2008-01-02 Doug K.)</span><br>
+Use sys(215), if available, rather than sys(115) to indicate the Omnis Studio executable directory. This ensures that on Vista that we will be in the real 'Program Files' directory for the Omnis Studio executable parent folder.</p>
+<p><code>oPaths_studiotips/$:PathOmnisStudioFolder</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathProgramFilesFolder</code> <span>(2008-01-02 Doug K.)</span><br>
+Added method which returns the path to the 'Program Files' or 'Applications' directory, based on the operating system.</p>
+<p><code>oPaths_studiotips/$:PathProgramFilesFolder</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathTempFilesFolder</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathUserAppPreferencesFolder</code> <span>(2008-01-10 Doug K.)</span><br>
+Added $:UserAppPreferencesFolder method which returns the path to an 'AppName' folder located inside the $:UserOmnisPreferences folder.</p>
+<p><code>oPaths_studiotips/$:PathUserDesktop</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathUserDocuments</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathUserHome</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathUserOmnisPreferencesFolder</code> <span>(2008-01-10 Doug K.)</span><br>
+Added $:UserOmnisPreferencesFolder method which returns the path to an 'Omnis' folder located inside the user preferences folder.</p>
+<p><code>oPaths_studiotips/$:PathUserPreferencesFolder</code> <span>(2008-01-10 Doug K.)</span><br>
+Added $:UserAppPreferencesFolder method which replaces this method. Redefined this method to return the path to the base user preferences folder.</p>
+<p><code>oPaths_studiotips/$:PathUserPreferencesFolder</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/retEnclosedFolderPath</code> <span>(2008-03-17 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oSearchTips/$#About</code> <span>(2008-03-19 Doug K.)</span><br>
+Created an object that specializes in searching StudioTips. Enhancement is to search ALL of the groups, not just the current group.</p>
+<p><code>oSearchTips/$searchTips</code> <span>(2008-03-19 Doug K.)</span><br>
+Modified the search method to copy the groups list and all methods list to class variables and compare them the each time this method is called. Speeds second and more searches.</p>
+<p><code>oStartupTaskVarsTool/$_pingVar</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initializeOnStartup</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_app_prefs</code> <span>(2008-03-05 Doug K.)</span><br>
+Call the new $:PathUserAppPreferencesFolder oPaths method. Removed early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_app_prefs</code> <span>(2008-03-05 Doug K.)</span><br>
+Add exception for unicode. Unicode must have a different df1 data file.</p>
+<p><code>oStartupTaskVarsTool/$initialize_cn</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_codedoctools</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_errlog</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_fn</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_icns</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_local_prefs</code> <span>(2008-03-05 Doug K.)</span><br>
+Call the new $:PathUserAppPreferencesFolder oPaths method. Removed early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_local_prefs</code> <span>(2008-03-05 Doug K.)</span><br>
+Add exception for unicode. Unicode must have a different df1 data file.</p>
+<p><code>oStartupTaskVarsTool/$initialize_pths</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p></p><h4 id="studiotips-crossplatform-modifications">StudioTips - Crossplatform - Modifications</h4><p></p>
+<p><code>@00 About ;; Crossplatform/@50 Carriage Returns and Line Feeds</code> <span>(2007-12-18 Doug K.)</span><br>
+Added crossplatform tips on carriage returns and line feeds.</p>
+<p><code>@00 About ;; Crossplatform/@50 Carriage Returns and Line Feeds</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and sample code for using replaceall() to convert all text files to just kCr new line for consistent processing.</p>
+<p></p><h4 id="studiotips-modifications">StudioTips - Modifications</h4><p></p>
+<p><code>@00 Internet/@50 TCPName2Addr</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the TCPName2Addr Omnis command.</p>
+<p><code>@00 Internet/@50 TCPPing</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the TCPPing Omnis command.</p>
+<p><code>@00 Internet/@50 Whois</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the getting whois domain name information using the Omnis TCP commands. Thanks goes to Rainer Greim for the code snip used in this tip.</p>
+<p><code>@00 Reports ;; About/@50 Send to screen - Title</code> <span>(2007-12-03 Doug K)</span><br>
+Added tip for setting the send to screen window title using Omnis command or notation.</p>
+<p><code>@10 Unicode/@00 About</code> <span>(2008-03-12 Doug K.)</span><br>
+Added a new section for Unicode.</p>
+<p><code>@10 Unicode/@05 isunicode() Function</code> <span>(2008-03-12 Doug K.)</span><br>
+Added tip for isunicode() function.</p>
+<p><code>@10 Unicode/@50 Register DLL - Unicode Folder Paths</code> <span>(2008-03-12 Doug K.)</span><br>
+Added tip for Register DLL file paths gotcha with unicode version.</p>
+<p><code>@10 Unicode/@50 sys(2) and Unicode</code> <span>(2008-03-12 Doug K.)</span><br>
+Added tip for sys(2) gotcha with unicode version.</p>
+<p><code>@50 FTP/@00 About</code> <span>(2008-0-19 Doug K.)</span><br>
+Added tip and documentation on FTP commands an the oFTP object class avaiable to StudioTips members.</p>
+<p><code>@50 Sys Functions - Hardware/@50 sys(215) Omnis Executable pathname</code> <span>(2008-01-02 Doug K.)</span><br>
+Added tip and demo for this sys() function added in Omnis Studio 4.3.</p>
+<p><code>@50 TCP/@50 TCPName2Addr</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the TCPName2Addr Omnis command.</p>
+<p><code>@50 TCP/@50 TCPPing</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the TCPPing Omnis command.</p>
+<p><code>@50 TCP/@50 Whois</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the getting whois domain name information using the Omnis TCP commands. Thanks goes to Rainer Greim for the code snip used in this tip.</p>
+<p></p><h4 id="studiotips-gui-modifications">StudioTips - GUI - Modifications</h4><p></p>
+<p><code>@00 Windows ;; About/@60 $framehwnd and $hwnd</code> <span>(2008-03-07 Doug K.)</span><br>
+Added documentation and demo for understanding $framehwnd &amp;amp; $hwnd for windows and objects.</p>
+<p><code>@10 Complex Grids/@50 Complex Grid Field $height</code> <span>(2008-03-07 Doug K.)</span><br>
+Added tip that you can't change the $height property of a field in a complex grid.</p>
+<p><code>@10 Complex Grids/@50 Complex Grid Field $width</code> <span>(2008-03-07 Doug K.)</span><br>
+Added tip that you can't change the $width property of a field in a complex grid.</p>
+<p></p><h4 id="studiotips-sql-modifications">StudioTips - SQL - Modifications</h4><p></p>
+<p><code>@10 MySQL/@50 Create Database</code> <span>(2008-01-22 Doug K.)</span><br>
+Added tip for creating and dropping a database in MySQL.</p>
+<p><code>@11 Installing PostgreSQL on Mac OS X/@15 Install PostgreSQL and pgAdmin</code> <span>(2007-12-11 Doug K per Josh L.)</span><br>
+Correction to the postgres URL. Should be 'postgresqlformac.com'</p>
+<code>@50 phpMyAdmin/@11 Installing PHP on Mac OS X</code> <span>(2008-03-15 Doug K.)</span><br>
+Updated instruction for enabling PHP on Mac OS X to include Mac OS X 10.5
+
+<h3 id="version20071130" name="version20071130">Version 2007-11-30</h3>
+<p>The following is a summary of the key updates included with this version of StudioTips.</p>
+<ol>
+ <li><strong>MySQL</strong> - Added MySQL tips in the <strong>StudioTips - SQL</strong> group. Complete instructions for installing and configuring MySQL on MacOSX.</li>
+ <li><strong>MYSQLDAM Binary Columns Error</strong> - Added MySQL tip in the <strong>StudioTips - SQL</strong> group for solving an error when fetching binary data columns.</li>
+ <li><strong>PostgreSQL</strong> - Added PostgreSQL tips in the <strong>StudioTips - SQL</strong> group. Complete instructions for installing and configuring PostgreSQL on MacOSX. (Thanks to Arts Management)</li>
+ <li><strong>User Preferences</strong> - Changed the preferences path so user preferences are stored in the platform based user preferences folder rather than a<br>
+<span>Preferences</span> folder inside the Omnis folder. Updates were made to the <code>oPaths</code> object.</li>
+ <li><strong>Treelist Methods</strong> - Added <code>$movenode</code> tip for 4.3 release. Replaced $mutlipleselect workaround tip with the new $selected method tip for getting selected nodes.</li>
+ <li><strong>Working Messages</strong> - Added tip and demo on performance problem with redraw working message in loops.</li>
+ <li><strong>Resizeable Windows</strong> - Added <code>kEFposnMenuBar</code> and <code>kEFposnStatusBar</code> to the Resizable Windows demo.</li>
+ <li><strong>Horz and Vert Scroll</strong> - Added tip on converting the <code>$hscroll</code> or <code>$vscroll</code> property to pixels.</li>
+</ol>
+
+<h3 id="version20071130details" name="version20071130details">Version 2007-11-30 Details</h3>
+<p></p><h4 id="tipsbase-modifications-2">tipsBase - Modifications</h4><p></p>
+<p><code>oPaths/$:LogFilesFolderPath</code> <span>(2007-09-04 Doug K.)</span><br>
+Chnaged method so that the 'logs' folder is put in the platform dependent user preferences folder.</p>
+<p><code>oPaths/$:PathUserDesktop</code> <span>(2007-07-04 Doug K.)</span><br>
+Revised to use private methods copied from the StudioTips 'FolderPaths' library.</p>
+<p><code>oPaths/$:PathUserDocuments</code> <span>(2007-07-04 Doug K.)</span><br>
+Revised to use private methods copied from the StudioTips 'FolderPaths' library.</p>
+<p><code>oPaths/$:PathUserHome</code> <span>(2007-07-04 Doug K.)</span><br>
+Revised to use private methods copied from the StudioTips 'FolderPaths' library.</p>
+<p><code>oPaths/$:PathUserPreferencesFolder</code> <span>(2007-07-04 Doug K.)</span><br>
+Added method '$:PathUserPreferencesFolder' which supercedes the poorly named '$:PathPreferencesFolder_user'. The new method uses the platform dependent location for the user preferences folder, not the Omnis Studio folder. By default an /Omnis/[$ctask().$name]/ folder is created inside the platform's 'user preferences' folder. You can override this method in your main library oPaths object to use your own app name for the subfolder(s).</p>
+<p><code>oPaths/$:PathUserPreferencesFolder</code> <span>(2007-07-17 Doug K per request by Mike Matthews)</span><br>
+Use the $:PreferencesParentFolderName method value as the parent folder name, allowing developers to set this in the startupsettings.txt file.</p>
+<p><code>oPaths/$:PathUserPreferencesFolder</code> <span>(2007-07-17 Doug K)</span><br>
+Check for an $:AppName property method in the startup task. If it exists, use the return value as the name for the actual preferences folder.</p>
+<p><code>oPaths/$:PreferencesParentFolderName</code> <span>(2007-07-17 Doug K per request by Mike Matthews.)</span><br>
+Added assignable property method to allow developers to change the 'Omnis' preferences folder name to their own brand name using the startupsettings.txt file or the Startup_Task.</p>
+<p><code>oPaths/$:PreferencesParentFolderName.$assign</code> <span>(2007-07-17 Doug K per request by Mike Matthews.)</span><br>
+Added assignable property method to allow developers to change the 'Omnis' preferences folder name to their own brand name using the startupsettings.txt file or the Startup_Task.</p>
+<p><code>oPaths/trimPath</code> <span>(2007-07-05 Doug K.)</span><br>
+Added new method which trims double quotes off file paths (from Applescript) and trims trailing path delimiters.</p>
+<p></p><h4 id="studiotips-gui-modifications-2">StudioTips - GUI - Modifications</h4><p></p>
+<p><code>@00 Windows ;; About/@50 Resizable Windows</code> <span>(2007-09-12 Doug K.)</span><br>
+Added kEFposnMenuBar and kEFposnStatusBar to the Resizable Windows demo.</p>
+<p><code>@05 Treelist Methods &amp; Properties/@50 $movenode</code> <span>(2007-09-12 Doug K.)</span><br>
+Updated the $movenode tip for v4.3 which uses kMoveNodexxx constants.</p>
+<p><code>@05 Treelist Methods &amp; Properties/@50 $multipleselect</code> <span>(2007-09-12 Doug K.)</span><br>
+Update the tip to include the $selected node property which was introduced in v4.x of Omnis Studio.</p>
+<p><code>@10 Misc/@50 $hscroll &amp; $vscroll</code> <span>(2007-10-22 Doug K.)</span><br>
+Added tip on converting the $hscroll or $vscroll property to pixels.</p>
+<p><code>@11 Tree Node Methods &amp; Properties/@50 $selected</code> <span>(2007-09-12 Doug K.)</span><br>
+Changed the old undocumented $mutlipleselect node property tip to use the proper $selected node property that was introduced in v4.x of Omnis Studio.</p>
+<p><code>@50 Working Messages/@00 About</code> <span>(2007-10-18 Doug K.)</span><br>
+Added tip on working messages.</p>
+<p><code>@50 Working Messages/@50 Speed Tests</code> <span>(2007-10-18 Doug K.)</span><br>
+Added performance tip and demo on working messages.</p>
+<p></p><h4 id="studiotips-sql-modifications-2">StudioTips - SQL - Modifications</h4><p></p>
+<p><code>@10 MySQL/@50 Create my.cnf File</code> <span>(2007-09-12 Doug K.)</span><br>
+Added to for creating a my.cnf file on the Mac OS X platform.</p>
+<p><code>@10 MySQL/@50 Lower Case Table Names</code> <span>(2007-11-28 Doug K.)</span><br>
+Added MySQL tip on setting lower_case_table_name in my.cnf file to avoid export/import headaches.</p>
+<p><code>@10 MySQL/@50 Problems with Blobs</code> <span>(2007-11-30 Doug K.)</span><br>
+Added tip about problems with binary data and the MySQLDAM and the solution.</p>
+<p><code>@10 MySQL/@50 Stop/Start MySQL server</code> <span>(2007-11-28 Doug K.)</span><br>
+Added MySQL tip on for starting and stopping the server from the terminal.</p>
+<p><code>@10 MySQL/@50 Transactions Settings</code> <span>(2007-11-28 Doug K.)</span><br>
+Added MySQL tip on transaction settings in the my.cnf file.</p>
+<p><code>@10 MySQL/@50 Wait Timeout</code> <span>(2007-09-12 Doug K.)</span><br>
+Added tip about MySQL server wait_timeout and setting it in the my.cfg file.</p>
+<p><code>@10 MySQL/@50 mysqldump --no-create-info</code> <span>(2007-11-28 Doug K.)</span><br>
+Added tip on mysqldump without create table info. Handy if you want to import the data to an empty prepared database without constraints.</p>
+<p><code>@10 PostrgeSQL/@00 About</code> <span>(2007-10-19 Doug K per Dave McKeone)</span><br>
+Added new topic for PostgreSQL.</p>
+<p><code>@11 Installing PostgreSQL on Mac OS X/@00 About</code> <span>(2007-11-14 Doug K per Dave McKeone)</span><br>
+Added instructions for installing PostgreSQL on Mac OS X.</p>
+<code>@12 Installing PostgreSQL on Windows/@00 About</code> <span>(2007-10-19 Doug K)</span><br>
+Added new topic for PostgreSQL.
+
+<h3 id="version20070630" name="version20070630">Version 2007-06-30</h3>
+<p>The following is a summary of the key updates included with this version of StudioTips.</p>
+<ol>
+ <li><strong>StudioTips - Crossplatform</strong> - Added a new tips group for crossplatform topics and platform specific items.</li>
+ <li><strong>Bug Fix</strong> Fixed a display text bug related to <code>$separators</code> which affected German and other localized versions of Omnis Studio that use something other than the comma character separator in functions.</li>
+</ol>
+
+<h3 id="version20070630details" name="version20070630details">Version 2007-06-30 Details</h3>
+<h4 id="tipsbase-modifications-3">tipsBase - Modifications</h4>
+<code>Startup_Task/retTipsLibsList</code> <span>(2007-06-13 Doug K per Matthias Henze)</span>
+Added check for the 'tips' prefix on the file name before adding the library to the tips libraries list.
+<code>oCodeDocDisplayMethodDesc/_convertDeepest_</code><ol><ul> <span>(2007-06-11 Doug K. bug reported by Mats Olsson)</span>
+Modified eval string code to be $separators sensitive.
+<code>oCodeDocDisplayMethodDesc/_convertDeepest_</code><ol><ul> <span>(2007-06-12 Doug K.)</span>
+Trim any leading and trailing spaces which may be mixed in with leading and trailing carriage returns.
+<h4 id="version20070630details-2" name="version20070630details">StudioTips - Crossplatform - Modifications</h4>
+<code>@00 About ;; Crossplatform/@00 About</code> <span>(2007-06-06 Doug K.)</span>
+Created a new 'group' in StudioTips dedicated to 'crossplatform' issues and code. Moved 'crossplatform' tips and sample code to the new group.
+<code>@00 About ;; Crossplatform/@50 Call DLL Error Codes</code> <span>(2007-06-06 Doug K per Matthias Henze)</span>
+Added sample code that returns text for various DLL error codes
+<code>@00 About ;; Linux/@50 Preferences Folder - Linux</code> <span>(2007-06-06 Doug K. per Matthias Henze)</span>
+Added tip for getting the path to the preferences folder on the Linux platform as per Matthias Henze.
+<h4 id="studiotips-sql-modifications-3">StudioTips - SQL - Modifications</h4>
+<code>@50 Views/@00 About</code> <span>(2007-06-13 Doug K with information provided by David Weiland.)</span>
+Added exception information for using views to insert, update, delete records.
+
+<h3 id="version20070605" name="version20070605">Version 2007-06-05</h3>
+<p>The following is a summary of the key updates included with this version of StudioTips.</p>
+<ol>
+ <li><strong>Studio JS 202 Tutorial</strong> - A second tutorial has been written for the new web app series tutorials. The tutorial takes you step-by-step through monitoring and recording web app usage. The web monitor created by the Omnis Studio wizard is a visual monitor. If you close the window the web app stats are lost. In the <strong>Studio JS 202</strong> tutorial you will build a non-visual web monitor which writes the web stats to a database and emails a daily, weekly, monthly, yearly summary report to the administrator using a timer object. The <strong>Studio JS 202 Tutorial</strong> is only available to StudioTips members.</li>
+ <li><strong>Multiple Monitors</strong> - Added a tip and sample code that checks for multiple monitors on the Mac platform and reopens the window in the correct position on the external monitor if it was last closed there. The same code is used for positioning the <strong>StudioTips Browser</strong> window.</li>
+ <li><strong>Omnis Startup Folder</strong> - Added documentation on the new <span>goto_Omnis_Startup.lbs</span> utility which lets you create an <span>Omnis Startup</span> folder inside the <span>Applications</span> or <span>Program Files</span> folder. The <span>Omnis Startup</span> folder mimics the behavior of the <span>startup</span> folder located deep inside the Omnis executable's folder and adds some extra features. See <strong>StudioTips - Tutorials &gt; Utilities &gt; Omnis Startup Folder</strong>.</li>
+ <li><strong>Convert Number to Text</strong> - The free utility has been refactored to make it easy to add more languages. The German language has been added to the converter thanks to Rudolf Bargholz. You can download the latest converter from the downloads page at <a href="http://www.studiotips.net/">studiotips.net</a>.</li>
+</ol>
+
+<h3 id="version20070605details" name="version20070605details">Version 2007-06-05 Details</h3>
+<h4 id="tipsbase-modifications-4">tipsBase - Modifications</h4>
+<code>oCodeDocDisplayMethodDesc/$retMethodDescDisplayText</code> <span>(2007-06-05 Doug K.)</span>
+Call the new combined 'convertHTML_&lt;ol&gt;&lt;ul&gt;' method rather than the separate methods. This fixes the problem with converting nested lists to display text.
+<code>oCodeDocDisplayMethodDesc/_convertDeepest_</code><ol><ul> <span>(2007-06-05 Doug K.)</span>
+Added method to drill down to the deepest &lt;ol&gt; or &lt;ul&gt; list group in a string and convert the it to the appropriate list.
+<code>oCodeDocDisplayMethodDesc/convertHTML_</code><ol><ul> <span>(2007-06-05 Doug K.)</span>
+Added method to process both &lt;ol&gt; or &lt;ul&gt; list groups, rather than processing them separately.
+<code>oFTP/$:Connected</code> <span>(2007-05-28 Doug K.)</span>
+Don't do the 'FTPList' Omnis command if we the iFTPSocket has not been set.
+<h4 id="version20070605details-2" name="version20070605details">StudioTips - Modifications</h4>
+<code>@50 Omnis Startup Folder/@00 About</code> <span>(2007-05-17 Doug K.)</span>
+Added tips and documentation for the new 'goto_Omnis_Startup' utilty available as a free download.
+<h4 id="studiotips-gui-modifications-3">StudioTips - GUI - Modifications</h4>
+<code>@50 Multiple Monitors/@00 About</code> <span>(2007-04-09 Doug K.)</span>
+Added tip on positioning windows with multiple monitors.
+<h4 id="studiotips-sql-modifications-4">StudioTips - SQL - Modifications</h4>
+<code>@31 Statement Objects ;; SQL/@00 About</code> <span>(2007-04-05 Doug K.)</span>
+Added tip and sample code on getting a table class's $statementobject.
+<code>@31 Statement Objects ;; SQL/@50 $sqltext</code> <span>(2007-04-05 Doug K.)</span>
+Added tip on the statement object property - $sqltext.
+<h4 id="studiotips-tutorials-modifications">StudioTips - Tutorials - Modifications</h4>
+<code>@00 Introduction ;; Studio JS 202/@00 About</code> <span>(2007-05-15 Doug K.)</span>
+Wrote Studio JS 202 Tutorial - Monitoring and recording web app usage and emailing the stats summary to someone.
+<code>@10 Getting Started ;; Studio JS 201/@05 Create Ping Remote Task</code> <span>(2007-05-24 Doug K per Peter van Rooij)</span>
+Removed line of code which didn't belong in the 'retPingReplyHTMLContents' method.
+<code>@13 HTML Tools ;; Studio JS 201/@23 Add HTTP Content Header</code> <span>(2007-05-30 Doug K per Peter van Rooij)</span>
+Changed 'Add HTML Content Header' to 'Add HTTP Content Header' and the method name accordingly.
+<code>@27 Keeping the Search Form/@41 Submit Form 3 - URL with Parameters</code> <span>(2007-05-30 Doug K per Peter van Rooij)</span>
+Corrected the name of the search entry field in the JavaScript from "SearchEntryField" to "SearchValue".
+
+<h3 id="modificationtags" name="modificationtags">Modification Tags</h3>
+<p>Modifications and new methods which are added to StudioTips are noted at the end of each method using comment lines. The syntax for the modifications is as follows:</p>
+<pre class="code-block"><code>; @MOD:1 Added cached list to speed up building the treelists and searching. ;; 2006-02-28 Doug K.</code></pre>
+Using a standard format allows developers (including myself) to search for modifications made on a certain date, or between a set of dates. The <code>oVersions</code> objects are used to compile modifications in each library and generate the release modifications pages.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></ul></ol></ul></ol></ul></ol></ul></ol></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="6_omnis_organization.html"><span>Previous</span><strong>Omnis Organizations</strong></a><a class="pager-next" href="../2_externals/0_externals_all_contents.html"><span>Next</span><strong>Externals (All Contents)</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#versions">Versions</a></li><li class="outline-level-3"><a href="#version20080319">Version 2008-03-19</a></li><li class="outline-level-3"><a href="#version20080319details">Version 2008-03-19 Details</a></li><li class="outline-level-3"><a href="#version20071130">Version 2007-11-30</a></li><li class="outline-level-3"><a href="#version20071130details">Version 2007-11-30 Details</a></li><li class="outline-level-3"><a href="#version20070630">Version 2007-06-30</a></li><li class="outline-level-3"><a href="#version20070630details">Version 2007-06-30 Details</a></li><li class="outline-level-3"><a href="#version20070605">Version 2007-06-05</a></li><li class="outline-level-3"><a href="#version20070605details">Version 2007-06-05 Details</a></li><li class="outline-level-3"><a href="#modificationtags">Modification Tags</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,1284 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Misc (All Contents) — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="0_misc_all_contents.html" aria-current="page">Misc (All Contents)</a></li><li><a href="1_misc.html">Misc</a></li><li><a href="2_component_store.html">Component Store</a></li><li><a href="3_data_importexport.html">Data Import/Export</a></li><li><a href="4_find_and_replace.html">Find And Replace</a></li><li><a href="5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Misc</span><span aria-hidden="true">/</span><span aria-current="page">Misc (All Contents)</span></nav>
+    <p class="original-link"><a href="../../6_misc/0_misc_all_contents.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_misc_all_contents.html"> Misc </a>   &gt;   Misc (All Contents)</p>
+
+<h2 id="misc" name="misc">Misc</h2>
+This section covers miscellaneous topics relating to Omnis Studio.
+
+<h3 id="booleanlogicinexpressions" name="booleanlogicinexpressions">Boolean Logic in expressions</h3>
+<p>There is no need to compare the expression value to <code>kTrue</code> or <code>kFalse</code> for any expression in Omnis Studio which returns true or false.</p>
+<p>Here are some code examples to clarify this.</p>
+<pre class="code-block"><code>; Calculate the number of selected lines.
+
+Do ListVar.$sendall(LineCount.$assign(LineCount+1),$ref.$selected=kTrue)
+
+
+
+; Using $ref.$selected is shorter and is the same as using $ref.$selected=kTrue
+
+Do ListVar.$sendall(LineCount.$assign(LineCount+1),$ref.$selected)
+
+
+
+; Using not($ref.$selected) to count the unselected lines.
+
+Do ListVar.$sendall($ref.value.$assign(10),not($ref.$selected))</code></pre>
+<pre class="code-block"><code>; Check the return flag.
+
+If FlagOK=kTrue
+
+   ; Do something
+
+End If
+
+
+
+; Using FlagOK is the same as FlagOK=kTrue
+
+If FlagOK=kTrue
+
+   ; Do something
+
+End If
+
+
+
+; Use not(FlagOK) to test for FlagOK=kFalse
+
+If not(FlagOK)
+
+   ; We have a problem.
+
+End If</code></pre>
+<pre class="code-block"><code>; Check if the file exists.
+
+Do FileOps.$doesfileexist(Path) Returns bFileExists
+
+If bFileExists
+
+   ; Do something
+
+End If
+
+
+
+; You can put the expression in an If calculation since it evaluates to true or false.
+
+If FileOps.$doesfileexist(Path)
+
+   ; Do something
+
+End If</code></pre>
+<pre class="code-block"><code>; Check if a certain name is in the list.
+
+Do ListVar.$search($ref.FirstName='Dawid',1,0,0,0) Returns LineNum
+
+If LineNum&gt;0
+
+   ; Do something
+
+End If
+
+
+
+; You can put the expression in an If calculation since it evaluates to a numeric value.
+
+If ListVar.$search($ref.FirstName='Dawid',1,0,0,0)
+
+   ; Do something
+
+End If</code></pre>
+
+<h3 id="callinganyclassmethod" name="callinganyclassmethod">Calling any class method</h3>
+<p>You might run into a situation where you want to call a class method without first creating an instance of the class.</p>
+<p>The trick for doing this is to use the <code>Do code method</code> command. The <code>Do code method</code> is not limited to <strong>Code Classes</strong>; it can be pointed to the class method of any type of class.</p>
+<p><code>Do code method [$clib().$name].wWinClassName.MethodName (pParam1,pParam2)</code></p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>I'm not sure <em>why</em> you would need to do this... this style of code is something the object-oriented programming police might pull you over for. You <em>should</em> be using a public method of a class instance.</p>
+</aside>
+
+<h3 id="changeidefontsizes" name="changeidefontsizes">Change IDE Font Sizes</h3>
+<p>Omnis Studio allows you to change the font sizes in most of the IDE (Interactive Developer Environment) windows. This can be especially helpful if you are doing a presentation.</p>
+<p>To change the font size of the code list, methods treelist, Property Manager, Catalog, etc.</p>
+<ol>
+ <li>Click on the list so it has the focus.</li>
+ <li><kbd>Ctrl/Cmd+]</kbd> to increase the size. (<kbd>STRG+*</kbd> to increase size - German keyboard layout)</li>
+ <li><kbd>Ctrl/Cmd+[</kbd> to decrease the size. (<kbd>STRG+�</kbd> to increase size - German keyboard layout)</li>
+</ol>
+<p>The changed font size will only be temporary. If you close and reopen the IDE window, the font size will revert to the original size.</p>
+To save the font size for the IDE window, right-click on the window and select <strong>Save Window Setup</strong>.
+
+<h3 id="codeclasses" name="codeclasses">Code Classes</h3>
+<p>Here's a word of advice about code class... don't use them. (Okay, that was 3 words.)</p>
+<p>When I started learning Omnis Studio I tried object classes and said to myself, "This is too hard, Code Classes are much easier to work with and call, I'm sticking with code classes". Six months later at my first Omnis Conference, Geir Fjaerli convinced me to use object classes. The statement he made proved true, "Anything you can do with a code class, you can do better with an object class."</p>
+<p>Code classes are a slippery slope that draws you away from object-oriented programming, and back into Omnis Classic style coding. (There is a difference.) Omnis Studio will admit to you they only included code classes to make it easier for converting from Classis to Studio. I was told the original design of Omnis Studio did not include code classes.</p>
+<p>There are several problems you will run into with code classes:</p>
+<ol>
+ <li><strong>Code classes don't extend instances</strong>. I discovered this when in a code class method I defined a list variable from a table class using <code>$definefromsqlclass</code> and then called a method in the table class. Everything worked fine until the table class needed the value of a task variable. Oops, it was out of scope!!</li>
+ <li><strong>Code class can't have private methods</strong>. All methods in your code class are <em>public</em>. As you get deeper into object-oriented programming (OOP) you will discover the importance and beauty of having public vs. private methods. (In Omnis Studio public methods start with the <code>$</code> character, private methods do not start with <code>$</code> character.)</li>
+</ol>My advices is that you avoid code classes. Use object classes instead. Anything you can do with a code class, you can do with an object class ... better. If you are coming from Omnis Classic, object classes might seem like a pain at first, but stick with them, it is worth the effort. Object classes will provide more powerful and elegant solutions.
+
+<h3 id="convertnumberstotext" name="convertnumberstotext">Convert Numbers to Text</h3>
+<p>If you ever need to print checks, you'll need to convert the dollar value of the check to text.</p>
+<p>For example, you may need to convert <code>550.25</code> to <code>five hundred and fifty -------- 25/100</code></p>
+<p>You can download a free library called <span>convertNumberToText</span> from the downloads section of the studiotips.net website.</p>
+<p><a href="http://www.studiotips.net/downloads">www.studiotips.net/downloads</a></p>
+<p>The library contains an object class which you can copy to your application and then instantiate and send messages to.</p>
+<pre class="code-block"><code>Calculate Number as 11578.97
+
+Do oConvertNumberToText.$convertNumberToText(Number) Returns Text</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to try out the <code>oConvertNumberToText</code> object class.
+
+<h3 id="deletestubbornivar" name="deletestubbornivar">Delete stubborn ivar</h3>
+<p>To delete an instance variable from a class, you right-click on the variable in the variables pane and select <strong>Delete variable...</strong> in the context menu. As long as the variable is not used in any code, Omnis Studio will prompt you with a <strong>Delete variable No/Yes</strong> dialog. In some rare situations, Omnis Studio won't let you delete an instance variable, even though you have deleted every piece of code that contains the instance variable.</p>
+<strong>Find and Replace</strong> comes up empty and you've closed and reopened the class, but the stubborn ivar can't be deleted. One trick for getting rid of a stubborn instance variable is to drag it from the <strong>Instance</strong> variables pane to the <strong>Class</strong> variables pane. For some reason, once you've done that Omnis Studio allows you to delete the class variable.
+
+<h3 id="descriptionpropertydesc" name="descriptionpropertydesc">Description Property - $desc</h3>
+<p>The <code>$desc</code> property is found is several different location in Omnis Studio:</p>
+<ol>
+ <li>Class Description</li>
+ <li>Method Decription</li>
+ <li>Variable Description</li>
+</ol>
+<p>The class desciption can be modified by selecting the class in the <strong>F2 Browser</strong> &gt; pressing <kbd>F6</kbd> <strong>Property Manager</strong> &gt; selecting the <strong>General</strong> tab and clicking on the <code>$desc</code> property.</p>
+<p>The method description for <em>public</em> methods (prefixed with <code>$</code> character) can be viewed/modified through the <strong>Interface Manager</strong>. In the <strong>F2 Browser</strong> right-click on a class &gt; select <strong>Interface Manager</strong>. At the bottom of the <strong>Interface Manager</strong> click the <strong>Description</strong> tab to view and modify the description property of the method.</p>
+<p><em>Private</em> and <em>public</em> method descriptions up to 255 characters can be edited in the method editor. Select the method in the method editor, then click on the grey field just below the code list.</p>
+<p>The variable descriptions are accessed through the variables pane of the method editor.</p>
+Click the <strong>Run Demo</strong> button to find out the maximum length of each <code>$desc</code> property.
+
+<h3 id="developervsruntimeversion" name="developervsruntimeversion">Developer vs. Runtime Versions</h3>
+There is a difference between the developer, runtime, and web server versions of Omnis Studio. The runtimes contain less resources in order to have a smaller footprint. You can serialize a developer version as a runtime but you would not be able to do the opposite since the runtime version does not contain the debug resources.
+
+<h3 id="doredirect" name="doredirect">Do redirect</h3>
+<p>This obsure little command redirects a command to a method of another instance with the same method name.</p>
+<p>You could have a shell window which has an <code>$editRecord</code> method that redirects the message to the current subwindow.</p>
+<p>The message could be forwarded as follows:</p>
+<p><code>Do rSubWin.$editRecord(pPrimaryKey) Returns FlagOK</code></p>
+<p>or using redirect</p>
+<p><code>Do redirect rSubWin Returns FlagOK</code></p>
+<p>An interesting feature of <code>Do redirect</code> is that you do not have to declare any parameters. <code>Do redirect</code> passes the incoming parameters without declaring them. Cool!</p>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>You can only redirect to a method of the <em>exact</em> same name.</p>
+</aside>
+
+<h3 id="installsizeofomnisstudio" name="installsizeofomnisstudio">Install Size of Omnis Studio</h3>
+<p>The install size of Omnis Studio v4.2 is quite a bit bigger on the Mac OS X version than the Windows version.</p>
+<ul>
+ <li>Windows Version = 72 MB</li>
+ <li>OS X Version = 176.9 MB</li>
+</ul>
+<p>A lot of it is the Mac <span>xcomps</span>, which for some reason all seem to link in a large library of common code. The simplest <span>xcomp</span> ends up being over 400K. You can look through them and discard those that your app doesn't use, notably the oXML at 6.4MB, DAMs you aren't using, <span>docView</span>, etc. - for every 2 xcomps you can remove you save a meg - and if you don't use graphs you can lose the <span>Frameworks</span> folder to save another 5MB. The <span>webclient.plugin</span> in the <span>localclient</span> folder can save almost 9MB if you don't use remote forms.</p>
+<p>By trimming out things like that, you can get a 4.2 runtime plus library and data files down to a 50MB downloadable dmg file containing an Apple installer. The previous version, non-universal and not nearly as well cleaned-out, was 32MB.</p>
+<em>The above info was provided by Kelly Burgess.</em>
+
+<h3 id="localizedversionsofomnis" name="localizedversionsofomnis">Localized Versions of Omnis</h3>
+<p>Omnis Studio is localized for different languages. The localized versions replaces the <code>Yes/No/OK</code> prompt button text wtih the appropriate local language text. It may also default to different separator characters in <code>$prefs.$separators</code>.</p>
+<p><code>$separators</code> is a 5 character string.The characters in this string are:</p>
+<p>Character 1: the decimal point character<br>
+Character 2: the decimal number thousands separator<br>
+Character 3: the function parameter separator<br>
+Character 4: the import/export decimal point character<br>
+Character 5: the import/export comma delimiter character</p>
+<p>I ran into trouble with the function parameter separator and the German localized version.</p>
+<p>In the English version character 3 is a , comma.<br>
+In the German version character 3 is a ; semi-colon.</p>
+<p>In the English version concatentate looks like this:<br>
+<code>Calculate FullName as con(FirstName,' ',LastName)</code></p>
+<p>If you opened the same library in the German version, you code would look like this:<br>
+<code>Calculate FullName as con(FirstName;' ';LastName)</code></p>
+<p>Your normal Omnis code will run without a problem in the English or German version. The problem will be write some code that assumes what the separator will be. The problem I hit in StudioTips was with a <code>replaceall()</code> function.</p>
+<p>I wanted to determine then text of the tab strip which the user clicked on. The <code>$event</code> code for the tab strip object was something like this.</p>
+<p>CODE THAT BROKE WHEN USING THE GERMAN VERSION OF OMNIS STUDIO.</p>
+<pre class="code-block"><code>On evClick 
+
+  Find out the text string represented by the tab strip. 
+
+  Calculate TabStripTabs as irTabStrip.$tabs
+
+  e.g. About StudioTips, Basics Tutorial, Miscellaneous
+
+
+
+  Convert the string for use in a pick statement. Replace each comman with quote-comma-quote ','
+
+  Calculate ReplaceValue as "','" ;; quote-comma-quote
+
+  Calculate PickString as replaceall(TabStripTabs,",",ReplaceValue)
+
+  e.g. About STP',' Basics Tutorial',' Miscellaneous
+
+  Add opening and closing quotes.
+
+
+
+  Calculate PickString as con("'",PickString,"'")
+
+  Prepare the pick() statement string to and evaluate it.
+
+  Calculate EvalString as con('pick(',pTabStripNum-1,',',PickString,')')
+
+  Calculate TabStripName as eval(EvalString)</code></pre>
+<p>The above code failed with the German localized version because I had assumed the comma separator in the replaceall() function, and in the eval(pick()) function.</p>
+<p>FIXED CODE THAT WORKS WITH THE ENGLISH AND GERMAN VERSIONS OF OMNIS STUDIO.</p>
+<p>To fix above code I modified it as follows:</p>
+<pre class="code-block"><code>On evClick 
+
+  Find out the text string represented by the tab strip. 
+
+  Calculate TabStripTabs as irTabStrip.$tabs
+
+  e.g. About StudioTips, Basics Tutorial, Miscellaneous 
+
+
+
+  Find out the Omnis Studio localized function separator. 
+
+  Calculate FnSep as mid($prefs.$separators,3,1) ;; English comma, German semi-colon
+
+
+
+  Convert the string for use in a pick statement. Replace each comman with quote-comma-quote ','
+
+  Calculate ReplaceValue as con("'",FnSep,"'") ;; quote-FnSep-quote
+
+  Calculate PickString as replaceall(TabStripTabs,",",ReplaceValue)
+
+  e.g. About STP',' Basics Tutorial',' Miscellaneous ;; English
+
+  e.g. About STP';' Basics Tutorial';' Miscellaneous ;; German
+
+
+
+  Add opening and closing quotes. 
+
+  Calculate PickString as con("'",PickString,"'")
+
+  Prepare the pick() statement string to and evaluate it.
+
+  Calculate EvalString as con('pick(',pTabStripNum-1,FnSep,PickString,')')
+
+  Calculate TabStripName as eval(EvalString)</code></pre>
+<p>TESTING YOUR OWN APPLICATION</p>
+<p>Testing your own application for different localized version of Omnis Studio is quite simple to do.</p>
+<p>In the Omnis Studio &gt; <span>local</span> folder, there is a file named <span>omnisloc.df1</span>.</p>
+<ol>
+ <li>Quit Omnis Studio if you have it open.</li>
+ <li>Rename <span>omnisloc.df1</span>. eg. <span>English_omnisloc.df1</span>.</li>
+ <li>Drag another language <span>omnisloc.df1</span> file into the local folder.</li>
+ <li>Open Omnis Studio again, and you are running with the new localized version.</li>
+</ol>
+<p>You can download a free zip file containing the English, French, German, and Swedish versions of the <span>omnisloc.df1</span> file from the downloads section of the studiotips.net website.</p>
+<a href="http://www.studiotips.net/downloads">www.studiotips.net/downloads</a>
+
+<h3 id="openpdffile" name="openpdffile">Open PDF File</h3>
+<p>I wanted to be able to open PDF files from Omnis Studio.</p>
+<p>MAC PLATFORM</p>
+<p>On the Mac platform that's pretty easy to do:</p>
+<pre class="code-block"><code>Send Finder event {Open Files (FilePath)}</code></pre>
+<p>Note: This Omnis command does not affect the flag. So you can't test flag true or false.</p>
+<p>WINDOWS PLATFORM</p>
+<p>Life gets a little more complicated on the Windows platform. Tech Support was kind enough to provide me with sample code.<br>
+You have to use the Omnis commands Register DLL and Call DLL. These Omnis commands are not available to you in Omnis Studio when you are using a Mac.</p>
+<p>Here's what we ended up with for the Windows platform:</p>
+<pre class="code-block"><code>Register DLL ("SHELL32.DLL","ShellExecuteA","JJCCCCJ") 
+
+Call DLL ("SHELL32.DLL","ShellExecuteA",0,"open",FilePath,"","",0) Returns HINST_EXPLORER</code></pre>
+<p>NOTES:</p>
+<ol>
+ <li>You can only edit this code on a Windows machine.<br>
+<br>
+If you look at this code on a Mac, it will looks more like this: <br>
+<br>
+<pre class="code-block"><code>X250825050 ("SHELL32.DLL","ShellExecuteA","JJCCCCJ") 
+
+X250825051 ("SHELL32.DLL","ShellExecuteA",0,"open",FilePath,"","",0) Returns HINST_EXPLORER</code></pre>
+</li>
+ <li><code>HINST_EXPLORER</code> is long integer, representing a handle on the instance of the launched program.</li>
+ <li><code>JJCCCCJ</code> is the calling convention for the parameters passed, so that Call DLL knows how to typecast the parameters passed.</li>
+ <li>The code should work for any registered file type.</li>
+</ol>
+<p>CROSS-PLATFORM CODE</p>
+<p>Putting it together in a Switch/Case for cross-platform use, we end up with the following:</p>
+<pre class="code-block"><code>; Prompt the user to select a PDF file.
+
+Do FileOps.$getfilename(FilePath,'Select a PDF file','*.pdf') Returns FlagOK
+
+If not(FlagOK)
+
+   Quit method kFalse
+
+End If
+
+
+
+; Open the file, using code for the specific platform.
+
+Switch sys(6)
+
+   Case 'M','X' ;; Mac or Mac OS X
+
+      Send Finder event {Open Files (FilePath)}
+
+   Case 'W','N' ;; Windows or NT
+
+      Register DLL ("SHELL32.DLL","ShellExecuteA","JJCCCCJ") 
+
+      Call DLL ("SHELL32.DLL","ShellExecuteA",0,"open",FilePath,"","",0) Returns Hinst_Explorer
+
+      If not(Hinst_Explorer)
+
+         OK message (Icon) {Opening the file failed.}
+
+         Quit method kFalse
+
+      End If
+
+   Default
+
+      OK message [sys(85)] (Icon) {Open file code not written for sys(6) = [sys(6)]////Please notify the programmer.}
+
+      Quit method kFalse
+
+End Switch
+
+Quit method kTrue</code></pre>
+
+<h3 id="optimizemethod" name="optimizemethod">Optimize Method</h3>
+<p>A word of caution about the <code>Optimize method</code> command... Omnis programmers have been burned by this command.</p>
+<p>The documentation says you can add this command to the first line of a method which you call frequently. The optimized version of the method will be stored in memory and used each time the method is called.</p>
+<p>However, <code>Optimize method</code> has not proven to be reliable.</p>
+<p>It caused my payroll program to completely crash Omnis Studio when I added it to a method which included twelve <code>Switch/Cases</code>. Others have reported various problems.</p>
+<p>Personally, I didn't find any speed improvement. I think <code>Optimize method</code> had its purpose when we were running slow clunky computers. But in this age of faster and faster computers, <code>Optimize method</code>, has much less impact.</p>
+You decide whether or not you want to use <code>Optimize method</code>. For my peace of mind, I won't be using it in any application I write.
+
+<h3 id="showsystemfocusmacosx" name="showsystemfocusmacosx">Show System Focus Mac OS X</h3>
+<p>The Mac OS X Aqua Interface draws a thick bluish border around the entry field which has the focus. This can be a problem if you have entry fields that are tightly spaced, or if you are using a different method for showing which field has the current focus.</p>
+<p>The Omnis Studio preferences allow you to turn on the Mac OS X system focus.</p>
+<p>You can set this preference in your application's <code>Startup_Task</code> using notation as follows:</p>
+<code>Do $prefs.$showsystemfocus.$assign(kFalse)</code>
+
+<h3 id="testingitemreferences" name="testingitemreferences">Testing Item References</h3>
+<p>How can you tell for sure that a reference is valid? Testing for a <em>valid</em> reference is easy.</p>
+<pre class="code-block"><code>If Ref
+
+   ; Valid reference.
+
+Else
+
+   ; Not a valid reference.
+
+End If</code></pre>
+<p>The problem is if you are trying to just trap an <em>invalid</em> reference.</p>
+<p><code>If not(Ref) </code> will give you a problem if the reference is <code>null</code> or is an <code>Unset Reference</code>.</p>
+<p>An interesting solution is to test the <code>$ident</code> property of the reference.</p>
+<pre class="code-block"><code>If not(Ref.$ident)
+
+   ; NULL or Unset Reference.
+
+End If</code></pre>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>The only exception to the <code>$ident</code> test is testing a library refererence. All other references seem to work okay.</p>
+</aside><p>A sure fire way to set for invalid references is to <em>always</em> test first for the valid reference and put the invalid test in the else.</p>
+<pre class="code-block"><code>; This test will correctly trap a null or unset reference.
+
+If Ref
+
+Else
+
+   ; NULL or Unset Reference.
+
+   OK message {The item reference is unset or null.}
+
+End If</code></pre>
+Click the <strong>Run Demo</strong> button to step through the test code which runs the various item reference tests.
+
+<h3 id="trappingnullblankorzero" name="trappingnullblankorzero">Trapping Null, Blank, or Zero</h3>
+<p>Trapping null, blank, or zero is a tricky thing to do cleanly in Omnis Studio.</p>
+<p>One might expect the following <code>If</code> calculation to catch the 3 possibilities:</p>
+<p><code>If isnull(Var)|Var=''|Var=0</code></p>
+<p>but it won't work if <code>Var=NULL</code></p>
+<p>If <code>Var=NULL</code>, then the 2nd test, <code>Var=''</code>, is testing NULL=''. Omnis Studio can't evaluate <code>NULL=''</code>, and therefore it can't properly evaluate the <code>If</code> calculation.</p>
+<p><code>Switch/Case</code> doesn't help much either.</p>
+<p>The difficulty with many solutions is that they may work if <code>Var=kCharacter</code> but fail if <code>Var=kNumeric</code><br>
+(or visa versa)</p>
+<p>Here's a bullet proof, one liner test for null, blank, or zero!</p>
+<pre class="code-block"><code>If pick(isnull(Var),Var,'')=''|pick(isnull(Var),Var,'0')='0'
+
+   OK message {IS Null, Empty, or Zero////Var = [Var]}
+
+Else
+
+   OK message {IS NOT Null, Empty, or Zero////Var = [Var]}
+
+End If</code></pre>
+<p>To avoid repeating the above If calculation statement all over your code, I recommend you add it as a method in your <code>oFunctions</code> object class. The following <code>$isNullBlankZero</code> method is included with the <code>oFunctions</code> object class in StudioTips. Feel free to copy it to your own library.</p>
+<p><code>$isNullBlankZero</code> method (included in <code>oFunctions</code>)</p>
+<pre class="code-block"><code>; Test for null, blank, or zero.
+
+If pick(isnull(pfVariable),pfVariable,'')=''|pick(isnull(pfVariable),pfVariable,'0')='0'
+
+   Quit method kTrue
+
+End If
+
+Quit method kFalse</code></pre>
+<p>If <code>oFunctions</code> is instantiated using the <code>Startup_Task</code> variable <code>fn</code>, you could do the following in your code.</p>
+<pre class="code-block"><code>If fn.$isNullBlankZero(Var)
+
+   ; Action to take if null.
+
+Else
+
+   ; Action to take if a value.
+
+End If
+
+
+
+; Use not() if you just want to do something if there is a value.
+
+If not(fn.$isNullBlankZero(Var))
+
+   ; Action to take if a value.
+
+End If</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to step through an extensive series of null, blank, or zero tests which demonstrate the problems you can run into with testing for nulls, and the solution provided in this tip.
+
+<h3 id="updatingtonewversionomnis" name="updatingtonewversionomnis">Updating to New Version Omnis Studio - Keeping Preference</h3>
+<p>When you upgrade your developer version of Omnis Studio to a newer version you lose all of your IDE preferences. (IDE window size and locations, toolbar settings, treelist preferences, etc.)</p>
+<p>Your Omnis Studio preferences are stored in the <span>omnis.cfg</span> file which is located in the <span>studio</span> folder inside the Omnis Studio folder.<br>
+Your Omnis Studio <strong>SQL Browser</strong> session and <span>VCS</span> sessions are stored in the <span>sql.df1</span> file which is located in the <span>studio</span> folder inside the Omnis Studio folder.</p>
+<p>You simply need to copy the <span>omnis.cfg</span> file from your old version of Omnis Studio to the same location in your newer version of Omnis Studio.</p>
+<p>If you have any <strong>SQL Browser</strong> sessions or <strong>VCS</strong> sessions also copy the <span>sql.df1</span> file located in the <span>studio</span> folder to the same location in your newer version of Omnis Studio.</p>
+<p>Be sure to copy any extra external components (i.e. Third party DAMs) from your old <span>xcomp</span> folder to the newer version <span>xcomp</span> folder. You might need to download newer versions of some of the external components rather than copy them across.</p>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>As of Omnis Studio v4.2 on Mac OS X to get to the <span>studio</span> folder you will need to:<br>
+<br>
+</p><ol><br>
+ <li>Right-click on the Omnis Studio app icon/folder located in the <span>Applications</span> folder and select <strong>Show Package Contents</strong>.<br>
+<br>
+</li>
+ <li>Right-click on the <span>Contents</span> folder and select <strong>Show Package Contents</strong>.<br>
+<br>
+</li>
+ <li>The <span>studio</span> folder is located inside the <span>MacOS</span> folder.<br>
+</li>
+</ol><p></p>
+</aside><p>The serial number is also imbedded in the <span>omnis.cfg</span> file. If you are moving to a version of Omnis Studio that requires a new serial number you will <strong>not</strong> be able to open Omnis Studio after you copy the <span>omnis.cfg</span> file. To solve this, you will need to enter the new serial number in the <span>serial.txt</span> file located in the Omnis Studio folder.</p>
+<p>The format for the <span>serial.txt</span> file is:</p>
+<pre class="code-block"><code>UN=user name (not required)
+
+CN=company name (not required)
+
+SN=serial number
+
+
+
+[Plugins]</code></pre>
+The serial number in this file will over-ride the one that is held in the <span>omnis.cfg</span> file. Then when you are up and running, you can re-serialise and force the new serial number into the <span>omnis.cfg</span> file.
+
+<h3 id="usefieldreforreturnvalue" name="usefieldreforreturnvalue">Use Field Ref or Return Value?</h3>
+<p>There are two ways a method can return a value to the sender.</p>
+<ol>
+ <li>Return a value to the sender in the <code>Quit method</code> command.</li>
+ <li>Pass a value to the sender using a <em>field reference</em> parameter.</li>
+</ol>
+<p>This method uses Quit method to return the value to the sender.</p>
+<pre class="code-block"><code>$retRemoveSpaces(pVariable)
+
+Quit method replaceall(pVariable,' ','')</code></pre>
+<p>This method uses a field reference parameter to pass the value back to the sender.</p>
+<pre class="code-block"><code>$removeSpaces(pfVariable)
+
+Calculate pfVariable as replaceall(pfVariable,' ','')
+
+Quit method kTrue</code></pre>
+<p>I normally use the return value to return a boolean value to indicate to the sender either: success (<code>kTrue</code>), or failure (<code>kFalse</code>) in the called method.</p>
+<p>If you use the return value to return a real value it becomes more complicated to indicate failure to the sender. In most cases you could return null instead of a real value. The user can then use <code>isnull(ReturnValue)</code> to test for failure by the called method. However, if the method could return null as a valid value you have no way of testing for failure. That makes it very difficult for error handling in non-visual class methods.</p>
+<p>The advantages of using the return value to return a real value is that you can use the method for inline calculations.</p>
+<ol>
+ <li>They are simple to read and use in your code.<br>
+<br>
+<code>Calculate NewValue as fn.$retRemoveSpaces(TextString)</code></li>
+ <li>They can be used for inline calculations.<br>
+<br>
+<code>Calculate MethodName as con('$',fn.$retRemoveSpaces('Button Name With Spaces'))</code></li>
+</ol>
+<p>The advantages of using field reference parameters to pass values back to the sender are:</p>
+<ol>
+ <li>The return value can always be used for returning a boolean to indicate success or failure.</li>
+ <li>You can return more than one value to the sender by using multiple field reference parameters.</li>
+</ol>
+<p>The disadvantages of using field reference parameters to pass values back to the sender are:</p>
+<ol>
+ <li>You must first calculate the value to a variable, before sending it to the method. (Rarely a problem.)</li>
+ <li>You can not use methods which return values through field reference returning for inline calculations.</li>
+</ol>I use both techniques for returning values to the sender, it all depends on what the method does. See <strong>Naming Conventions &gt; Coding Conventions &gt; Quit method Return Something</strong> for more information.
+
+<h3 id="evalfinderror" name="evalfinderror">eval() Find Error</h3>
+<p>If you use an <code>eval()</code> function in your code and there is an error in your <code>eval()</code> how do you find the error?</p>
+<p>You can use <code>Test for valid calculation</code> with <code>#ERRTEXT</code>. The beginning of the <code>#ERRORTEXT</code> will tell you the first and last character of your string which is causing the error in the <code>eval()</code>.</p>
+<p><code>#ERRTEXT</code> might be something like </p><pre class="code-block"><code>0:4:Unrecognized variable name, item name or attribute</code></pre>
+. The 0:4 specifies that the error is with characters zero (0) to four (4) in the string.<p></p>
+<p>The following sample code gives you a working example:</p>
+<pre class="code-block"><code>; Calculate a text string to be evaluated. ('midx' is not a valid function.)
+
+Calculate EvalString as 'midx(#S1,1,3)'
+
+
+
+; Test the evalf() with 'Test for valid calculation'.
+
+Test for valid calculation {evalf(EvalString)}
+
+If flag false
+
+   
+
+   ; The #ERRTEXT will look like '0:4: ...'. The 0:4 is the first and last characters in the string causing the error.
+
+   
+
+   ; Parse out the first and last character positions.
+
+   Calculate ErrorTextString as #ERRTEXT
+
+   Calculate FirstChar as strtok('ErrorTextString',':')
+
+   Calculate LastChar as strtok('ErrorTextString',':')
+
+   
+
+   ; If the first character is zero, it will cause problems with the "mid()" function. Use pick() to set zero to one.
+
+   Calculate FirstChar as pick(FirstChar=0,FirstChar,1)
+
+   
+
+   ; Calculate the portion of the eval string causing the error.
+
+   Calculate EvalStringError as mid(EvalString,FirstChar,LastChar-FirstChar+1)
+
+   
+
+   OK message [sys(85)] (Icon) {There is a problem with the eval string: ////'[EvalString]' ////The error is: '[EvalStringError]'}
+
+   
+
+End If
+
+
+
+Quit method kTrue</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> to run through the sample code.
+
+<h2 id="componentstore" name="componentstore">Component Store</h2>
+<p>The <strong>F3 Components Store</strong> is where you get window and report objects when designing windows and reports.</p>
+<p>You can modify the existing classes and design objects in the <strong>F3 Component Store</strong>, or add your own objects and classes. You can even add your own class group/icon to show up in the <strong>Component Store</strong>'s first level toolbar.</p>
+<p>To modify the <strong>Component Store</strong> you need to get inside of it.</p>
+<ol>
+ <li>Double-click any window or report class in the <strong>F2 Browser</strong>.</li>
+ <li>Press <kbd>F3</kbd> to open the <strong>Component Store</strong>.</li>
+ <li>Right-click anywhere on the <strong>Component Store</strong> &gt; select <strong>Show Component Store in Browser</strong>.</li>
+ <li>Press <kbd>F2</kbd> to open the <strong>Browser</strong>.</li>
+ <li>Select the <code>Component Library</code> in the <strong>F2 Browser.</strong></li>
+</ol>
+<p>There are a number of different things you can do with the <code>Component Library</code>. Read the other topics in this section for further instructions.</p>
+<p>When you finish making your modifications to the <code>Component Library</code> click the <strong>Hide Comps.lbs</strong> button in the <strong>F2 Browser</strong>.</p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>When a new version of Omnis Studio is released, it's a bit of a hassle saving and moving your previous Component Store to the newer version. Be careful on how much time you invest into customizing the Component Store.</p>
+</aside>
+
+<h3 id="modifyingexistingcomponen" name="modifyingexistingcomponen">Modifying Existing Components</h3>
+<p>With the <code>Component Library</code> open in your <strong>F2 Browser</strong>:</p>
+<ol>
+ <li>Click on the <strong>Name</strong> column header a couple times until the <code>_Field Components</code> window class sorts to the top section of the list.</li>
+ <li>Double-click the <code>_Field Components</code> window class to open it up. You will see all the window field components which you can drag out of the <strong>Component Store</strong> onto your design window.</li>
+ <li>Click on any window object. Press <kbd>F6</kbd> to look at/change the object's properties.</li>
+</ol>
+<p>You can modify the object's properties to suit your preference. You can double-click on the object and modify it's <code>$event</code> method, add you own <code>$construct</code> method, etc.</p>
+<p>You can also duplicate a window object to create two flavours of the same object. The objects are listed in the <strong>Component Store</strong> in field order, so you should renumber the duplicate component to be next in order to the one you duplicated. That way they'll show up next to each other in the <strong>Component Store</strong>.</p>
+<p>The duplicate object will have the same tooltip name in the <strong>Component Store</strong>, that is the type of object which it is, so you can only tell them apart by their order in the <strong>Component Store</strong>.</p>
+<p>To test what you've done.</p>
+<ol>
+ <li>Close the <code>_Field Components</code> window class</li>
+ <li>Click the <strong>Hide Comps.lbs</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Open any window in design mode.</li>
+ <li>Press <kbd>F3</kbd> to open the <strong>Component Store</strong>.</li>
+ <li>Drag and drop the object you modified and confirm that the changes you made now show up in the object you just dragged from the <strong>Component Store</strong>.</li>
+</ol>
+<p>Congratulations you just modified the <strong>Component Store</strong> to your own preferences! You can do the same thing for <code>_Report Components</code>, etc.</p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>When a new version of Omnis Studio is released, it's a hassle saving and moving your previous <strong>Component Store</strong> objects to the newer version. Be careful on how much time you invest into modifying <em>existing</em> objects in the <code>Component Library</code>. I recommend that you add your own components to a separate class. That way you can quickly copy and paste them into a newer version of Omnis Studio when it is released. Uniquely name or describe your classes so they'll sort together in the list.</p>
+</aside>
+
+<h3 id="addingyourownclasses" name="addingyourownclasses">Adding your own Classes</h3>
+<p>With the <code>Component Library</code> open in the <strong>F2 Browser</strong>:</p>
+<ol>
+ <li>Drag and drop any class from your own library onto the <code>Component Library</code>.</li>
+ <li>Press <kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Optionally you can set the <code>$iconcomponent</code> property for your class to some unique icon.</li>
+ <li>Right-click on the class, select <strong>Component Store Type...</strong>, set to <strong>Template</strong>.</li>
+</ol>
+<p>To test what you've done.</p>
+<ol>
+ <li>Click the <strong>Hide Comps.lbs</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Select a library and then click the <strong>Class Wizard</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Click the respective class which you added as a template to the <code>Component Library</code>.</li>
+ <li>Click the <strong>Templates</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Select the template class which you added, enter the class name near the bottom of the <strong>F2 Browser</strong> and click the <strong>Create</strong> button. A copy of the template class will be added to the selected library.</li>
+</ol>
+
+<h3 id="addingyourowndesignobject" name="addingyourowndesignobject">Adding your own Design Objects</h3>
+<p>To add your own <em>Design objects</em> (window or report objects) to the <strong>Component Library</strong>.</p>
+<p>With the <code>Component Library</code> open in the <strong>F2 Browser</strong>:</p>
+<ol>
+ <li>Drag and drop any window class from your own library onto the <code>Component Library</code>, or create a new one in the <code>Component Library</code> and add some window objects to it. A quick way to create your own design components is to right-click on <code>_Field Components</code> in the <code>Components Library</code> and &gt; select <strong>Duplicate</strong>.</li>
+ <li>Press <kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Set the <code>$name</code> property. The name you assign will be the tooltip in the <strong>Component Store</strong>.</li>
+ <li>Set the <code>$iconcomponent</code> property for the window class to some unique icon. It will be the icon that shows up in the Component Store's window objects toolbar.</li>
+ <li>Right-click on the class, select <strong>Component Store Type...</strong>, set to <strong>Design objects</strong>.</li>
+ <li>Set the properties on any of the window objects inside the window class.</li>
+</ol>
+<p>To test what you've done.</p>
+<ol>
+ <li>Click the <strong>Hide Comps.lbs</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Open any window in design mode.</li>
+ <li>Press <kbd>F3</kbd> to open the <strong>Component Store</strong>. Your icon/name class should be in the <strong>Component Store</strong>'s toolbar. When you click on it, your design objects should be displayed in the <strong>Component Store</strong>.</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>I recommend adding your own design objects vs. modifying existing components. When a newer version of Omnis Studio is released, you simply copy and paste your own field components classes from the <code>Component Library</code> in the older version to the <code>Component Library</code> in the newer version. Doing this is a lot easier than hunting through the <code>_Field Components</code> and <code>_Report Components</code> classes and copy/pasting the individual objects from the older version to the newer version.</p>
+</aside>
+
+<h3 id="addingyourowngroup" name="addingyourowngroup">Adding your own Group</h3>
+<p>You can add your own <em>Group</em> to the <strong>Component Store</strong>, so that it will show up with it's own icon in the <strong>Component Store</strong>'s main toolbar.</p>
+<p>With the <code>Component Library</code> open in your <strong>F2 Browser</strong>:</p>
+<ol>
+ <li>Add/create a new class in the <code>Component Library</code>. (any class will work)</li>
+ <li>Right-click on the new class &gt; select <strong>Template</strong>.</li>
+ <li><kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Select <code>$componenticon</code> and select any icon by clicking on the droplist arrow.</li>
+ <li>Set the <code>$desc</code> property to something like, <kbd>My Group/1715~</kbd>. The word(s) preceeding the <code>/</code> (backslash) will be the group name, the number between the <code>/</code> and <code>~</code> is the iconid of the icon which will be displayed in the <strong>Component Store</strong> toolbar.</li>
+ <li>Add/create additional classes (must be of the same class type) to include in your group. Set their <code>$desc</code> property to <kbd>My Group/1715~</kbd></li>
+</ol>
+<p>To test what you've done.</p>
+<ol>
+ <li>Click the <strong>Hide Comps.lbs</strong> button in the <strong>F2 Browser</strong>.</li>
+ <li>Open any window in design mode.</li>
+ <li>By Omnis Studio magic the <strong>My Group</strong> icon 1715 appears at the end of the <strong>Component Store</strong> toolbar.</li>
+ <li>Click on the <strong>My Group</strong> icon in the toolbar. Your classes should show up in the <strong>Component Store</strong> with their own icons and tooltip names.</li>
+</ol>
+
+<h3 id="supercomponents" name="supercomponents">Super Components</h3>
+<p>If you are using multiple libraries and storing your superclasses in the main library, you will have discovered that creating subclasses of your superclasses in the other libraries is a bit of a pain.</p>
+<p>You right-click on the superclass and select <strong>Create subclass</strong>, and then name it. But then have to drag the subclass to the destination library, change the <code>$superclass</code> property to include the source library name, and then go back to the source library and delete the extra copy.</p>
+<p><em>Supercomponents</em> solves the problem and makes it really easy to create subclasses in any library! All you do is set the <code>$issupercomponent</code> property of the superclass to <code>kTrue</code>.</p>
+<p>After you have set the <code>$issupercomponent</code> property to <code>kTrue</code>, you can create a subclass of your supercomponent in any library as follows:</p>
+<ol>
+ <li>Select the target library or folder for the subclass in the <strong>F2 Browser</strong>.</li>
+ <li>Click the <strong>Class Wizard</strong> button.</li>
+ <li>Click the type of class you wish to create.</li>
+ <li>Click the <strong>Subclasses</strong> button. Omnis Studio will display all of the supercompoent classes it finds in the open libraries.</li>
+ <li>Select a supercomponent, enter the subclass class name, and click the <strong>Create</strong> button.<br>
+<br>
+Omnis Studio creates a subclass of the supercomponent you selected in the target library or folder you selected. Easy, eh?!</li>
+</ol>
+
+<h2 id="dataimportexport" name="dataimportexport">Data Import/Export</h2>
+<p>Importing data in Omnis Studio is easy and extremely fast. You can import data from a file into a list variable. You simply define the list columns to match the order of the data you wish to import, then tell Omnis Studio to import the data. Once the data is imported into the list variable you can loop through the list and process the data.</p>
+This section covers topics relating to importing and exporting data, and includes sample code and demos.
+
+<h3 id="exportdatatofile" name="exportdatatofile">Export Data to File</h3>
+<p>The following sample code makes a list of classes in the current library, prompts the user to enter a file name and location, and then exports the data to the file.</p>
+<pre class="code-block"><code>; Create a list of classes in the current library.
+
+Do $clib.$classes.$makelist($ref.$name,$ref.$classtype,$ref.$moddate) Returns List
+
+Do List.$cols.1.$name.$assign('name')
+
+Do List.$cols.2.$name.$assign('classtype')
+
+Do List.$cols.3.$name.$assign('moddate')
+
+
+
+; Prompt the user for a file name and location.
+
+Calculate Title as "Save Export Records As"
+
+Calculate cPath as "ClassesList.txt"
+
+; FileOps.$putfilename(path[,prompt,filter,initial-directory,appflags])
+
+Do FileOps.$putfilename(cPath,Title) Returns bContinue
+
+If bContinue
+
+   
+
+   ; Proceed with exporting the data to the file.
+
+   Begin reversible block
+
+   
+
+   Set print or export file name {[cPath]}
+
+   Prepare for export to file {Delimited (tabs)}
+
+   
+
+   End reversible block
+
+   
+
+   ; Export the list to the file.
+
+   Export data List
+
+   End export
+
+   
+
+   Close print or export file
+
+   
+
+   OK message (Icon) {Open the exported file using Excel or another spreadsheet program to check the contents.////[cPath]}
+
+End If
+
+
+
+Quit method kTrue</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to try out the code.
+
+<h3 id="importdatafromfile" name="importdatafromfile">Import Data from File</h3>
+<p>This method prompts the user to select an import file. The records are then imported into a predefined list variable.</p>
+<pre class="code-block"><code>; Make sure the exoprt data method has been run.
+
+Yes/No message (Icon) {You must first run the 'Export Data' demo, before running this Import data demo.////Have you run the 'Export Data' demo?}
+
+If flag true
+
+   
+
+   ; Define a list for importing the data.
+
+   Do List.$cols.$add('name',kCharacter,kSimplechar,500)
+
+   Do List.$cols.$add('classtype',kCharacter,kSimplechar,500)
+
+   Do List.$cols.3.$name.$assign('moddate')
+
+   
+
+   ; Prompt the user to select the file.
+
+   ; $getfilename(path[,prompt,filter,initial-directory,appflags])
+
+   Calculate Title as "Select the import file"
+
+   Do FileOps.$getfilename(cPath,Title,'*.txt',cPath) Returns bContinue
+
+   If bContinue
+
+      
+
+      Begin reversible block
+
+      
+
+      Set import file name {[cPath]}
+
+      Prepare for import from file {Delimited (tabs)}
+
+      
+
+      End reversible block
+
+      
+
+      Import data List
+
+      
+
+      Close import file
+
+      
+
+      OK message (Icon,Sound bell) {The import list has [List.$linecount] records.}
+
+   End If
+
+End If
+
+Quit method kTrue</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to try out the code.
+
+<h3 id="importingdatafromexcel" name="importingdatafromexcel">Importing Data from Excel</h3>
+<p>When importing multiple columns of data, I generally use a spreadsheet program like <strong>Excel</strong> to review and cleanup the data, and then save the spreadsheet as a tab delimited <em>text</em> file.</p>
+<p>You can then import the tab delimited text file into a list variable defined to match the <strong>Excel</strong> columns.</p>
+<p>There are some things you need to watch out with when importing data from text files saved from an Excel spreadsheet:</p>
+<ol>
+ <li><strong>Excel</strong> suppresses leading zeroes in fields that it regards as numbers. Thus Americal postal codes (aka ZIP codes) for the Eastern Coastal states are changed. Example: <code>00123</code> becomes <code>123</code>. This can be fixed with programming after import. <br>
+<br>
+<code>Calculate Company.PostalCode as jst(ImportedPostalCode,'-6p0')</code></li>
+ <li>There is feature in <strong>Excel</strong> which counters its propensity to strip preceding zeros. It involves formatting the columns with this type of data to <strong>Text</strong>. When you open a text file in <strong>Excel</strong>, the three part wizard asks several questions. On the third page of the wizard, choose <strong>Text</strong> for the relevant column.</li>
+ <li>Always double check exported and imported dates. They can get messed up by <strong>Excel</strong> misreading the date columns.</li>
+</ol>
+
+<h3 id="includingcolumnnamesinexp" name="includingcolumnnamesinexp">Including Column Names in Export File</h3>
+<p>You may want to include the column names at the top of your export data file. If all of the columns in your list variable were text columns you could simply add a line at the top of the list variable and calculate each column value to be the column name. However, there will be times when the list has date and number columns, so you need a better solution.</p>
+<p>One technique it to create a special column names row variable which has all character type columns and each column value in the row is the column name of the list variable which is being exported.</p>
+<p>You then first export the column names row variable, and then the actual export list variable.</p>
+<p>The following sample code demonstrates how this would be done.</p>
+<pre class="code-block"><code>; Create a list of classes in the current library.
+
+Do $clib.$classes.$makelist($ref.$name,$ref.$classtype,$ref.$moddate) Returns List
+
+Do List.$cols.1.$name.$assign('name')
+
+Do List.$cols.2.$name.$assign('classtype')
+
+Do List.$cols.3.$name.$assign('moddate')
+
+
+
+; Prompt the user for a file name and location.
+
+Calculate Title as "Save Export Records As"
+
+Calculate cPath as "ClassesList.txt"
+
+; FileOps.$putfilename(path[,prompt,filter,initial-directory,appflags])
+
+Do FileOps.$putfilename(cPath,Title) Returns bContinue
+
+If bContinue
+
+   
+
+   ; Proceed with exporting the data to the file.
+
+   Begin reversible block
+
+   
+
+   Set print or export file name {[cPath]}
+
+   Prepare for export to file {Delimited (tabs)}
+
+   
+
+   End reversible block
+
+   
+
+   ; Prepare a special row variable for exporting the column names.
+
+   ; Loop the the export list's columns.
+
+   Do List.$cols.$first() Returns rCol
+
+   While rCol
+
+      
+
+      ; Add a column to the row variable.
+
+      Do ColNamesRow.$cols.$add(rCol().$name,kCharacter,kSimplechar,1000)
+
+      
+
+      ; Set the value in the row to be the column name.
+
+      Calculate ColNamesRow.[rCol().$name] as rCol().$name
+
+      
+
+      Do List.$cols.$next(rCol) Returns rCol
+
+   End While
+
+   
+
+   ; Export the column names row.
+
+   Export data ColNamesRow
+
+   
+
+   ; Add an empty line to the top of the export list.
+
+   Do List.$addbefore(1)
+
+   
+
+   ; Export the list to the file.
+
+   Export data List
+
+   End export
+
+   
+
+   Close print or export file
+
+   
+
+   OK message (Icon) {Open the exported file using Excel or another spreadsheet program to check the contents.////[cPath]}
+
+End If
+
+
+
+Quit method kTrue</code></pre>
+<p>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to try out the code.</p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>One of the things you have to watch when including column names in the export file, is to <strong>not</strong> process them as <em>data</em> if you import the file. A technique I use for indentifying column names is to add XML style tags in the line before and after the column headings line.<br>
+<br>
+<code><br>
+&lt;columnnames&gt;<br>
+Column1Name Column2Name Column3Name ...<br>
+&lt;/columnnames&gt;<br>
+</code></p>
+</aside>
+
+<h3 id="exporttexttofile" name="exporttexttofile">Export Text to File</h3>
+<p>To export text to a file you can use the <code>FileOps</code> <em>external</em> object.</p>
+<p>The following sample code export a string of text to a text file.</p>
+<pre class="code-block"><code>; Prompt the user for a file name and location.
+
+Calculate Title as "Save Text as"
+
+Calculate cPath as "TempText.txt"
+
+; FileOps.$putfilename(path[,prompt,filter,initial-directory,appflags])
+
+Do FileOps.$putfilename(cPath,Title) Returns bContinue
+
+If bContinue
+
+   
+
+   ; oFileOpsExt.$createfile(cFile-path [,cFile-type,cCreator-type,bCreateres])
+
+   Do oFileOpsExt.$createfile(cPath) Returns FlagOK
+
+   If FlagOK
+
+      
+
+      Calculate Text as 'Hello World!'
+
+      Do oFileOpsExt.$writefile(Text) Returns FlagOK
+
+      
+
+   End If
+
+   Do oFileOpsExt.$closefile()
+
+   
+
+   OK message (Icon,Sound bell) {The text '[Text]' has been exported to the file.}
+
+End If
+
+Quit method kTrue</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to try out the code.
+
+<h3 id="importtextfromfile" name="importtextfromfile">Import Text from File</h3>
+<p>To import text from a file you can use the <code>FileOps</code> <em>external</em> object.</p>
+<p>The following sample code imports the contents of a text file into a character variable.</p>
+<pre class="code-block"><code>; Prompt the user to select the file.
+
+; $getfilename(path[,prompt,filter,initial-directory,appflags])
+
+Calculate Title as "Select a text file to import"
+
+Do FileOps.$getfilename(cPath,Title,'*.txt',cPath) Returns bContinue
+
+If bContinue
+
+   
+
+   ; oFileOpsExt.$openfile(cFile-path [,bReadonly])
+
+   Do oFileOpsExt.$openfile(cPath,bReadonly) Returns FlagOK
+
+   If FlagOK
+
+      Do oFileOpsExt.$readfile(Text) Returns FlagOK
+
+   End If
+
+   Do oFileOpsExt.$closefile()
+
+   
+
+   OK message (Icon,Sound bell) {The file has been imported into a character variable.////There variable contains [len(Text)] characters.}
+
+End If
+
+Quit method kTrue</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to try out the code.
+
+<h2 id="findandreplace" name="findandreplace">Find And Replace</h2>
+<p>The <strong>Find and Replace</strong> tool in Omnis Studio is a great help to developers. If you aren't already familiar with this tool you should get to know it. This section covers various topics related to the <strong>Find and Replace</strong> tool.</p>
+<p>Use the shortcut key combination <kbd>Ctrl/Cmnd+F</kbd> to open the <strong>Find and Replace</strong> window.</p>
+<p>The window defaults to a fairly small size. I recommend stretching the window to a fairly large size and resizing the first column in the log list so that it is about 10 cm (4 inches) wide. Also to be safe, check the <strong>Replace all in selected log lines only</strong> checkbox. After you do this right-click anywhere on the window and select <strong>Save Window Setup</strong>.</p>
+<p>Tab one lets you enter the find and replace criteria. Tab two lets you select the library and classes, or multiple libraries which you wish to search.</p>
+<p>After you enter the find and replace criteria, click the Find All button. The occurrences are listed in the log list.</p>
+<p>You can double-click on any line in the log and Omnis Studio will open the appropriate IDE window with the item selected.</p>
+You can select any line(s) in the log list and with <strong>Replace all in selected log lines only</strong> checked click the Replace All button. The find value will be replaced with the replace value for the selected lines if the replacement value is valid.
+
+<h3 id="regularexpresssions" name="regularexpresssions">Regular Expresssions</h3>
+<p>The <strong>Find and Replace</strong> dialog window has a check box for <strong>Regular Expressions</strong>.</p>
+<p><em>Regular expression</em> is a term from the Unix world and is often shortened to <em>regexps</em>.</p>
+<p>If you are not experienced with using the regexps (like me) the following tips and examples will be helpful.</p>
+<p>Most of us are familiar with using the <code>*</code> and <code>?</code> wildcard characters when listing files at the DOS prompt or Unix command line.</p>
+<p>With regular expresssions the meaning of the <code>*</code> and <code>?</code> are different and the dot <code>.</code> is added to the mix.</p>
+<p>The <code>*</code> character means any number of characters including none of the metacharacter that precedes the <code>*</code> character.</p>
+<p><code>t*</code> will find <code>t, tt, ttt</code><br>
+<code>t*</code> will not find <code>ta, tcp, tub</code></p>
+<p>The <code>.</code> (single dot) character means any single character</p>
+<p><code>ta.</code> will find <code>tab, tan, tab</code><br>
+<code>ta.</code> will not find <code>ta</code></p>
+<p>Combining the <code>.</code> and <code>*</code> together matches any number or any character.</p>
+<p><code>t.*</code> will find <code>t, tt, ttt, ta, tab, tan, tap</code></p>
+<p>If we want to find all the lines of code which use a <code>$search</code> within a <code>$search</code> the following regexps would do the trick:</p>
+<p><code>search.*search</code></p>
+<p>The <code>$</code> character is a special character used by regexps so you need to escape the <code>$</code> with a <code>\</code> backslash character if you want to include the actual <code>$</code> character in your regexps</p>
+<p><code>\$search.*\$search</code></p>
+<p>The <code>|</code> vertical bar character means <code>or</code></p>
+<p><code>tt|tan</code> will find <code>tt, ttt, tan, tank</code></p>
+This is only the tip of the iceburg of what you can do with regexps.
+
+<h3 id="advancedregexps" name="advancedregexps">Advanced regexps</h3>
+<p>Square brackets <code>[]</code> give you extra flexibility in your searches.</p>
+<p><code>gr[ae]y</code> will find <code>gray</code>, and <code>grey</code></p>
+<p><code>li[ce]en[sc]e</code> will find <code>license, licence, lisence, licence</code></p>
+<p><code>555-[0-9][0-9][0-9][0-9]</code> will find phone numbers beginning with <code>555-</code></p>
+<p><code>[Tt][Cc][Pp]</code> will find <code>TCP, tcp, TcP</code></p>
+<p>You can use more than one range.</p>
+<p><code>[0-5a-fA-F]</code> will find any number between 0 and 5 or a letter A to F or a to f</p>
+<p>The <code>^</code> character means begins with.</p>
+<p>Note: If you are searching comment lines remember they begin with the <code>;</code> character followed by 2 spaces.</p>
+<p><code>^;..555-</code> will find all the comment lines that begin with <code>555</code> (The dot . is a single character wildcard)</p>
+<p>The <code>$</code> character means ends with.</p>
+<p><code>$-1212</code> will find all the lines that end with <code>-1212</code></p>
+For more information on regexps check out <a href="http://www.regular-expressions.info/">http://www.regular-expressions.info</a>
+
+<h3 id="findandreplace-2" name="findandreplace">$findandreplace</h3>
+<p>Omnis Studio has a <code>$findandreplace</code> class method.</p>
+<p><code>$findandreplace(cFind,cReplace[,bIgnoreCase=kTrue,bWholeWord=kFalse,bRegExp=kFalse])</code></p>
+<p>Note the 4th optional parameter, <code>bRegExp</code>. If you send <code>bRegExp</code> as <code>kTrue</code> Omnis will allow you to use the power of regular expressions (regexps) in your find and replace notation! This makes it possible to do some pretty crazy find and replace code and save yourself a ton of work and time if you need to do some extensive changes to existing code. (Always work with a test copy of your library!)</p>
+<p>How about adding regexps intelligence to the correspondence module of an application you have written? With a little creative code you can use OMST's regexps engine for this feature. Here's how.</p>
+<ol>
+ <li>Create a bogus object class.</li>
+ <li>Copy the text you want to process to the <code>$desc</code> property of the object class</li>
+ <li>Send a <code>$findandreplace</code> regexps message to the class.</li>
+ <li>Copy the text back from the object class <code>$desc</code> property.</li>
+</ol>
+<p>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> to try it out.</p>
+<p>Here's the demo code.</p>
+<pre class="code-block"><code>; Correct the spelling of the word 'license' in the following string.
+
+
+
+Calculate InputString as 'license, licence, lisense, lisence'
+
+
+
+; Copy the string to the $desc property of the object class.
+
+Do $clib.$objects.oRegExps.$desc.$assign(InputString)
+
+
+
+; Use regexps for the 'find' parameter
+
+Calculate Find as 'li[cs]en[cs]e'
+
+
+
+Calculate Replace as 'license'
+
+
+
+; Send a $findandreplace message to the object class.
+
+; $findandreplace(cFind,cReplace[,bIgnoreCase=kTrue,bWholeWord=kFalse,bRegExp=kFalse])
+
+Do $clib.$objects.oRegExps.$findandreplace(Find,Replace,kFalse,kFalse,kTrue)
+
+
+
+; Copy back the $desc property of the object class.
+
+Calculate OutputString as $clib.$objects.oRegExps.$desc</code></pre>
+
+<h2 id="multiplelibraries" name="multiplelibraries">Multiple Libraries</h2>
+<p>I recommend that you build your application using multiple libraries. It makes your code a lot easier to view because the code is broken into logical groups (libraries). Instead of looking at a list of all the schemas, or all the file classes, or all the window classes, or all the report classes, in your entire application, using multiple libraries you just view the classes in, for example, the Accounts Payable library.</p>
+<p>There are just a few things to get used to/do differently with multiple libraries, but once you get those things set up, it's very easy to work with.</p>
+<p>You need a <em>main</em> library which the users double-click on to open your application. In the <code>$construct</code> of the <code>Startup_Task</code> of the main library, you call a method ie. <code>openLibraries</code>, which the automatically opens your sub-libraries.</p>
+<p>See the topic <strong>Directory Structure</strong> for a recommended way of organizing your sub-libaries in subfolders.</p>
+<p>In my app, the main library only contains <em>generic</em> code. Superclass tables, superclass windows, superclass objects are all stored in the main library. That way if there is a problem with a superclass, I go straight to the main library and can always find it there. Commonly used menus, toolbars, and objects are also stored in the main library.</p>
+<p>There's a couple things you have to watch with multiple libraries.</p>
+<ol>
+ <li>Set the <code>$defaultname</code> property of <strong>every</strong> library. If the <code>$defaultname</code> is not set, the library name will change if you or the user changes the file name. Changing the library name will break multi-library dependent code.</li>
+ <li>If you create a subclass in one library and then drag the class to another library, you must prefix the <code>$superclass</code> property of the class with the name of the library which contains the superclass. A better way to handle superclasses is to set the <code>$issupercomponent</code> property to <code>kTrue</code> and create the subclass through the <strong>Class Wizard</strong>. See the <strong>Super Components</strong> topic for more information.</li>
+ <li>Set the $designtaskname property in all your windows, reports, objects to the main library startup task. In my application, the main library default name is 'CSP', so all my Window, Report, Table, Schema, object classes have the $designtaskname property set to "CSP.Startup_Task".</li>
+ <li>If you need to access a window, report, or object class in a different library, the <code>$external</code> property of the class must be set to <code>kTrue</code>, otherwise it won't be visible in design mode and won't be accessible in runtime mode. Omnis Studio defaults new classes to <code>$external=kTrue</code>. You can set <code>$external</code> to <code>kFalse</code> if you don't want the class to be visible or accessible from outside of the library.</li>
+ <li>Be aware of the current task instance (<code>$ctask</code>). Unless you need multiple tasks, just run your application under the main library's <code>Startup_Task</code> task instance... the one that automatically opens when the main library is opened. </li>
+ <li>When you open sub-libraries from your main library check the <code>Do not close others</code> and <code>Do not open startup task</code> options. This will prevent the sub-libraries from having their own tasks. You can even go so far as to delete the <code>Startup_Task</code> class from your sub-libraries. To make my life easier for the developer I put a modified copy of the main library <code>Startup_Task</code> in each sub-library so that the main library <code>Startup_Task</code> task variables are <em>visible</em> to all the classes in each sub-library in design mode. In the sub-libraries I delete all of the <code>Startup_Task</code> methods and then add a $construct method with a single line of code which immediately closes the task instance. <code>Do $cinst.$close()</code></li>
+</ol>
+<p>Think of the task instance as a <em>container of instances</em>. When you open your main library it automatically opens up a task instance. When you install a menu from the task instance, the menu instance is <em>contained</em> in the task instance. When you use that menu to open a window (in the same library, or another library), that window instance is now also <em>contained</em> in the task instance. Being part of the task instance gives anything within the task access to the task variables. They are said to be in <em>scope</em> of the task.</p>
+<p>If you are working in development mode on a window in a sub library and you <kbd>Ctrl/Cmnd+T</kbd> to open the window instance, you will find if you step through code that is run by the window, the task variables in the main library's startup task instance are <em>out of scope</em>. You can't access them. That is because the window instance was not opened by something which was contained in to the main library startup task instance. When you did a Ctrl/Cmnd+T to open the window instance the window instance was probably opened in the default task. Runtime users don't get the chance to do this, it's more when you are developing that you run into this.</p>
+Multi-libraries, I strongly recommend them! There's lots of advantages, very few disadvantages. Easy to do. See the sample code and demo in this section for <strong>Open Sub-Libraries</strong>.
+
+<h3 id="directorystructure" name="directorystructure">Directory Structure</h3>
+<p>There are many ways to set up your directory structure for multiple libraries.</p>
+<p>Here is a sample multi-library file structure which I use for my applications.</p>
+<p>(<code>&gt;</code> character is used for indenting)</p>
+<p><br>
+MyApp (folder)<br>
+<br>
+&gt; open_MyApp.lbs<br>
+<br>
+&gt; libraries (folder)<br>
+<br>
+&gt; &gt; MainLibrary.lbs<br>
+<br>
+&gt; &gt; modules (folder)<br>
+<br>
+&gt; &gt; &gt; SubLibrary1.lbs<br>
+&gt; &gt; &gt; SubLibrary2.lbs<br>
+</p>
+<p>The user double-clicks <span>open_MyApp.lbs</span>, its <code>Startup_Task $construct</code> method looks for a <span>libraries</span> folder within the same parent folder and then opens any libraries <em>directly</em> contained in the <span>libraries</span> folder. In this case, there is only one library, <span>MainLibrary.lbs</span>. The <code>Startup_Task</code> of <code>MainLibrary</code> looks for a <span>modules</span> folder within the same parent folder and then opens any libraries directly contained in the <span>modules</span> folder.</p>
+<p>You could have other folders within the <span>libraries</span> folder that contain special utilities or demo libraries.</p>
+<p>When the main library is closed, the <code>$destruct</code> method of its <code>Startup_Task</code> closes any libraries who's <code>$pathname</code> is within the main library's parent folder.</p>
+<p>In the <span>studiotips/demos</span> folder there is a <span>multi_library</span> folder which gives you an idea of how you can set it up. Double-clicking on <span>open_MyApp.lbs</span> opens <span>/libraries/MainLib.lbs</span> which then opens a main window. The main window has an <strong>Open Sub-Libraries</strong> button which opens the modules and a window in each of the modules.</p>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to open the multi-library demo. Feel free to experiment with the multi-library demo.
+
+<h3 id="opensublibraries" name="opensublibraries">Open Sub-Libraries</h3>
+<p>This method is in the main library and is used to open all the sub-libraries. The sub-libraries are located in the <span>modules</span> folder which is located within the same parent folder as the main library.</p>
+Click the <strong>Run Demo</strong> method in the <strong>StudioTips Browser</strong> window and then look at the <code>oOpenLibraries</code> object class in the <code>MainLib</code>.
+
+<h3 id="autoupdater" name="autoupdater">AutoUpdater</h3>
+<p>Tired of manually uploading new versions of your software to the server, telling users to download the updates, and then having users mess up on the relatively simply job of dragging the updated version from the server to their computer?</p>
+<p>Here's a strategy that I use with my multi-library applications, that has relieved me of all of the above.</p>
+<p>Rather than having the users directly open the main library of your application have them double-click on an <strong>AutoUpdater</strong> library. Place your application's libraries in a <span>libraries</span> subfolder. See the <strong>Directory Structure</strong> topic for a suggested folder structure.</p>
+<p>When the user opens the <strong>AutoUpdater</strong> library on their local computer, it first checks a <em>files server</em> for any newer version libraries, downloads them to the local computer, and then proceeds with opening the main library. The main library's <code>Startup_Task</code> then automatically opens all the sub-libraries on the user's local computer.</p>
+<p>I developed a utility called <strong>AutoUpdater</strong> which does all of the above plus the following extra features:</p>
+<ol>
+ <li>Each time <strong>AutoUpdater</strong> is opened it compares the subfolder structure and files specified on the files server to its own subfolder structure and files and automatically creates any new subfolders and downloads any new files. Initially all you need on the user's computer is the <span>AutoUpdater.lbs</span> file in an empty folder. The first time <strong>AutoUpdater</strong> is opened it will automatically download all the subfolders and files from the files server.</li>
+ <li>Allows the developer to easily upload newer version libraries to the files server as stable or beta release libraries.</li>
+ <li>Allows the runtime user to switch from stable to beta release versions of the libraries.</li>
+ <li>Support using FTP or a database as the files server.</li>
+ <li>Users can be given a <strong>Check for Updates...</strong> menu option.</li>
+</ol>For more information visit <a href="http://www.studiotips.net/docs/autoupdater/autoupdater.html">http://www.studiotips.net/docs/autoupdater/autoupdater.html</a>
+
+<h2 id="speedingupstudio" name="speedingupstudio">Speeding up Studio</h2>
+<p>If you are converting an existing Omnis Classic application to Omnis Studio you might be in for a surprise... your application will likely run slower in Omnis Studio than it did in Omnis Classic.</p>
+<p>Studio gives you lots of neat new objects and features and it gives you an object-oriented programming development tool, but there is a price to pay.</p>
+<p>This section provide information on things you can do in Omnis Studio to help your application run quicker.</p>
+<p>If you know of additional things or have additional information please email me.</p>
+<p>COMMENTS BY REG PALING (a snip from the List Server)</p>
+<p>Occasionally in the past we've had a lister getting into a panic about performance of their new Studio app because they made a few design decisions which didn't work well on the first attempt, and with help from the list they've made a few adjustments and it has all been sweet.</p>
+<p>So, with Studio you do have to design carefully to avoid creating structures that get bogged down in too many levels of processing. If you really need to create complexity, then don't be shy about demanding the fastest possible hardware to run it on. It's your choice as a designer: create simple structures and they will run fine on six-year-old hardware, or create complex structures which require a newer-generation machine.</p>
+<p>For those who have simple applications, the conversion from O7 to Studio can be fairly easy. For those with complex applications in O7, think about how much time and effort you applied to fine-tuning your application, but then don't expect that same fine-tuning is going to work well in Omnis Studio - maybe the opposite, and you'll have to put in double effort to dismantle all that work and then re-do it.</p>
+All in all, it's worth the move, and we just need to unlearn some habits and learn a few new ones. Cheers, Reg.
+
+<h3 id="complexgrids" name="complexgrids">Complex Grids</h3>
+<p>There have been complaints about the <em>wave effect</em> redraw of complex grids. You can do almost anything with a complex grid, but as the name states, they are complex. Each line of a complex grid is in effect a separate <em>instance</em>. A 100 line complex grid has 100 line <em>instances</em>. Each instance can have exceptions for each field inside of it.</p>
+<p>I use complex grids whenever I want the user to be able to edit data directly in a list. (Purchase Order items, AR and AP Invoice items, etc.) Fortunately, the complex grids in my application are generally under 10-40 lines so I haven't hit the <em>slow redraw wave effect</em> that others complain about.</p>
+If you are using 100+ line complex grids with lots of exceptions and <code>$event</code> methods you might get frustrated with complex grids.
+
+<h3 id="maxcachedclasses" name="maxcachedclasses">Max Cached Classes</h3>
+<p>In the Omnis Studio <strong>Preferences</strong> , there is a property <code>$maxcachedclasses</code>. I believe Omnis defaults it to 100. Bump it up to 200 or higher. You can experiment with different settings.</p>
+<p>Before Omnis added this property my application would run slower and slower the longer I used it until finally I'd have to quit and restart Omnis Studio. If you find your application running slower the longer you run it ... there's a good chance you need to bump <strong>$maxcachedclasses</strong> up. To set this for runtime users I set it using notation in the main library's <code>Startup_Task</code>.</p>
+<p>There is no clear answer on the best setting for this property. The default is <code>100</code>. At the time of writing this tip I have set to <code>200</code> in the <code>Startup_Task</code> of my main library to make sure runtime users of my application are automatically set to <code>200</code>.</p>
+<p><code>Do $prefs.$maxcachedclasses.$assign(200)</code></p>
+<p>Setting <code>$maxcachedclasses</code> to some wildly high number is not advisable as it could start to hamper performance.</p>
+<p><strong>Advice from Tech Support</strong></p>
+<p>Some developers have noticed that issuing <code>$definefromsqlclass</code> causes a sizeable performance hit.</p>
+<p>At present we are unable to fully explain exactly what is happening here. Our thought is that this may be connected to class caching. In that the SQL classes are not in the cache and must be read from disk. This may mean that you need to adjust <code>$prefs.$maxcachedclasses</code> to remove this problem. We have not seen the problem and therefore this may not be the case.</p>
+<p>I include the details on the sys functions that may be used to analyse the caching performance.</p>
+<p><code>sys(190)</code> returns the number of times Omnis has loaded a class from disk and added it to the memory class cache.</p>
+<p><code>sys(191)</code> returns the number of times Omnis deleted a memory class cache entry, when it added a<br>
+class to the cache, meaning that the class deleted from the cache may need to be reloaded.</p>
+<code>sys(190)</code> and <code>sys(191)</code> provide information you can use to monitor the impact of changing the <code>$maxcachedclasses</code> preference. Too low a value for this preference may result in a performance hit, due to too many classes being repeatedly loaded from disk.
+
+<h3 id="omnissql" name="omnissql">OmnisSQL</h3>
+<p>The Omnis data file is a helpful SQL learning tool, it's free, and it works good, but don't expect it to work like Oracle, MySQL, or FrontBase.</p>
+<p>OMNISSQL will bog down if you include too many arguments in your SQL select, include an <code>ORDER BY</code>, or try join too many tables.</p>
+If you are running into speed issues with the Omnis data file switch to using a real RDBMS. At the time of writing this FrontBase is free so why not download and install it and enjoy all the benefits of a real RDBMS. (primary and foreign key integrity, commit and rollback, etc.) It might take a few days to adapt to a real RDBMS but the benefits are tremendous.
+
+<h3 id="subwindows" name="subwindows">Subwindows</h3>
+<p>If you load up a window with 100+ fields using tab panes and/or page panes opening the window will seem to take forever. The reason is that the Omnis Studio supports multiple window instances, superclass/subclass structure, a <code>$construct</code> for every field in the window, etc. All that neat object-oriented programming stuff comes at a price.</p>
+<p>The solution I found is to use tab panes and page panes. Each layer of the tab/page pane has an empty subwindow field set to kEFposClient and the <code>$classname</code> left blank. Opening a window like this is very fast. :-)</p>
+<p>Using notation you <code>$assign</code> the <code>$classname</code> for the tab/page panes only as the user requests to do so. So in reality tab/page pane 1 will have its <code>$classname</code> set when you open the window. When the user clicks on a different tab you intercept the click and set the <code>$classname</code>.</p>
+<pre class="code-block"><code>; $event method of tab pane with empty subwindows on each pane.
+
+On evTabClicked
+
+Switch pTabNumber
+
+   Case 2
+
+      Do $cinst.$objs.TabPane.$objs.SubWin2.$classname.$assign('wSubwindowNameB')
+
+   Case 3
+
+      Do $cinst.$objs.TabPane.$objs.SubWin2.$classname.$assign('wSubwindowNameC')
+
+End Switch</code></pre>
+This stratgy keeps your window classes light and <em>flat</em>. Using subwindows also allows you to reuse the same window in many places. I have a single headed list subwindow that is instantiated for virtually every headed list in my application ... it's properties are assigned notationally on the fly.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="../5_lists/5_lists_row_sendall.html"><span>Previous</span><strong>Row Sendall</strong></a><a class="pager-next" href="1_misc.html"><span>Next</span><strong>Misc</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#misc">Misc</a></li><li class="outline-level-3"><a href="#booleanlogicinexpressions">Boolean Logic in expressions</a></li><li class="outline-level-3"><a href="#callinganyclassmethod">Calling any class method</a></li><li class="outline-level-3"><a href="#changeidefontsizes">Change IDE Font Sizes</a></li><li class="outline-level-3"><a href="#codeclasses">Code Classes</a></li><li class="outline-level-3"><a href="#convertnumberstotext">Convert Numbers to Text</a></li><li class="outline-level-3"><a href="#deletestubbornivar">Delete stubborn ivar</a></li><li class="outline-level-3"><a href="#descriptionpropertydesc">Description Property - $desc</a></li><li class="outline-level-3"><a href="#developervsruntimeversion">Developer vs. Runtime Versions</a></li><li class="outline-level-3"><a href="#doredirect">Do redirect</a></li><li class="outline-level-3"><a href="#installsizeofomnisstudio">Install Size of Omnis Studio</a></li><li class="outline-level-3"><a href="#localizedversionsofomnis">Localized Versions of Omnis</a></li><li class="outline-level-3"><a href="#openpdffile">Open PDF File</a></li><li class="outline-level-3"><a href="#optimizemethod">Optimize Method</a></li><li class="outline-level-3"><a href="#showsystemfocusmacosx">Show System Focus Mac OS X</a></li><li class="outline-level-3"><a href="#testingitemreferences">Testing Item References</a></li><li class="outline-level-3"><a href="#trappingnullblankorzero">Trapping Null, Blank, or Zero</a></li><li class="outline-level-3"><a href="#updatingtonewversionomnis">Updating to New Version Omnis Studio - Keeping Preference</a></li><li class="outline-level-3"><a href="#usefieldreforreturnvalue">Use Field Ref or Return Value?</a></li><li class="outline-level-3"><a href="#evalfinderror">eval() Find Error</a></li><li class="outline-level-2"><a href="#componentstore">Component Store</a></li><li class="outline-level-3"><a href="#modifyingexistingcomponen">Modifying Existing Components</a></li><li class="outline-level-3"><a href="#addingyourownclasses">Adding your own Classes</a></li><li class="outline-level-3"><a href="#addingyourowndesignobject">Adding your own Design Objects</a></li><li class="outline-level-3"><a href="#addingyourowngroup">Adding your own Group</a></li><li class="outline-level-3"><a href="#supercomponents">Super Components</a></li><li class="outline-level-2"><a href="#dataimportexport">Data Import/Export</a></li><li class="outline-level-3"><a href="#exportdatatofile">Export Data to File</a></li><li class="outline-level-3"><a href="#importdatafromfile">Import Data from File</a></li><li class="outline-level-3"><a href="#importingdatafromexcel">Importing Data from Excel</a></li><li class="outline-level-3"><a href="#includingcolumnnamesinexp">Including Column Names in Export File</a></li><li class="outline-level-3"><a href="#exporttexttofile">Export Text to File</a></li><li class="outline-level-3"><a href="#importtextfromfile">Import Text from File</a></li><li class="outline-level-2"><a href="#findandreplace">Find And Replace</a></li><li class="outline-level-3"><a href="#regularexpresssions">Regular Expresssions</a></li><li class="outline-level-3"><a href="#advancedregexps">Advanced regexps</a></li><li class="outline-level-3"><a href="#findandreplace-2">$findandreplace</a></li><li class="outline-level-2"><a href="#multiplelibraries">Multiple Libraries</a></li><li class="outline-level-3"><a href="#directorystructure">Directory Structure</a></li><li class="outline-level-3"><a href="#opensublibraries">Open Sub-Libraries</a></li><li class="outline-level-3"><a href="#autoupdater">AutoUpdater</a></li><li class="outline-level-2"><a href="#speedingupstudio">Speeding up Studio</a></li><li class="outline-level-3"><a href="#complexgrids">Complex Grids</a></li><li class="outline-level-3"><a href="#maxcachedclasses">Max Cached Classes</a></li><li class="outline-level-3"><a href="#omnissql">OmnisSQL</a></li><li class="outline-level-3"><a href="#subwindows">Subwindows</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Other Functions — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="1_functions.html">Functions</a></li><li><a href="2_data_functions.html">Date Functions</a></li><li><a href="3_file_ops.html">FileOps</a></li><li><a href="4_font_ops.html">FontOps</a></li><li><a href="5_string_functions.html">String Functions</a></li><li><a href="6_sys_functions.html">Sys Functions</a></li><li><a href="7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="9_other_functions.html" aria-current="page">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Functions</span><span aria-hidden="true">/</span><span aria-current="page">Other Functions</span></nav>
+    <p class="original-link"><a href="../../3_functions/9_other_functions.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_functions_all_contents.html"> Functions </a>   &gt;   Other Functions</p>
+
+<h2 id="otherfunctions" name="otherfunctions">Other Functions</h2>
+<p>There are some many functions in Omnis Studio, we tend to forget about some of them.</p>
+<p>I had created a "$retRemoveLeadingTrailingSpaces" method that used the mid() function in two While loops. I was proud of this fine function until Rudolf Bargholz pointed out the "trim()". Wow ... trim() did the job a lot easier in a single line of code and has all kinds of flexibility.</p>
+This topic covers some of the handy Omnis Studio functions not covered by the other topics in this section.
+
+<h3 id="isclearisclear" name="isclearisclear">isclear - Is Clear</h3>
+<pre class="code-block"><code>isclear(expression|fieldname)</code></pre>
+<p>Returns true if the expression or field has value NULL, zero (for numeric data types only) or empty.</p>
+<p>Testing a value that can be null is always tricky. If you set a variable to a null value, then some comparison tests using the normal operators (<code>= &lt; &gt;</code>) will fail because null is not a value. For example:</p>
+<pre class="code-block"><code>Calculate NumVar as #NULL
+
+If NumVar&lt;&gt;5
+
+   Breakpoint {You will miss this breakpoint because null is not a value.}
+
+Else
+
+   Breakpoint {You will end up at this breakpoint because null is not a value.}
+
+End If
+
+Quit method </code></pre>
+<p>The <code>isclear()</code> function is handy where you want to test whether a value is null, empty, or zero (test for zero is only done for numeric variables. Trying to test for null, empty, or zero in a single line is very difficult to do (you have to use a pick function).</p>
+<p><strong>GOTCHA</strong>: Do not use the <code>isclear()</code> function inline with an <code>OR</code> test. The following <code>If/Else</code> will go to the <code>Else</code></p>
+<pre class="code-block"><code>Calculate NumVar as #NULL
+
+If isclear(NumVar)|NumVar&gt;5 
+
+  ; assume it is null, zero, or greater than 5
+
+Else
+
+ ; assume it is non-null and less than or equal to 5
+
+End if</code></pre>
+<p>...because it will evaluate to:</p>
+<p><code>If TRUE | NULL</code></p>
+<p>...which is <code>NULL</code></p>
+So you go to the else part... because you have ended up with something that was not <code>TRUE</code>.
+
+<h3 id="isnullisnull" name="isnullisnull">isnull - Is Null</h3>
+<pre class="code-block"><code>isnull(expression|fieldname)</code></pre>
+<p>Returns true if the expression or field has value of NULL.</p>
+<p>Testing a value that can be null is always tricky. If you set a variable to a null value, then some comparison tests using the normal operators (<code>= &lt; &gt;</code>) will fail because null is not a value. For example:</p>
+<pre class="code-block"><code>Calculate NumVar as #NULL
+
+If NumVar&lt;&gt;5
+
+   Breakpoint {You will miss this breakpoint because null is not a value.}
+
+Else
+
+   Breakpoint {You will end up at this breakpoint because null is not a value.}
+
+End If
+
+Quit method </code></pre>
+<p><strong>GOTCHA</strong>: Do not use the <code>isnull()</code> function inline with an <code>OR</code> test. The following <code>If/Else</code> will go to the <code>Else</code></p>
+<pre class="code-block"><code>Calculate NumVar as #NULL
+
+If isnull(NumVar)|NumVar&gt;5 
+
+  ; assume it is null or greater than 5
+
+Else
+
+ ; assume it is non-null and less than or equal to 5
+
+End if</code></pre>
+<p>...because it will evaluate to:</p>
+<p><code>If TRUE | NULL</code></p>
+<p>...which is <code>NULL</code></p>
+So you go to the else part... because you have ended up with something that was not <code>TRUE</code>.
+
+<h3 id="modmodulus" name="modmodulus">mod - Modulus</h3>
+<pre class="code-block"><code>mod(number1,number2)</code></pre>
+<p>Returns the remainder of a number division, that is, when number1 is divided by number2 to produce a remainder; it is a true modulus function.</p>
+<pre class="code-block"><code>Calculate Remainder as mod(6,4) ;; Returns 2
+
+
+
+Calculate Remainder as mod(4,6) ;; Returns 4
+
+
+
+Calculate Remainder as mod(-5,-2) ;; Returns -1
+
+
+
+Calculate Remainder as mod(4,2) ;; Returns 0</code></pre>
+
+<h3 id="msgcancelledmessagecancelled" name="msgcancelledmessagecancelled">msgcancelled - Message Cancelled</h3>
+<p>Use this function to detect if the user cancels in a Yes/No or No/Yes message which has the optional <strong>Cancel</strong> button checked.</p>
+Yes/No message (Cancel button) {Do you want to proceed?}<br>
+If flag false<br>
+If msgcancelled()<br>
+user chose Cancel<br>
+Else<br>
+user chose No<br>
+End If<br>
+Else<br>
+user chose Yes<br>
+End If
+
+<h3 id="pickpick" name="pickpick">pick - Pick</h3>
+<pre class="code-block"><code>pick(number,value0,value1[,value2]...) </code></pre>
+<p>Selects an item from a list of values (strings or numbers) depending on the value or result of the number argument. The number argument is rounded to an integer and used to select the item. value0 is returned if the result is 0, value1 if the result is 1, value2 if the result is 2, and so on.</p>
+<p>If the number is less than zero or greater than the number of values in the list, an empty value is returned. Note the list of values can be a mixture of string and numeric values.</p>
+I find pick() to work great for working with radio button results, picking day or month short forms, and for concatenating fields where some of the field values might be empty.
+
+<h3 id="rndround" name="rndround">rnd - Round</h3>
+<pre class="code-block"><code>rnd(Value,DecimalPlaces)</code></pre>
+<pre class="code-block"><code>Calculate RoundedValue as rnd(2.105693,5) ;; Returns�2.10569
+
+Calculate RoundedValue as rnd(2.105693,3) ;; Returns�2.106
+
+Calculate RoundedValue as rnd(0.5,1) ;; Returns�1</code></pre>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>The return value of the <code>rnd()</code> function is a character string. This is the only representation of the returned number guaranteed to hold the result correctly, due to potential floating point inaccuracies. You need to be careful when comparing the return values of two calls to rnd(), since the return values are character strings, and will be compared as strings.</p>
+</aside><p>The <code>rnd()</code> function in Omnis does <strong>not</strong> round to the <em>left</em> of the decimal place. <strong>Excel</strong> does this with negative parameter values: <code>-1,-2,-3</code>. You can round to the left of the decimal place by:</p>
+<ol>
+ <li>Multiplying the value by <code>.1, .01, .001</code></li>
+ <li>Rounding the multiplied value to zero decimal places.</li>
+ <li>Multiplying the result by <code>10,100,1000, </code></li>
+</ol>
+<p>The above can be compressed into one-liners as follows:</p>
+<pre class="code-block"><code>; Round to the left of the decimal. Nearest 10.
+
+Calculate RoundedValue as rnd(1386*.1,0)*10 ;; Returns�1390
+
+
+
+; Round to the left of the decimal. Nearest 100.
+
+Calculate RoundedValue as rnd(1386*.01,0)*100 ;; Returns�1400
+
+
+
+; Round to the left of the decimal. Nearest 1000.
+
+Calculate RoundedValue as rnd(1386*.001,0)*1000 ;; Returns�1000</code></pre>
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="8_sys_functions_hardware.html"><span>Previous</span><strong>Sys Functions - Hardware</strong></a><a class="pager-next" href="../4_internet/0_internet_all_contents.html"><span>Next</span><strong>Internet (All Contents)</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#otherfunctions">Other Functions</a></li><li class="outline-level-3"><a href="#isclearisclear">isclear - Is Clear</a></li><li class="outline-level-3"><a href="#isnullisnull">isnull - Is Null</a></li><li class="outline-level-3"><a href="#modmodulus">mod - Modulus</a></li><li class="outline-level-3"><a href="#msgcancelledmessagecancelled">msgcancelled - Message Cancelled</a></li><li class="outline-level-3"><a href="#pickpick">pick - Pick</a></li><li class="outline-level-3"><a href="#rndround">rnd - Round</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

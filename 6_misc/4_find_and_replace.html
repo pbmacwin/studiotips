@@ -1,0 +1,92 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en style><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/misc/findandreplace.html 
+ saved date: Thu Dec 17 2026 13:58:54 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Find And Replace</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}kbd{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt;text-decoration:underline;color:black}li{padding-bottom:10px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.omcomment{color:red}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/misc/findandreplace.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/misc/index.html> Misc </a> &nbsp; &gt; &nbsp; Find And Replace</p>
+<a name=findandreplace>
+<h2>Find And Replace</h2>
+<p>The <span class=nav>Find and Replace</span> tool in Omnis Studio is a great help to developers. If you aren't already familiar with this tool you should get to know it. This section covers various topics related to the <span class=nav>Find and Replace</span> tool.</p>
+<p>Use the shortcut key combination <kbd>Ctrl/Cmnd+F</kbd> to open the <span class=nav>Find and Replace</span> window.</p>
+<p>The window defaults to a fairly small size. I recommend stretching the window to a fairly large size and resizing the first column in the log list so that it is about 10 cm (4 inches) wide. Also to be safe, check the <span class=nav>Replace all in selected log lines only</span> checkbox. After you do this right-click anywhere on the window and select <span class=nav>Save Window Setup</span>.</p>
+<p>Tab one lets you enter the find and replace criteria. Tab two lets you select the library and classes, or multiple libraries which you wish to search.</p>
+<p>After you enter the find and replace criteria, click the Find All button. The occurrences are listed in the log list.</p>
+<p>You can double-click on any line in the log and Omnis Studio will open the appropriate IDE window with the item selected.</p>
+You can select any line(s) in the log list and with <span class=nav>Replace all in selected log lines only</span> checked click the Replace All button. The find value will be replaced with the replace value for the selected lines if the replacement value is valid.
+</a><a name=regularexpresssions>
+<h3>Regular Expresssions</h3>
+<p>The <span class=nav>Find and Replace</span> dialog window has a check box for <span class=nav>Regular Expressions</span>.</p>
+<p><em>Regular expression</em> is a term from the Unix world and is often shortened to <em>regexps</em>.</p>
+<p>If you are not experienced with using the regexps (like me) the following tips and examples will be helpful.</p>
+<p>Most of us are familiar with using the <span class=code>*</span> and <span class=code>?</span> wildcard characters when listing files at the DOS prompt or Unix command line.</p>
+<p>With regular expresssions the meaning of the <span class=code>*</span> and <span class=code>?</span> are different and the dot <span class=code>.</span> is added to the mix.</p>
+<p>The <span class=code>*</span> character means any number of characters including none of the metacharacter that precedes the <span class=code>*</span> character.</p>
+<p><span class=code>t*</span> will find <span class=code>t, tt, ttt</span><br>
+<span class=code>t*</span> will not find <span class=code>ta, tcp, tub</span></p>
+<p>The <span class=code>.</span> (single dot) character means any single character</p>
+<p><span class=code>ta.</span> will find <span class=code>tab, tan, tab</span><br>
+<span class=code>ta.</span> will not find <span class=code>ta</span></p>
+<p>Combining the <span class=code>.</span> and <span class=code>*</span> together matches any number or any character.</p>
+<p><span class=code>t.*</span> will find <span class=code>t, tt, ttt, ta, tab, tan, tap</span></p>
+<p>If we want to find all the lines of code which use a <span class=code>$search</span> within a <span class=code>$search</span> the following regexps would do the trick:</p>
+<p><span class=code>search.*search</span></p>
+<p>The <span class=code>$</span> character is a special character used by regexps so you need to escape the <span class=code>$</span> with a <span class=code>\</span> backslash character if you want to include the actual <span class=code>$</span> character in your regexps</p>
+<p><span class=code>\$search.*\$search</span></p>
+<p>The <span class=code>|</span> vertical bar character means <span class=code>or</span></p>
+<p><span class=code>tt|tan</span> will find <span class=code>tt, ttt, tan, tank</span></p>
+This is only the tip of the iceburg of what you can do with regexps.
+</a><a name=advancedregexps>
+<h3>Advanced regexps</h3>
+<p>Square brackets <span class=code>[]</span> give you extra flexibility in your searches.</p>
+<p><span class=code>gr[ae]y</span> will find <span class=code>gray</span>, and <span class=code>grey</span></p>
+<p><span class=code>li[ce]en[sc]e</span> will find <span class=code>license, licence, lisence, licence</span></p>
+<p><span class=code>555-[0-9][0-9][0-9][0-9]</span> will find phone numbers beginning with <span class=code>555-</span></p>
+<p><span class=code>[Tt][Cc][Pp]</span> will find <span class=code>TCP, tcp, TcP</span></p>
+<p>You can use more than one range.</p>
+<p><span class=code>[0-5a-fA-F]</span> will find any number between 0 and 5 or a letter A to F or a to f</p>
+<p>The <span class=code>^</span> character means begins with.</p>
+<p>Note: If you are searching comment lines remember they begin with the <span class=code>;</span> character followed by 2 spaces.</p>
+<p><span class=code>^;..555-</span> will find all the comment lines that begin with <span class=code>555</span> (The dot . is a single character wildcard)</p>
+<p>The <span class=code>$</span> character means ends with.</p>
+<p><span class=code>$-1212</span> will find all the lines that end with <span class=code>-1212</span></p>
+For more information on regexps check out </a><a href=http://www.regular-expressions.info/>http://www.regular-expressions.info</a>
+<a name=findandreplace>
+<h3>$findandreplace</h3>
+<p>Omnis Studio has a <span class=code>$findandreplace</span> class method.</p>
+<p><span class=code>$findandreplace(cFind,cReplace[,bIgnoreCase=kTrue,bWholeWord=kFalse,bRegExp=kFalse])</span></p>
+<p>Note the 4th optional parameter, <span class=code>bRegExp</span>. If you send <span class=code>bRegExp</span> as <span class=code>kTrue</span> Omnis will allow you to use the power of regular expressions (regexps) in your find and replace notation! This makes it possible to do some pretty crazy find and replace code and save yourself a ton of work and time if you need to do some extensive changes to existing code. (Always work with a test copy of your library!)</p>
+<p>How about adding regexps intelligence to the correspondence module of an application you have written? With a little creative code you can use OMST's regexps engine for this feature. Here's how.</p>
+<ol>
+ <li>Create a bogus object class.</li>
+ <li>Copy the text you want to process to the <span class=code>$desc</span> property of the object class</li>
+ <li>Send a <span class=code>$findandreplace</span> regexps message to the class.</li>
+ <li>Copy the text back from the object class <span class=code>$desc</span> property.</li>
+</ol>
+<p>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> to try it out.</p>
+<p>Here's the demo code.</p>
+<p class=code><span class=omcomment>; Correct the spelling of the word 'license' in the following string.</span><br>
+<br>
+Calculate InputString as 'license, licence, lisense, lisence'<br>
+<br>
+<span class=omcomment>; Copy the string to the $desc property of the object class.</span><br>
+Do $clib.$objects.oRegExps.$desc.$assign(InputString)<br>
+<br>
+<span class=omcomment>; Use regexps for the 'find' parameter</span><br>
+Calculate Find as 'li[cs]en[cs]e'<br>
+<br>
+Calculate Replace as 'license'<br>
+<br>
+<span class=omcomment>; Send a $findandreplace message to the object class.</span><br>
+<span class=omcomment>; $findandreplace(cFind,cReplace[,bIgnoreCase=kTrue,bWholeWord=kFalse,bRegExp=kFalse])</span><br>
+Do $clib.$objects.oRegExps.$findandreplace(Find,Replace,kFalse,kFalse,kTrue)<br>
+<br>
+<span class=omcomment>; Copy back the $desc property of the object class.</span><br>
+Calculate OutputString as $clib.$objects.oRegExps.$desc</p>
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=findandreplace>
+</a>

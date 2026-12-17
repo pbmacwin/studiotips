@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Current Notation — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="1_notation.html">Notation</a></li><li><a href="2_current_notation.html" aria-current="page">Current Notation</a></li><li><a href="3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Notation</span><span aria-hidden="true">/</span><span aria-current="page">Current Notation</span></nav>
+    <p class="original-link"><a href="../../7_notation/2_current_notation.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_notation_all_contents.html"> Notation </a>   &gt;   Current Notation</p>
+
+<h2 id="currentnotation" name="currentnotation">Current Notation</h2>
+<p>This section covers <em>current</em> objects notation (<code>$ctask, $clib, $cinst, $c...</code>) and provides demos for each. Current notation is very helpful in shortening notation strings and making your code flexible and generic.</p>
+<p><strong>From the Omnis Help Notes</strong></p>
+<p>Under <code>$root</code>, Omnis contains a number of global state variables that tell you about how Omnis is currently executing, or what objects, instances, and methods are currently being used. These objects provide a shortcut to the current object or instance that is currently executing. Mostly their names begin with <code>$c</code>.</p>
+<p>You can use the current objects in place of the full notation for a specific object to make the object and its code reusable and portable between libraries. For example, you can use <code>$cinst</code> in a method within a window instance to refer to itself, rather than referring to it by name.</p>
+<p>Within the class instance you can use <code>$cinst</code> rather than <code>$root.$iwindows.WindowInstanceName</code></p>
+<p>You can refer to the current library using <code>$clib</code>. For example, to make the current library private using:</p>
+<p><code>Do $clib.$isprivate.$assign(kTrue)</code></p>
+<p>is more generic than:</p>
+<code>Do $libs.MyLibrary.$isprivate.$assign(kTrue)</code>
+
+<h3 id="cclasscurrentclass" name="cclasscurrentclass">$cclass - Current Class</h3>
+<pre class="code-block"><code>$cclass</code></pre>
+<p>is the class which the method is located in.</p>
+<p>Click the <strong>Run Demo</strong> button to see the <code>$cclass</code> of this method.</p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>If you are dealing with superclass methods, <code>$cclass</code> in a superclass method will evaluate to the class of the superclass, not the class of the subclass. To evaluate to the class of the subclass use <code>$cinst().$class</code>.</p>
+</aside>
+
+<h3 id="cdatacurrentdatafile" name="cdatacurrentdatafile">$cdata - Current Data File</h3>
+The current open data file. Useful for OmnisDML only.
+
+<h3 id="cfieldcurrentfield" name="cfieldcurrentfield">$cfield - Current Field</h3>
+<p>The field where the current method is executing.</p>
+<p>For some window objects I add a <code>$construct</code> method so that the field will set some of its own properties when the window is being instantiated or if I want to set an ivar to point to the object. <code>$cfield</code> works great for those situations.</p>
+<pre class="code-block"><code>Do $cfield.$edgefloat.$assign(kEFposnClient)
+
+Set reference irButton to $cfield</code></pre>
+
+<h3 id="cinstcurrentinstance" name="cinstcurrentinstance">$cinst - Current Instance</h3>
+<p>The current instance; usually the instance containing the currently executing method.</p>
+<p>Almost everything you run in Omnis Studio is an instace of the actual class, not the class. Code classes, schema classes, and search classes are exceptions.</p>
+<p>Think of an instance as a photocopy of the original. You can have as many photocopies as you want. Each photocopy has a <code>$name</code> property which is automatically assigned, or can be assigned using notation.</p>
+Click the <strong>Run Demo</strong> button to see the <code>$cinst</code> of this object class.
+
+<h3 id="clibcurrentlibrary" name="clibcurrentlibrary">$clib - Current Library</h3>
+<pre class="code-block"><code>$clib</code></pre>
+<p>is the library the current class is located in.</p>
+Click the <strong>Run Demo</strong> button to see the <code>$clib</code> of this object class.
+
+<h3 id="cmethodcurrentmethod" name="cmethodcurrentmethod">$cmethod - Current Method</h3>
+<p>The currently executing method.</p>
+Click the <strong>Run Demo</strong> button to see the <code>$cmethod</code> of this method.
+
+<h3 id="cobjcurrentobject" name="cobjcurrentobject">$cobj - Current Object</h3>
+<p>The current object that received a <code>$event</code> message.</p>
+<p><code>$cobj</code> should be used whereever possible in your event handling methods. You could be 3 methods away from the pushbutton that was clicked and <code>$cobj</code> still gives you a direct reference to the pushbutton.</p>
+Click the <strong>Run Demo</strong> button to test <code>$cobj</code> of the run demo pushbutton.
+
+<h3 id="crecipientcurrentrecipien" name="crecipientcurrentrecipien">$crecipient - Current Recipient</h3>
+<p>The current recipient of an <em>event</em>; if a custom method is being processed, <code>$crecipient</code> is the recipient of that method.</p>
+<p>Methods inside of any <em>container</em> can refer to their container using <code>$crecipient</code></p>
+<p><code>Calculate FieldName as $crecipient().$name</code></p>
+<p>The <code>$crecipient</code> <em>container</em> is the object or class that the executing method is <em>contained</em> in.</p>
+<p>If the method belongs to a window field, then <code>$crecipient</code> will be the field. If the method is a class method of a window, then <code>$crecipient</code> is the window class.</p>
+<p>An interesting discovery while making the demo is that using:</p>
+<p><code>Do method $ClassMethodName</code></p>
+<p>does <strong>not</strong> change the <code>$crecipient</code>.</p>
+<p>whereas:</p>
+<p><code>Do method $cinst.$ClassMethodName</code><br>
+or<br>
+<code>Do $cinst.$ClassMethodName</code></p>
+<p><strong>does</strong> change the <code>$crecipient</code>.</p>
+<p>I recall a discussion that <code>Do method $ClassMethodName</code> does <strong>not</strong> add to the method stack (affecting max stacked methods), whereas, <code>Do method $cinst.$ClassMethodName</code> and <code>Do $cinst.$ClassMethodName</code> do add to the method stack. The fact that <code>Do method</code> does not change the <code>$crecipient</code> might be related to the above discovery.</p>
+You can test all of the above by clicking the <strong>Run Demo</strong> button.
+
+<h3 id="ctargetcurrenttarget" name="ctargetcurrenttarget">$ctarget - Current Target</h3>
+<p>A reference to the target field, that is, the field which currently has the focus (shows the caret and is sent keyboard events)</p>
+<p>Set reference rField as $ctarget</p>
+<p>You can <code>$assign</code> the <code>$carget</code> to set the focus on a visible field.</p>
+<p>Do $ctarget.$assign(rField)</p>
+<p>This is the notational equivalent of <code>Queue set current field</code>.</p>
+<p>You can not use <code>Queue set current field</code> for subwindow fields from a method outside the window's window instance, whereas you can use <code>$ctarget</code>.</p>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>The window/pane must already be visible (in front) before you issue <code>$ctarget</code>. You can not use <code>$ctarget.$assign</code> during the <code>$construct</code> of a window instance. If you are changing tabs in a tab pane, make sure the <code>evTabSelected</code> event has been processed before you attempt to use <code>$ctarget</code>. The field you are attempting to set the <code>$ctarget</code> must be enabled at the time you attempt to <code>$assign</code> the <code>$ctarget</code>.</p>
+</aside><aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>If there are other events in event queue which will affect the $ctarget, you can assign the $ctarget in your code, but it will be changed when the other events are processed. In those cases Queue set current field is the only reliable solution... but you must execute Queue set current field from a method within the window class of the field. I have a public method in my superclass window called <code>$setCurrField</code> which I use for setting the current field.</p>
+</aside>
+
+<h3 id="ctaskcurrenttask" name="ctaskcurrenttask">$ctask - Current Task</h3>
+<p>When you open a library, Omnis Studio sends looks for a task named <code>Startup_Task</code>. If found, Omnis Studio automatically opens and instance of the <code>Startup_Task</code> and sends it a <code>$construct</code> message.</p>
+<p>The <code>Startup_Task</code> instance name defaults to the same name as the library name which the <code>Startup_Task</code> task class is located in.</p>
+<p>Any class instances (menu instance, toolbar instances, window instances) which you open from the <code>$construct</code> by are by default <em>contained</em> within the <code>Startup_Task</code> instance.</p>
+<p>Any additional class instances opened by those class instances (e.g. A menu line is selected by the user to open a window instance or run a report instance) are also by default contained within the originating task instance. (even if those classes are from different libraries)</p>
+<p>Each library can have it's own task and you can open additional tasks. Many applications just run under one task instance, the <code>Startup_Task</code> instance.</p>
+<p><code>$ctask</code> is the current task</p>
+Click the <strong>Run Demo</strong> button to see the <code>$ctask</code> of this object class instance.
+
+<h3 id="cwindcurrentwindow" name="cwindcurrentwindow">$cwind - Current Window</h3>
+<p>The current window instance.</p>
+<p>For subwindow window instances <code>$cwind</code> is the outermost parent window instance. Don't use <code>$cwind</code> if <code>$cinst</code> will work for you. <code>$cwind</code> changes depending on which window is the outermost parent, this could change cause your code to break. Always think for minute before you use <code>$cwind</code>.</p>
+<p>For window menus and window toolbars, you would use <code>$cwind</code> to send a message from the menu or toolbar to the window. Each menu and toolbar has its own instance so from inside those intances <code>$cinst</code> would point to the menu or toolbar instance, and <code>$cwind</code> would point to the window which <em>owns</em> the window menu orwindow toolbar. However, a <em>better</em> ways it to use the <em>observer design pattern</em>. See menus on-the-fly for more details and a demo.</p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>If you need to find out whether or not a window is a subwindow, compare <code>$cinst</code> to <code>$cwind</code>.</p>
+</aside><pre class="code-block"><code>; Test for a subwindow instance.
+
+If $cwind=$cinst
+
+   ; This window instance is the outermost window instance.
+
+Else
+
+   ; This window instance is a subwindow.
+
+End If</code></pre>
+<br>
+
+<h3 id="topwindtopwindow" name="topwindtopwindow">$topwind - Top Window</h3>
+<p>The topmost open window instance.</p>
+Click the <strong>Run Demo</strong> button to test <code>$topwind</code>.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="1_notation.html"><span>Previous</span><strong>Notation</strong></a><a class="pager-next" href="3_notation_references.html"><span>Next</span><strong>Notation References</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#currentnotation">Current Notation</a></li><li class="outline-level-3"><a href="#cclasscurrentclass">$cclass - Current Class</a></li><li class="outline-level-3"><a href="#cdatacurrentdatafile">$cdata - Current Data File</a></li><li class="outline-level-3"><a href="#cfieldcurrentfield">$cfield - Current Field</a></li><li class="outline-level-3"><a href="#cinstcurrentinstance">$cinst - Current Instance</a></li><li class="outline-level-3"><a href="#clibcurrentlibrary">$clib - Current Library</a></li><li class="outline-level-3"><a href="#cmethodcurrentmethod">$cmethod - Current Method</a></li><li class="outline-level-3"><a href="#cobjcurrentobject">$cobj - Current Object</a></li><li class="outline-level-3"><a href="#crecipientcurrentrecipien">$crecipient - Current Recipient</a></li><li class="outline-level-3"><a href="#ctargetcurrenttarget">$ctarget - Current Target</a></li><li class="outline-level-3"><a href="#ctaskcurrenttask">$ctask - Current Task</a></li><li class="outline-level-3"><a href="#cwindcurrentwindow">$cwind - Current Window</a></li><li class="outline-level-3"><a href="#topwindtopwindow">$topwind - Top Window</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

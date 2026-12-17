@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Web Client — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="1_internet.html">Internet</a></li><li><a href="2_ftp.html">FTP</a></li><li><a href="3_fcp.html">TCP</a></li><li><a href="4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="5_web_client.html" aria-current="page">Web Client</a></li><li><a href="6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Internet</span><span aria-hidden="true">/</span><span aria-current="page">Web Client</span></nav>
+    <p class="original-link"><a href="../../4_internet/5_web_client.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_internet_all_contents.html"> Internet </a>   &gt;   Web Client</p>
+
+<h2 id="webclient" name="webclient">Web Client</h2>
+<p>I started into my first Omnis Web Client job as a <em>web server dummy</em>. My knowledge of how the internet, browsers, and web servers worked was (and still is) pretty sparse. I had not written a single line of <strong>JavaScript</strong> and always depended on <strong>Adobe GoLive</strong> for doing all my website/HTML work.</p>
+<p>Getting into all of this was intimidating because of my lack of knowledge and the thought of having to slow down and battle my way through yet another learning curve.</p>
+<p>Well, hats off to OMST! The learning curve was pretty short and before I knew it my first Omnis Web Client page was up and running. Not bug free, but hey, it worked.</p>
+<p>Two more days of digging around and I had a thin-client HTML search page communicating with a remote task in my application through the Omnis Web Server. I was impressed! (My wife's eyes glazed over when I communicated my excitement to her.)</p>
+<p>So, if I can get the Omnis Web Server/Web Client/Thin-client stuff working, so can you!</p>
+<p>This section doesn't try to replace the <em>Developing Web Applications in OMST</em> manual. Like other sections in StudioTips, this section is intended to expand on places where you might get stuck, things to watch out for, and examples and code you can that can help you when developing your own web client application.</p>
+<p>Hope it helps!</p>
+DKVS
+
+<h3 id="webclienttesting" name="webclienttesting">Web Client Testing</h3>
+<p>One of the first things to do before you start programming for the web client, is to make sure the web client is installed and working for your browser.</p>
+<p>The easiest way to do this is to go to the web gallery at <a href="http://www.omnis.net/">www.omnis.net</a> and make sure your browser works with the demos provided by Omnis. If it doesn't work there, try downloading and reinstalling the web client plug-in.</p>
+<p>If your browser won't work on the mother ship's examples, then it isn't going to work for anything you write either. Get it working there first!</p>
+Click the <strong>Go to Web Gallery</strong> button below to test your web browser web client plugin.
+
+<h3 id="webclientprogramming" name="webclientprogramming">Web Client Programming</h3>
+Since the web client uses remote forms which <em>lose their connection</em> with your Omnis Studio application you must pass the data to the remote form and cannot get real object-oriented fancy between the remote form and your application.
+
+<h3 id="webclientgotchas" name="webclientgotchas">Web Client Gotchas</h3>
+<p>When you move in the Web Client world, there are some gotchas you need to be aware of. This list of gotchas is being added to as I run into them. You may find that more recent versions of Omnis Studio have solved some of these gotchas, so be sure to test them yourself.</p>
+<p><olo><br>
+ </olo></p><li> <code>Do method $cinst</code> vs. <code>Do $cinst</code><p></p>
+<p>In the remote form when you want to execute a remote task method or a remote form method you need to use <code>Do method $cinst</code>, rather than <code>Do $cinst</code>. If you are operating inside the same class, you should use <code>Do method</code> without the <code>$cinst.</code> prefix.</p>
+<p>	</p></li><li> <code>Do $cinst.$MethodDoesNotExist()</code><p></p>
+<p>In the Web Client world you can't get away with a line of code in your method that tries to call a method that does not exist. I had a line of code in table class that called a method which I had deleted. The code had been running for months without a problem, but when that same table class method was called during Web Client execution it generated a runtime error! You can't get away with sloppy notation when using the web client.</p>
+<p>	</p></li><li> No <code>OK Messages</code>, No <code>Breakpoints</code>, No Modal Prompts.<p></p>
+<p>Hitting any of these things when working with the web client halts execution on the server and the client. The client is powerless to do anything since they can't see the OK message on your server nor hit the OK or Cancel button in the dialog window on your server.</p>
+<p>You might want to use an <code>oPrompts</code> object class for all your prompts. Make the <code>oPrompts</code> object sensitive to whether or not it is running as under a web server license or a development license and use the appropriate prompt so as to not halt the web server/client method execution.</p>
+<p>	</p></li><li> Notation Path to Objects Inside Containers on Remote Forms<p></p>
+<p>When you use notation to an object inside a container, ignore the container. If you include the container in the notation path, the code will fail if you are operating the method as <code>Execute on Web Client</code>. There is no form objects hierarchy on the client. This was removed to save space in the client. All objects live at the root, <code>$cinst.$obj</code>, regardless of the container they are in.</p>
+<p>	</p></li><li> Don't get too Fancy<p></p>
+<p>In Omnis Studio thick client you can get quite fancy with objects and item references, and fancy notation like <code>$sendall</code>. Out on the web client you have to keep it simple. If your code isn't working, simplify it, start from the basics and layer it up till you find out where it fails.</p>
+<p>	</p></li><li> No <code>$construct</code> for Remote Form Objects<p></p>
+<p>You can add a <code>$construct</code> method to a remote form object but it doesn't do anything. Only the class method <code>$constuct</code> is called when a remote form is instantiated.</p>
+<p>	</p></li><li> Set <code>$event</code> for the Events You Want to Trap<p></p>
+<p>Remember to set the event you want to trap in the <strong>F6 Property Manager</strong> for each event you want to trap in each field. It is easy to forget to do this and then wonder why your pushbtton <code>$event</code> method isn't picking up <code>evClick</code> events.</p>
+<p>	</p></li><li> Remote Task <code>$construct</code><p></p>
+Don't end out of the remote task $construct with <code>Quit method kTrue</code> or <code>kFalse</code>. Doing so will cause the web client browser to be receive a <code>kTrue</code> or <code>kFalse</code> message and will empty the browser page.
+
+<h3 id="javascriptforsettingwebcl" name="javascriptforsettingwebcl">JavaScript for Setting Web Client Plug-in</h3>
+<p>The following example uses JavaScript for adding the correct web client plugin.</p>
+<p>Variables are declared and set in the <code>&lt;head&gt;</code> section of the page and then used in the Javascript that sets the web client plugin. Using variables saves having to change the <code>OmnisServer, OmnisLibrary, OmnisClass,...</code> in multiple locations on the page.</p>
+<p>Feel free to copy, paste, and modify this HTML/Javascript for use in your own Omnis Web Client pages.</p>
+<pre class="code-block"><code>&lt;!-- Do not include this opening comment line in the actual page
+
+
+
+&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"&gt;
+
+        
+
+&lt;html xmlns="http://www.w3.org/1999/xhtml"&gt;
+
+&lt;head&gt;
+
+&lt;script language="Javascript"&gt;
+
+
+
+// Declare and set the variables to be used in the Javascript.
+
+var PageTitle = "Omnis Web Client Javascript Using Variables"
+
+var ObjWidth = "755";
+
+var ObjHeight = "585";
+
+var OmnisServer = "5912";
+
+var OmnisLibrary = "swWebTests";
+
+var OmnisClass = "rfTest";
+
+var WebServerURL = "http://localhost";
+
+var WebServerScript = "/cgi-bin/nph-omniscgi";
+
+ 
+
+&lt;/script&gt;
+
+
+
+&lt;script language="Javascript"&gt;
+
+document.writeln("&lt;title&gt;"+PageTitle+"&lt;/title&gt;");
+
+&lt;/script&gt;
+
+&lt;/head&gt;
+
+
+
+&lt;body&gt;
+
+
+
+&lt;script language="Javascript"&gt;
+
+ 
+
+// Add the applicable Omnis Web Client plugin based on the browser.
+
+ 
+
+if(navigator.appName == "Microsoft Internet Explorer" &amp;&amp; navigator.platform == "Win32") {
+
+ 
+
+// Web browser is Internet Explorer on Win32 platform. Use ActiveX plugin.
+
+document.writeln("&lt;center&gt;");
+
+document.writeln("&lt;object classid='clsid:13510606-30FA-11D2-B383-444553540000' ");
+
+document.writeln("width='"+ObjWidth+"' ");
+
+document.writeln("height='"+ObjHeight+"' ");
+
+document.writeln("&gt;");
+
+ 
+
+document.write("&lt;param name='_Version' value='65536'&gt;");
+
+document.write("&lt;param name='_ExtentX' value='7161'&gt;");
+
+document.write("&lt;param name='_ExtentY' value='7373'&gt;");
+
+document.write("&lt;param name='_StockProps' value='0'&gt;");
+
+document.write("&lt;param name='OmnisServer' value='"+OmnisServer+"'&gt;");
+
+document.write("&lt;param name='OmnisLibrary' value='"+OmnisLibrary+"'&gt;");
+
+document.write("&lt;param name='OmnisClass' value='"+OmnisClass+"'&gt;");
+
+document.write("&lt;param name='WebServerURL' value='"+WebServerURL+"'&gt;");
+
+document.write("&lt;param name='WebServerScript' value='"+WebServerScript+"'&gt;");
+
+
+
+document.writeln("&lt;/object&gt;&lt;center&gt;");
+
+ 
+
+} else {
+
+
+
+// Web browser is not Internet Explorer on Win32. Use Netscape plugin.
+
+document.writeln("&lt;center&gt;&lt;embed type='application/OMNIS-RCC-plugin' name='rcc1' ");
+
+
+
+document.writeln("width='"+ObjWidth+"' ");
+
+document.writeln("height='"+ObjHeight+"' ");
+
+document.writeln("OmnisServer='"+OmnisServer+"' ");
+
+document.writeln("OmnisLibrary='"+OmnisLibrary+"' ");
+
+document.writeln("OmnisClass='"+OmnisClass+"' ");
+
+document.writelin("WebServerUrl='"+WebServerURL+"' ");
+
+document.writelin("WebServerScript='"+WebServerScript+"'");
+
+
+
+document.writelin("&gt;&lt;/center&gt;");
+
+ 
+
+}
+
+ 
+
+&lt;/script&gt;
+
+
+
+&lt;/body&gt;
+
+&lt;/html&gt;
+
+
+
+Do not include this closing comment line in the actual page --&gt;</code></pre>
+
+<h3 id="pagedpane" name="pagedpane">Paged Pane</h3>
+<p>I ran into an interesting problem problem when trying to reference objects on a paged pane.</p>
+<p>In window classes the notation path to an object in a paged pane is as follows:</p>
+<p><code>$cinst.$objs.PagedPane.$objs.ObjectName</code></p>
+<p>But in a remote form the notation to the same object inside the PagedPane would simply be:</p>
+<p><code>$cinst.$objs.ObjectName</code></p>
+The notation path to an object inside a paged pane on a remote form does <strong>not</strong> include the paged pane. Even thought you can visually group objects in containers on a remote form in design mode, at runtime they are <em>flat</em>. All the objects in a remote form are at the same level when it is instantiated.
+
+<h3 id="printingreports" name="printingreports">Printing Reports</h3>
+<p>The web client plugin has a great component that allow web client to preview Omnis reports in their browser window and print then print them locally. (I believe you can print directly without print preview.)</p>
+<p>Click the <strong>Run Demo</strong> button to test printing a report to the web client.</p>
+@BUG: The <strong>Page Count</strong> external component doesn't work with the web client printing control component. (Omnis v3.2)<br>
+@BUG: I have not had any luck printing from the print component using Mac OS X.
+
+<h3 id="showmessage" name="showmessage">Show Message</h3>
+<p>Omnis commands like <code>OK, Yes/No, No/Yes, Prompt for input</code> can not be used in any code that is executed by or for your web client or ultra-thin client. The reason is that the message prompt will show up on your server and until someone at the web server machine clicks the button on the prompt dialog the method execution will stop. (Not very handy).</p>
+<p><code>$showmessage</code> displays a message dialog window in the client's web browser without halting method execution on the server.</p>
+<p><code>Do $cinst.$showmessage('Message','Title')</code></p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>The behavior of <code>$showmessage</code> is different depending on whether the method is executing on the client or on the server. <br>
+<br>
+If <code>$showmessage</code> is in a method set to <code>Execute on Client</code> the message window will be <em>modal</em>. Method execution will halt until the user clicks the <strong>Okay</strong> button at which time method execution will continue.<br>
+<br>
+If <code>$showmessage</code> is in a method which executes on the <em>server</em> the message window will be <em>modeless</em>. The methods will first finish and then the message window will be opened. When the user clicks the <strong>Okay</strong> button it merely closes the message window.<br>
+<br>
+If you try to open multiple message windows from method(s) executing on the server only the <strong>last</strong> <code>$showmessage</code> window will be opened on the client browser.</p>
+</aside>Click the <code>Run Demo</code> button in the <strong>StudioTips Browser</strong> to test variations of the <code>$showmessage</code> method.
+
+<h3 id="subformcommunication" name="subformcommunication">Subform Communication</h3>
+<p>You can pass messages from subforms to the parent form and from the parent form to the subform.</p>
+<p>The trick is each of the methods involved must be set to <code>Execute on Client</code>.</p>
+<p>From the subform to the parent remote form: <code>Do $cwind.$ParentMethodName</code></p>
+<p>From the parent remote form to the subform: <code>Do $cinst.$obj.SubformFieldName.$SubformMethodName</code></p>
+<p>To communicate from one subform to another subform you pass the message through the parent remote form.</p>
+Click the <strong>Run Demo</strong> button to see an example of subform/parent remote form communication.
+
+<h3 id="subformcommunicationtreel" name="subformcommunicationtreel">Subform Communication Treelist</h3>
+<p>When I built my first web tree component subform I had a terrible time trying to get the <code>evWTreeNodeClick</code> events in the subform passed on to the parent remote from and on to other subforms.</p>
+<p>I finally decided to stop fighting with it in my real application and build a test demo of it from scratch in StudioTips. As often happens, things worked when I tried it step by step from scratch.</p>
+Click the <strong>Run Demo</strong> button to see an example of subform treelist/parent remote form communication.
+
+<h3 id="taskcallback" name="taskcallback">Task Call Back</h3>
+<p>You may have a situation where you want a remote task instance to be able to send messages to a remote form which has instantiated the task.</p>
+Click the <strong>Run Demo</strong> button to see an example of how you can register a remote form with a remote task.
+
+<h3 id="taskcommunication" name="taskcommunication">Task Communication</h3>
+<p>Communicating from the form to the task can be tricky if you start from a method which is set to <code>Execute on Client</code>.</p>
+Click the <strong>Run Demo</strong> button to see an example of remote form to task communication.
+
+<h3 id="webtreecomponent" name="webtreecomponent">Web Tree Component</h3>
+<p>I like using the web tree component for letting the user navigating menus and opening windows. There are a couple of gotchas that I ran into with the web tree component.</p>
+<ol>
+ </ol></li><li><code>$expandcollapse</code> iconid is set to <code>613</code>. If you don't load the <code>MultiState2</code> icons with the remote form page, clicking on the icon nodes misbehaves. Be sure to load icon <code>613</code> with the remote form which contains the web tree component, or set the <code>$expandcollapse</code> iconid to <code>0</code> zero.</li>
+ <li>If you want to open the treelist with any root nodes already open you need to set the <code>$expandcollapse</code> state column for the specified node to <code>2</code>. The sample code below sets the <code>Books</code> node to expanded when the web tree component list is built.</li>
+<pre class="code-block"><code>; Define the treelist flatlist.
+
+Do iTreelist.$define()
+
+Do iTreelist.$cols.$add('root',kCharacter,kSimplechar,100)
+
+Do iTreelist.$cols.$add('child',kCharacter,kSimplechar,100)
+
+Do iTreelist.$cols.$add('iconid',kInteger,kLongint)
+
+Do iTreelist.$cols.$add('ident',kInteger,kLongint)
+
+Do iTreelist.$cols.$add('reserved',kInteger,kLongint)
+
+Do iTreelist.$cols.$add('expandcollapse',kInteger,kLongint)
+
+Do iTreelist.$cols.$add('textcolor',kInteger,kLongint)
+
+
+
+; Add node items to the treelist.
+
+Do iTreelist.$add('Files',,614+k16x16,100,0,1,0)
+
+Do iTreelist.$add('Classes','Class 1',1700+k16x16,101,0,0,0)
+
+Do iTreelist.$add('Classes','Class 2',1701+k16x16,102,0,0,0)
+
+
+
+; Set the 'Books' node to expanded. (expandcollapse=2)
+
+Do iTreelist.$add('Books',,615+k16x16,200,0,2,0)
+
+Do iTreelist.$add('Books','Book1',1705+k16x16,201,0,0,0)
+
+Do iTreelist.$add('Books','Book2',1706+k16x16,202,0,0,0)</code></pre>
+
+<h3 id="webtreewithtags" name="webtreewithtags">Web Tree with Tags</h3>
+<p>The <strong>F6 Property Manager</strong> &gt; <strong>Custom</strong> tab, has a <code>$datamode</code> property which can be set to <code>kTreeDataFlatListWithTags</code>.</p>
+<p>You can add a character column up to 255 characters to your flat list and include whatever information you like. During event handling <code>pTagID</code> will return the value of your tag column for the current node.</p>
+Very handy!
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="4_ultra_thin_client.html"><span>Previous</span><strong>Ultra-Thin Client</strong></a><a class="pager-next" href="6_web_server.html"><span>Next</span><strong>Web Server</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#webclient">Web Client</a></li><li class="outline-level-3"><a href="#webclienttesting">Web Client Testing</a></li><li class="outline-level-3"><a href="#webclientprogramming">Web Client Programming</a></li><li class="outline-level-3"><a href="#webclientgotchas">Web Client Gotchas</a></li><li class="outline-level-3"><a href="#javascriptforsettingwebcl">JavaScript for Setting Web Client Plug-in</a></li><li class="outline-level-3"><a href="#pagedpane">Paged Pane</a></li><li class="outline-level-3"><a href="#printingreports">Printing Reports</a></li><li class="outline-level-3"><a href="#showmessage">Show Message</a></li><li class="outline-level-3"><a href="#subformcommunication">Subform Communication</a></li><li class="outline-level-3"><a href="#subformcommunicationtreel">Subform Communication Treelist</a></li><li class="outline-level-3"><a href="#taskcallback">Task Call Back</a></li><li class="outline-level-3"><a href="#taskcommunication">Task Communication</a></li><li class="outline-level-3"><a href="#webtreecomponent">Web Tree Component</a></li><li class="outline-level-3"><a href="#webtreewithtags">Web Tree with Tags</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

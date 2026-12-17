@@ -1,0 +1,57 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/tasks/all.html 
+ saved date: Thu Dec 17 2026 14:03:55 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Tasks (All Contents)</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}li{padding-bottom:10px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/tasks/all.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/tasks/index.html> Tasks </a> &nbsp; &gt; &nbsp; Tasks (All Contents)</p>
+<a name=tasks>
+<h2>Tasks</h2>
+<p>When I started working with Omnis Studio tasks were a confusing to me because I couldn't picture what a task was nor what it did.</p>
+<p>Windows, menus, toolbars, and reports are visual, so it is easy to see what they are and what they do. Object classes are non-visual, but it is doesn't take long for you to see that objects are a great place to write code where it can be neatly contained in a single class and then accessed by multiple classes.</p>
+<p>Task classes <em>look</em> like object class, but what purpose do they serve?</p>
+<p>In Omnis Studio when you <em>instantiate</em> a class (window, menu, toolbar, report) the <em>instance</em> is always contained within a task instance. You can find out an instance's task from inside the class instance with:</p>
+<p><span class=code>Calculate MyTaskName as $cinst.$task().$name</span></p>
+<p>By default when a library is opened Omnis Studio opens the library's <span class=code>Startup_Task</span> and names the task instance the same name as the library name. To look at the currently open task instances:</p>
+<ol>
+ <li><span class=nav>F4 Notation Inspector</span></li>
+ <li>Open the <span class=code>$itasks</span> node in the treelist and you will see the currently open task instances.</li>
+</ol>
+<p>When the <span class=code>Startup_Task</span> instance is opened it receives a <span class=code>$construct</span> message. You normally put code to open a logon window, install menus, and open the first window, in the <span class=code>$construct</span> method of the <span class=code>Startup_Task</span>.</p>
+<p>The menu instances which you open are <em>contained</em> within the library's <span class=code>Startup_Task</span> task instance. If you then use a menu line method to open a window, that window instance will be contained within the same task as the menu's task. Even if the menu line method opens a window class that is inside another library which has its own <span class=code>Startup_Task</span>, the window instance will be contained within the same task as the menu's task, not the other library's task.</p>
+Task variables have <em>task wide scope</em>. This means that any instances contained within the task have direct access to the task variable values.
+</a><a name=multiplelibraries>
+<h3>Multiple Libraries</h3>
+<p>When you create a new library Omnis Studio automatically adds a <span class=code>Startup_Task</span> to the library. If you are writing a multi-library application (a good thing to do) by default you will have a <span class=code>Startup_Task</span> in each library. There is no requirement to have a <span class=code>Startup_Task</span> in each library. If your multi-library application is structured so that the user opens a main library who's <span class=code>Startup_Task</span> then opens the other libraries, installs the menus, and opens a logon window, you could simply delete the <span class=code>Startup_Task</span> classes in the other libraries.</p>
+<p>There is one problem you will run into when you delete the <span class=code>Startup_Task</span>. Each class has a <span class=code>$designtaskname</span> property which defaults to <span class=code>Startup_Task</span>. When you are writing code in class the task variables of the <span class=code>$designtaskname</span> will be visible to you in the IDE. If the <span class=code>Startup_Task</span> is deleted, you won't see any task variables.</p>
+<p>Changing the <span class=code>$designtaskname</span> in the classes of all other other libraries to the main library <span class=code>Startup_Task</span> is a pain to do and not really a wise thing because it hard codes the <span class=code>$designtaskname</span> of your classes to another library name which could be changed.</p>
+<p>The solution which I have found that works well for me is to do the following:</p>
+<ol>
+ <li>Copy the <span class=code>Startup_Task</span> from the main library to the sub-library.</li>
+ <li>Delete all the methods from the <span class=code>Startup_Task</span> in the sub-library.</li>
+ <li>Add a <span class=code>$construct</span> method to the <span class=code>Startup_Task</span> and add a single line of code to the method<br>
+<br>
+<p class=code>Do $cinst.$close()</p>
+<br>
+<br>
+This immediately closes the sub-library <span class=code>Startup_Task</span> when Omnis Studio tries open it.</li>
+ <li>Copy the sub-library <span class=code>Startup_Task</span> to the other sub-libraries.</li>
+</ol>The sub-library classes can leave their <span class=code>$designtaskname</span> property set to <span class=code>Startup_Task</span>, and you have a copy of all the main library <span class=code>Startup_Task</span> variables handy to you in the IDE while you are writing code in the sub-library.
+</a><a name=multipletasks>
+<h3>Multiple Tasks</h3>
+<p>You can instantiate multiple tasks and within each task instantiate menus, toolbars, and windows. Omnis Studio keeps track of an <span class=code>$activetask</span>. Generally speaking the <span class=code>$activetask</span> is the task who's window instance is the top window.</p>
+<p>Clicking on a window from another task causes that window's task to become the <span class=code>$activetask</span>.</p>
+<p>Menus and toolbar instances have a <span class=code>$local</span> property which defaults to <span class=code>kFalse</span>. Using notation you can set the <span class=code>$local</span> property to <span class=code>kTrue</span>.</p>
+<p class=code>Do WinInstRef.$local.$assign(kTrue)</p>
+<p>When <span class=code>$local</span> is set to <span class=code>kTrue</span> the menu or toolbar will be shown and hidden based on whether or not the task in which it is contained is the <span class=code>$activetask</span>. This feature can be handy for automatically showing or hiding menus and toolbars that belong to a set of windows. To make this work you need to set up a task instance for each set of windows, menus, and toolbars that you wish to <em>group</em> together.</p>
+<p>When you open the window, menu, and toolbar you need to do so through the task so that the instances will belong to the task. This can be accomplished by having the task's <span class=code>$construct</span> method open the window and install the menu and set the menu's <span class=code>$local</span> property to <span class=code>kTrue</span>. Alternately could add an <span class=code>$initialize</span> method to the task which will do this. You can then send the task a <span class=code>$initialize</span> method at any time triggering opening the window and installing the menu.</p>
+<p>As long as you ask the task to open the instance, the instances will be owned by the task.</p>
+<p>Click the <span class=nav>Run Demo</span> button at the bottom of the <span class=nav>StudioTips Browser</span> window for a demonstration. The demo will install a <span class=nav>Task Switcher</span> menu. Use the <span class=nav>Task Switcher</span> menu to open <span class=nav>Task 1</span> and then open <span class=nav>Task 2</span>. Each task installs a menu and opens a window. The menus are automatically shown and hidden for their respective window. A series of OK messages let you know the series of methods that are called in each task as it is opened and activated or deactivated.</p>
+You can shift+select any <span class=code>Task Switcher</span> menu item to step through the code.
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=multipletasks>
+</a>

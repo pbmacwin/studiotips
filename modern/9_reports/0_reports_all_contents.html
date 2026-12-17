@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Reports (All Contents) — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="0_reports_all_contents.html" aria-current="page">Reports (All Contents)</a></li><li><a href="1_reports.html">Reports</a></li><li><a href="2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Reports</span><span aria-hidden="true">/</span><span aria-current="page">Reports (All Contents)</span></nav>
+    <p class="original-link"><a href="../../9_reports/0_reports_all_contents.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_reports_all_contents.html"> Reports </a>   &gt;   Reports (All Contents)</p>
+
+<h2 id="reports" name="reports">Reports</h2>
+<p>Writing and trying to control reports in Omnis Studio can be frustrating! In this section I give some tips on some stuff I've learned, but I've got a long ways to go.</p>
+<p>When learning to use the report writer, as soon as I wanted to do anything out of the ordinary, I would spend hours upon hours getting lots of different results, rarely the result I wanted.</p>
+<p>After wasting far too much time on trying on my own to understand and control reports I gave in and signed up for a training course with David Swain. If you have the opportunity get some training, David Swain has the best understanding of anyone I know on controlling the report writer.</p>
+<p>One thing David said to me in the training session, "<em>Don't complain about the report writer in Studio, instead work to understand it</em>". Very true. The coding logic for the report writer in Omnis Studio is different than the coding you do in other areas of Omnis Studio. The reasons for this will become clearer as you work to understand the report writer.</p>
+<p>The report writer is complex. Just stop and think about all the different platforms, printers, page sizes, printer trays, etc. etc. that exist on the planet. Now give yourself the job of coming up with a report writer that will work for all of them. Good Luck!</p>
+<p>Once you understand the report writer, like the rest of Omnis Studio, you can do pretty well anything you want. Your imagination is the limit. I have a LONG ways to go before I reach that point in Omnis Studio reports.</p>
+<p>The report I'm proudest of is a labels report which can print sorted labels side to side or up and down on the label paper <strong>and</strong> the user can specify which label to start on on the first page, so we can use up the half finished page from the last run.</p>
+Good luck learning reports in OMST! Hang in there! Keep a positive attitude! Everytime something goes wrong, remind yourself, "<em>This is an opportunity for me to learn something new.</em>" :-)
+
+<h3 id="backgroundobjectnames" name="backgroundobjectnames">Background Object Names</h3>
+<p>Did you know that you can assign names to background objects in reports? Once you have done so, you can then assign methods (like $print, just to give a randon name...) to those background objects. Here's how:</p>
+<p>In design mode, put lines for each background object you want to name in the class methods <code>$construct</code> like:</p>
+<pre class="code-block"><code>; Assign names the the report background objects
+
+Calculate $cclass().$objs.1004.$name as 'extLine'
+
+Calculate $cclass().$objs.1006.$name as 'otherLine'</code></pre>
+<p>Then print the report to the screen. (You don't even need data, just the attempt is enough!) The names for these objects will then appear in both the Property Manager and in the Method Editor.</p>
+<p>You can then remove the naming code -- it has done its job.</p>
+Thank to David Swain for this tip. If you have a question about reports... David's your man. Visit <a href="http://www.polymath-bus-sys.com/">www.polymath-bus-sys.com</a>
+
+<h3 id="dynamicsizepicturefield" name="dynamicsizepicturefield">Dynamic Size Picture Field</h3>
+<p>If you want to generically print a company's logo a consistent height, centred at the top of each report, the trouble you run into is that the image size, and the image width by height ratio will be different for each company. Some companies might insert a very large image of their logo, others a much smaller image. Some company logos might be square, others rectangular.</p>
+<p>In order print each company's logo a consistent height, centred at the top of each report, you will need to dynamically set the picture field size and position in the report header.</p>
+<p>The following sample code demonstrates:</p>
+<ol>
+ <li>Loading a JPEG file into a binary variable.</li>
+ <li>Converting the JPEG binary to a CS24 picture variable so that it can be printed on a report using a <code>kPicture</code> field.</li>
+ <li>Sizing the width of the <code>kPicture</code> field so that the width to height ratio matches the image, and then centering the field on the printable area of the report.</li>
+</ol>
+<p>Load the JEG file</p>
+<pre class="code-block"><code>; Get the logo image.
+
+Do pths.$:DemosFolderPath() Returns DemosFolderPath
+
+If len(DemosFolderPath)
+
+   
+
+   Calculate FolderPath as con(DemosFolderPath,sys(9),'logos')
+
+   Calculate FilePath as con(FolderPath,sys(9),'VencorLogo.jpg')
+
+   
+
+   Do FileOpsExt.$openfile(FilePath,bReadonly)
+
+   Do FileOpsExt.$readfile(iLogoBinVar)
+
+   Do FileOpsExt.$closefile()
+
+   
+
+   Calculate FlagOK as kTrue
+
+   
+
+End If
+
+
+
+Quit method FlagOK</code></pre>
+<p>Convert the JPEG binary to CS24 Picture binary</p>
+<pre class="code-block"><code>; Find out the format of the image.
+
+Calculate Format as pictformat(iLogoBinVar)
+
+
+
+; Make sure it is a type we can convert.
+
+Calculate TypesList as pictconvtypes()
+
+If not(TypesList.$search($ref.C1=Format,1,0,0,0))
+
+   ; Log an error.
+
+   OK message (Icon,Sound bell) {Unable to convert a '[Format]' format image for printing on the report.}
+
+   Breakpoint
+
+Else
+
+   
+
+   ; Convert the image to a CS24 picture that can be displayed by the kPicture fields.
+
+   Do pictconvto(Format,iLogoBinVar,'CS24') Returns iLogPictVar
+
+   
+
+   Calculate FlagOK as kTrue
+
+   
+
+End If
+
+
+
+Quit method FlagOK</code></pre>
+<p>Size and center the picture field on the report.</p>
+<pre class="code-block"><code>; Find the width and height of the picture. (In pixels?)
+
+Do pictsize(iLogPictVar,PictWidth,PictHeight)
+
+
+
+; Size the width of the picture field in correct ratio to the image and the field height.
+
+Calculate FieldHeight as irLogoField.$height
+
+Calculate FieldWidth as FieldHeight/PictHeight*PictWidth
+
+Do irLogoField.$width.$assign(FieldWidth)
+
+
+
+; Centre the logo on the report.
+
+If $cinst.$orientation=kOrientLandscape
+
+   Calculate PrintWidth as ($cinst.$paperlength-$cinst.$leftmargin-$cinst.$rightmargin)*100/$cinst.$scale
+
+Else
+
+   Calculate PrintWidth as ($cinst.$paperwidth-$cinst.$leftmargin-$cinst.$rightmargin)*100/$cinst.$scale
+
+End If
+
+Do irLogoField.$left.$assign((PrintWidth-irLogoField.$width)/2)
+
+
+
+Quit method kTrue</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to see a demo report which does this. The report name is <code>rDynamicLogo</code>. Feel free to copy the report class and/or code to your own libraries.
+
+<h3 id="fixedrecordsectionheight" name="fixedrecordsectionheight">Fixed Record Section Height</h3>
+<p>If you want a fixed height for your report's record section you set the <code>$printheight</code> property of the <code>kRecord</code> section divider on the report.</p>
+<p>This works fine <strong>if</strong> you don't have any <code>kPosition</code> dividers inside the <code>kRecord</code> section. As soon as you add a <code>kPosition</code> divider in the record section the <code>$printheight</code> property is ignored. (Working with Omnis Studio 4.2.0.6 - I reported this problem to Tech Support)</p>
+<p>The work around is to add a <code>kPosition</code> section at <strong>the</strong> end of the record section and set it to start at a position that puts it at the <strong>bottom</strong> of the record section.</p>
+<p>Each kPosition section is cumulative from the previous section object. In my situation I needed a print height of 3.5.</p>
+<ul>
+ <li>The 1st <code>kPosition</code> was <code>1.250</code> from top of previous section</li>
+ <li>The 2nd <code>kPosition</code> was <code>0.500</code> from top of previous section</li>
+ <li>The 3rd <code>kPosition</code> was <code>0.500</code> from top of previous section</li>
+</ul>
+<p>The end <code>kPosition</code> was set to <code>1.250</code> from top of previous section for a total of height of <code>3.5</code></p>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>The response I got from Tech Support was as follows: It must be noted that Positioning sections also have a <strong>$printheight</strong> property, so you need to make the sum of the positioning sections and record section <code>$printheight</code> equal to 3.5 inches in this case.</p>
+</aside>
+
+<h3 id="horizontallines" name="horizontallines">Horizontal lines</h3>
+<p>Do you have horizontal lines in any of your reports? When you are moving or aligning fields in the report, the horizontal lines always seem to be getting in the way of the selection marquee.</p>
+<p>A trick I use is in design mode to create 1 cm (1/2") long horizontal lines and place them in the correct line of the report but off the right side of the page. In the <code>$construct</code> of the report I then use <code>$sendall</code> to position and stretch the horizontal lines across the full width of the report.</p>
+<pre class="code-block"><code>; setHorzLines (method called by $construct)
+
+
+
+; Position and stretch $objtype=kLine which are off the right side
+
+; of the report to the full width of the page.
+
+; This allows the lines to be 1 cm long and off the right side in design mode)
+
+
+
+; If the report is reduced or enlarged, we have to adjust the line length proportionally
+
+If $cinst.$orientation=kOrientPortrait
+
+   Calculate Width as ($cinst.$paperwidth-$cinst.$leftmargin-$cinst.$rightmargin)*100/$cinst.$scale
+
+Else
+
+   Calculate Width as ($cinst.$paperlength-$cinst.$leftmargin-$cinst.$rightmargin)*100/$cinst.$scale
+
+End If
+
+Do $cinst.$objs.$sendall($ref.$width.$assign(Width),$ref.$objtype=kLine&amp;$ref.$left&gt;Width)
+
+
+
+; Slide the lines over to the left margin.
+
+Do $cinst.$objs.$sendall($ref.$left.$assign(0),$ref.$objtype=kLine&amp;$ref.$left&gt;Width)
+
+
+
+Quit method kTrue</code></pre>
+The <code>&amp;$ref.$left&gt;Width</code> in the <code>$sendall</code> argument prevents other horizontal lines from being stretched and repositioned by the <code>$sendall</code>.
+
+<h3 id="loadpagesetupinformation" name="loadpagesetupinformation">Load page setup Information</h3>
+<p>The following explanation on Report Page Setups was done by Rudolf Bargholz. Thanks to Rudolf for permission to include it in StudioTips.</p>
+<p>Problem<br>
+-------<br>
+When reports to different printers one is often faced with the situation:</p>
+<p>a) How is the printer set up?<br>
+b) What orientation is the report to be printed in?<br>
+c) How does one ensure that some reports will get sent to one printer, others to another, without<br>
+having to specify the printer each time?</p>
+<p>Solution<br>
+--------<br>
+What is a page setup? Basically it is the settings a printer is to use when printing a document. See the screenshot<br>
+below for an example:</p>
+<p>Screenshot of a Studio page setup dialog for a printer</p>
+<p>As can be seen, all reports sent to this printer will be printed in Portrait, the paper size is A4, etc. Some printers allow one to change more settings, for example label printers.</p>
+<p>There are numerous places where page setup information can be stored. Omnis can store a page setup in a report. One can also store and use a page setup defined by a specific printer. On windows platforms one has a Printer folder in which all the installed printers can be viewed. These printers each have their own printer/page setup. Omnis has a specific logic that allows one to mix and match these page setups with different reports, i.e. one can print reports based on the page setup stored in a report or use the settings defined under Windows. The logic Omnis uses is ...</p>
+<p>1) when you start Omnis and print a report, the page setup of the default printer of that computer will automatically be loaded and used for printing all subsequent reports.</p>
+<p>2) if you use the command 'Select printer', explicitly specifying the parameter 'Discard previous settings', Omnis will load the page setup of that specific printer, i.e. the settings entered under the properties of that printer in the Printer folder in Windows. This is a windows specific attribute.</p>
+<p>Select printer (Discard previous settings) {HP LaserJet 5000 GN PCL 5e,FILE:}<br>
+will then use the printer properties I set up under Windows for this printer driver.</p>
+<p>3) you can explicitly load the page setup of a report using the command 'load page setup'. Note that this page setup will be used in the printing of all reports until a new page setup is loaded or the page setup of a printer is loaded as described in 2) above. The code below uses the page setup of the report 'r1':</p>
+<p>Set report name r1<br>
+Load page setup<br>
+Send to printer<br>
+Select printer {HP LaserJet 5000 GN PCL 5e,FILE:}<br>
+Print report</p>
+<p>This concept of a page setup is important to understand. A report can store page setup information.</p>
+<p>Set report name r1<br>
+Prompt for page setup</p>
+<p>will open a dialog in which one can choose printer settings, e.g. the orientation of the paper, the printer to which the report is to be printed, etc. When one closes the dialog with Ok, the settings are stored in the report. When one then says</p>
+<p>Set report name r1<br>
+Load page setup</p>
+<p>one loads the printer settings of that report into memory. Every report one prints from now on will use the printer settings of the report 'r1'.</p>
+<p>Set report name r1<br>
+Load page setup<br>
+Print report<br>
+Set report name r2<br>
+Print report</p>
+<p>In this case both reports 'r1' and 'r2' will be printed using the page setup of the report 'r1'.</p>
+<p>Let us look at the case where one has two printers. Some reports are to be printed to one printer, other reports to the other printer.</p>
+<p>HP LaserJet 4<br>
+- Report1 (portrait)<br>
+- Report2 (landscape)<br>
+- Report3 (portrait)<br>
+- Report4 (landscape)</p>
+<p>Zebra Label Printer<br>
+- Report5<br>
+- Report6</p>
+<p>In this case one can do the following: define three new EMPTY reports. These reports are simply dummy reports that hold the page setup information for the specific printers.</p>
+<p>The end user has to perform the following code ONCE:</p>
+<p>Set report name MyLaserJet4DummyReport_Portrait<br>
+Prompt for page setup</p>
+<p>Set report name MyLaserJet4DummyReport_Landscape<br>
+Prompt for page setup</p>
+<p>Set report name MyLabelDummyReport<br>
+Prompt for page setup</p>
+<p>Each time the customer saves the page setup for that specific printer WITH THE DUMMY REPORT. Now,<br>
+whenever I wish to print to the LaserJet 4 in Portrait the following code can be used:</p>
+<p>Set report name MyLaserJet4DummyReport_Portrait<br>
+Load page setup<br>
+Set report name Report3<br>
+Print report</p>
+<p>If I wish to print to the Label printer the following code can be used:</p>
+<p>Set report name MyLabelDummyReport<br>
+Load page setup<br>
+Set report name Report5<br>
+Print report</p>
+<p>Remember, that Omnis uses the page setup one has loaded for each report until one loads a new page setup of another report or loads the page setup information for a specific printer.</p>
+<p>The following will fail:</p>
+<p>Set report name MyLabelDummyReport<br>
+Load page setup<br>
+Set report name Report5<br>
+Print report<br>
+Set report name Report3<br>
+Print report</p>
+<p>'Report3' is supposed to be printed to a LaserJet 4 in portrait mode; the code is telling Omnis to<br>
+print 'Report3' to the printer based on the printer settings stored in the report 'MyLabelDummyReport', the label printer, which is not correct. The code won't fail to function but it will print the report that was meant to go to the LaserJet to the Label printer; all the text in the report will get printed out one lots of little labels. To get the code to work correctly, it has to be edited:</p>
+<p>Set report name MyLabelDummyReport<br>
+Load page setup<br>
+Set report name Report5<br>
+Print report</p>
+<p>Set report name MyLaserJet4DummyReport_Portrait<br>
+Load page setup<br>
+Set report name Report3<br>
+Print report</p>
+<p>The reports 'MyLabelDummyReport' and 'MyLaserJet4DummyReport_Portrait' are simply printer groups with predefined properties that can be loaded when needed for another report. It is important to remember that the printer name is stored with the page setup when one uses 'Prompt for page setup' and 'Load page setup'. It is because of this fact that one does not have to specify which printer one wants to print to when one loads a page setup of a report. Sometimes this can cause problems. The developer might not have the same printer as the customer. The report works fine at the developers, at the customer's site the report fails to print correctly. The reason for this is, that the page setup of the developer is used to print the report and the report tries to print to a non-existent printer. The customer must 'Prompt for page setup' once to set up the page setup of the report once with the settings of HIS printer. Note, that if the customer changes his printer or wants to print to another printer, he will have to 'Prompt for page setup' again.</p>
+<p>Another situation can arise when an application is used in a large company that share a library but have many printers. Some people print a specific report to one printer, others print the same report to another printer. For each printer it is advisable to have one dummy report. One then has to adjust one's code in such a manner to account for this complexity in the organization. It might be advisable to store a list in the database, which user prints which report to which printer.</p>
+<p>There are other really cool things one can do with Omnis reports in Omnis Studio. For example, we want the second page of a report to be landscape, the following to be portrait. In your page footer place the following code in the $print method:</p>
+<p>Switch #P<br>
+Case 1<br>
+Calculate $cinst.$orientation as kOrientLandscape<br>
+Case 2<br>
+Calculate $cinst.$orientation as kOrientPortrait<br>
+End Switch</p>
+<p>Do default</p>
+<p>This will print the first page using your page setup, the second page explicitly in landscape, the following pages in portrait.</p>
+<p>Another point to remember is the 'job setup' with which it is possible to determine the tray to which the first page is printed as well as the tray to which the other report pages are printed.</p>
+On evClick ;; Event Parameters - pRow( Itemreference )<br>
+Set report name r1<br>
+Prepare for print (Ask for job setup) {r1}<br>
+End print
+
+<h3 id="pagecountexternal" name="pagecountexternal">Page Count External</h3>
+<p>Need to print "Page x of y" on your report page headings? Where x=current page, and y=total pages in the report.</p>
+<p>Omnis Studio provides a great external object in the <strong>F3 Component Store</strong> that does this for you.</p>
+<ol>
+ <li>Open the report in design mode.</li>
+ <li>Press <kbd>F3</kbd> to open the <strong>Component Store</strong>.</li>
+ <li>In the <strong>Component Store</strong> toolbar, click the <strong>External Components</strong> icon.</li>
+ <li>Drag the <strong>Page Count</strong> (<strong>#</strong>) object from the <strong>Component Store</strong> into your report header.</li>
+ <li>Select the page count component. Press <strong>F6 Property Manager</strong>.</li>
+ <li>Set the various properties to suit your requirements. (<code>$prefix</code>, <code>$maintext</code>, <code>$fieldstyle</code>, etc.)</li>
+</ol>
+
+<h3 id="reportsubtotals" name="reportsubtotals">Report Subtotals</h3>
+<p>To generate subtotals for a column in a report you must set include the column in the <code>$sorts</code> group of the report and set the <code>$subtotal</code> property to <code>kTrue</code>.</p>
+<p>To do this in a report class:</p>
+<ol>
+ <li>Click the <strong>Sort Fields</strong> button in the report class header. This opens the <strong>Sort fields</strong> window.</li>
+ <li>Enter <kbd>iList.ColName</kbd> in the <strong>Field Name</strong> column and set the <strong>Subtotals</strong> column to <kbd>True</kbd>.</li>
+ <li>Close the <strong>Sort fields</strong> window.</li>
+ <li>Right-click on the report class background and select <strong>Properites...</strong>.</li>
+ <li>Click the <strong>Sections</strong> tab in the <strong>Property Manager</strong>.</li>
+ <li>Set <code>$subtotal1</code> to <code>kTrue</code>. The subtotal number corresponds to the line in the <strong>Sort fields</strong> list.</li>
+ <li>Add whatever fields you like to the Subtotals section which has been added to the report class.</li>
+ <li>If you want a field in the subtotal section to display its subtotal, average, maxiumum, minimum, or count, you set the <code>$totalmode</code> of the field accordingly in the <strong>Property Manager</strong>.</li>
+</ol>
+<p>You can access the subtotal value of any field in the subtotal section using the notation <code>iList.ColName.$total</code> (or <code>$average, $maximum, $minimum, $count</code>)</p>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to test a report class which has subtotals.
+
+<h3 id="sendtoscreen" name="sendtoscreen">Send to screen</h3>
+<p>By default I send reports to the screen so that the user has an opportunity to review the report before deciding whether or not to print the report.</p>
+<p>Issuing the <code>Send to screen</code> command causes all reports that follow to be sent to the screen. In my applicaitons I normally issue a <code>Send to screen</code> command somewhere during the <code>$construct</code> of the application's <code>Startup_Task</code>.</p>
+<p>If somewhere in the application I have a report which is to be sent directly to the printer, I'll put the <code>Send to printer</code> command in a reversible block.</p>
+<pre class="code-block"><code>Begin reversible block
+
+Send to printer
+
+End reversible block</code></pre>
+<p>The <code>Send to screen</code> command has several parameters</p>
+<ul>
+ <li><code>Do not wait for user</code> - If this is not checked the report will print to the screen and method execution will halt until the user closes the report preview window.</li>
+ <li><code>Hide until complete</code> - If this is checked the report preview window will not appear until the report has been completely generated in memory.</li>
+ <li><kbd>Title</kbd> - This appears in the screen report window title bar</li>
+ <li><kbd>/Left/Top/Width/Height</kbd> - These paremeters specify in pixels the left, top, width, and height of the screen report window. If you leave these parameters empty the screen report fills the screen space available to Omnis Studio. Instead of /Left/Top/Width/Height you can specify <code>/STK</code> or <code>/CEN</code> which is supposed to stack the report screen over previous report screens, or center it in the available window. I haven't been able to get /STK or /CEN to work properly yet.</li>
+</ul>
+<p>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to test the following <code>Send to screen</code> test code.</p>
+<pre class="code-block"><code>Set report name rScreenReportSize
+
+
+
+Send to screen (Do not wait for user) No Size Parameters
+
+Print report
+
+
+
+Send to screen (Do not wait for user) Instance A /25/50/800/600
+
+Print report
+
+
+
+Send to screen (Do not wait for user,Hide until complete) Instance B /50/75/800/600
+
+Print report
+
+
+
+Quit method kTrue</code></pre>
+
+<h3 id="sendtoscreentitle" name="sendtoscreentitle">Send to screen - Title</h3>
+<p>There are two different ways you can control the title which appears in screen reports.</p>
+<ol>
+ <li><strong>Omnis Command</strong> - The first parameter of the <code>Send to screen</code> command sets the report title. Whatever you specify will appear as the title.<br>
+<br>
+<pre class="code-block"><code>Set report name rScreenReportSize
+
+
+
+Send to screen (Do not wait for user) Report Title/25/50/800/600
+
+Print report
+
+
+
+Quit method kTrue</code></pre>
+</li>
+ <li><strong>Notation</strong> - The <code>$prefs.$windowprefs</code>s property is where the last <code>Send to screen</code> setting is stored. You can directly assign the <code>$windowprefs</code> property using notation.<br>
+<br>
+<pre class="code-block"><code>Do $prefs.$windowprefs.$assign('Notation Report Title /25/50/800/600')</code></pre>
+</li>
+</ol>The preference is global so when you set it, either using the Omnis command or notation, it affects all future reports that get sent to the screen, until a different value is set.
+
+<h3 id="testforprinter" name="testforprinter">Test for Printer</h3>
+<p>If a printer has not been chosen, it causes a problem for reports. The problem occurs so infrequently that when it happens it often takes an hour to solve. To avoid this problem, always test for printer before running a report. (It only takes a nano second)</p>
+@SAMPLECODE:1
+
+<h2 id="dynamicreportpageheader" name="dynamicreportpageheader">Dynamic Report Page Header</h2>
+<p>Ask yourself the following questions:</p>
+<ol>
+ <li>Do the report page headers contains the same or very similar information on 80% of your reports?</li>
+ <li>Do you find it redundant to add and position the same page header fields on 80% of the reports?</li>
+</ol>
+<p>There is a relatively easy solution for this. Leave the page header blank in all your reports that use a standard page header and add the page header fields and text to each report instance using notation. Omnis Studio can add your standard page header fields to a report instance in the blink of an eye! The beauty of adding report page header fields on-the-fly is that if you want to make a change to the page header in your standard reports, you only have to change the code in one place and presto, all of your standard reports will immediately reflect the change.</p>
+<p>As with anything in Omnis Studio there are many ways to accomplish the above. For this solution we are going to structure the code as follows:</p>
+<ol>
+ <li>The object class <code>oReportTools</code> contains the code which adds fields to the report instance page header.</li>
+ <li>The report class must contain an invisible <em>linemarker</em> field to indicate the page header line where a field is to be added. If the linemarker does not exist, the field will not be added.</li>
+ <li>The report class <code>rPageHeader_template</code> contains the template fields which will be copied to the report instance by <code>oReportTools</code>. Using a template report class makes it easy for the developer to modify any of the page header fields.</li>
+</ol>
+<p>The sequence of event for this solution is as follows:</p>
+<ol>
+ <li>The target report instance is opened.</li>
+ <li>Omnis Studio sends a <code>$construct</code> message to the report instance.</li>
+ <li>The <code>$construct</code> method of the report sends a <code>$constructPageHeader($cinst)</code> message to <code>oReportTools</code>.</li>
+ <li>The <code>$constructPageHeader</code> method find the <code>rPageHeader_template</code> report class and then searches for the appropriate invisible <em>linemarker</em> fields in the target report instance and copies the corresponding field from the template report class to the specified line on the target report instance.</li>
+</ol>Instructions and code for the above solution are included with this tip.
+
+<h3 id="pageheadertemplate" name="pageheadertemplate">Page Header Template</h3>
+<p>To make it easy for you to edit the fields for your standard page header we will create a page header template report class.</p>
+<ol>
+ <li>Create a new report class.</li>
+ <li>Name the report class <kbd>rPageHeader_template</kbd></li>
+ <li>Add a <strong>Page Header</strong> section to the report.</li>
+ <li>Add each of the standard page header fields you use on your report page headers. Name each field with name that is easy to read and understand. e.g. <code>PageCount, Title, SubTitle, PrintInfo, PageHeaderNotes</code>.</li>
+</ol>Click the <strong>View Report Class</strong> button in the <strong>StudioTips Browser</strong> to see the <code>rPageHeader_template</code> report class. Free free to copy the report class from StudioTips to your library.
+
+<h3 id="reporttoolsobjectclass" name="reporttoolsobjectclass">Report Tools Object Class</h3>
+<p>The report tools object class contains the code which adds the template fields to the report instance.</p>
+<ol>
+ <li>Create a new object class.</li>
+ <li>Name the object class <kbd>oReportTools</kbd></li>
+ <li>Add a <code>$constructPageHeader</code> method to the object class with the following code.<br>
+<br>
+<pre class="code-block"><code>; $constructPageHeader (method)
+
+
+
+; Figure out the page report width.
+
+If pfrReportInst.$orientation=kOrientPortrait
+
+   Calculate Width as (pfrReportInst.$paperwidth-pfrReportInst.$leftmargin-pfrReportInst.$rightmargin)*100/pfrReportInst.$scale
+
+Else
+
+   Calculate Width as (pfrReportInst.$paperlength-pfrReportInst.$leftmargin-pfrReportInst.$rightmargin)*100/pfrReportInst.$scale
+
+End If
+
+
+
+; Find the page header template report class.
+
+Do $clib.$classes.$findname('rPageHeader_template') Returns irTemplateRpt
+
+If irTemplateRpt
+
+   
+
+   ; Print Info
+
+   Calculate FieldName as 'PrintInfo'
+
+   Do method addTemplateField (pfrReportInst,FieldName) Returns rField
+
+   If not(isnull(rField))
+
+      
+
+      Do rField.$left.$assign(0)
+
+      
+
+      ; Page Count
+
+      Calculate FieldName as 'PageCount'
+
+      Do method addTemplateField (pfrReportInst,FieldName) Returns rField
+
+      If not(isnull(rField))
+
+         
+
+         Do rField.$left.$assign(Width-rField.$width)
+
+         
+
+         ; Company Name
+
+         Calculate FieldName as 'CompanyName'
+
+         Do method addTemplateField (pfrReportInst,FieldName) Returns rField
+
+         If not(isnull(rField))
+
+            
+
+            Do rField.$left.$assign(0)
+
+            Do rField.$width.$assign(Width)
+
+            
+
+            ; Title
+
+            Calculate FieldName as 'Title'
+
+            Do method addTemplateField (pfrReportInst,FieldName) Returns rField
+
+            If not(isnull(rField))
+
+               
+
+               Do rField.$left.$assign(0)
+
+               Do rField.$width.$assign(Width)
+
+               
+
+               ; SubTitle
+
+               Calculate FieldName as 'SubTitle'
+
+               Do method addTemplateField (pfrReportInst,FieldName) Returns rField
+
+               If not(isnull(rField))
+
+                  
+
+                  Do rField.$left.$assign(0)
+
+                  Do rField.$width.$assign(Width)
+
+                  
+
+                  ; Page header notes
+
+                  Calculate FieldName as 'PageHeaderNotes'
+
+                  Do method addTemplateField (pfrReportInst,FieldName) Returns rField
+
+                  If not(isnull(rField))
+
+                     
+
+                     Do rField.$left.$assign(0)
+
+                     Do rField.$width.$assign(Width)
+
+                     
+
+                     Calculate FlagOK as kTrue
+
+                     
+
+                  End If
+
+               End If
+
+            End If
+
+         End If
+
+      End If
+
+   End If
+
+End If
+
+Quit method FlagOK</code></pre>
+</li>
+ <li>Add an <code>addTemplateField</code> private method to the object class with the following code.<br>
+<br>
+<pre class="code-block"><code>; addTemplateField (private method)
+
+
+
+If len(pLineMarkerName_opt)=0
+
+   Calculate pLineMarkerName_opt as con(pFieldName,'_linemarker')
+
+End If
+
+
+
+; Find the linemarker
+
+Do pfrReportInst.$objs.$findname(pLineMarkerName_opt) Returns rMarker
+
+If rMarker
+
+   
+
+   ; Find the template object.
+
+   Do irTemplateRpt.$objs.$findname(pFieldName) Returns rSourceField
+
+   If rSourceField
+
+      
+
+      ; Add the field to the report.
+
+      ; $add(type[,cComponentLibrary,cComponentControl],iTop,iLeft,iHeight,iWidth) inserts a new object and returns an item reference to it
+
+      If rSourceField.$objtype=kComponent
+
+         
+
+         Calculate Lib as rSourceField.$componentlib
+
+         Calculate Control as rSourceField.$componentctrl
+
+         Do pfrReportInst.$objs.$add(kComponent,Lib,Control) Returns rField
+
+         If rField
+
+            
+
+            Do rField.$name.$assign(rSourceField.$name)
+
+            Do rField.$fieldstyle.$assign(rSourceField.$fieldstyle)
+
+            
+
+            Do rField.$lineno.$assign(rMarker.$lineno)
+
+            Do rField.$left.$assign(rSourceField.$left)
+
+            Do rField.$width.$assign(rSourceField.$width)
+
+            Do rField.$height.$assign(rSourceField.$height)
+
+            Do rField.$align.$assign(rSourceField.$height)
+
+            
+
+         End If
+
+         
+
+      Else
+
+         Do pfrReportInst.$objs.$add(kEntry) Returns rField
+
+         If rField
+
+            
+
+            ; Copy all of the source field attributes to the target added field.
+
+            Calculate rField as rSourceField
+
+            
+
+            Do rField.$fieldstyle.$assign(rSourceField.$fieldstyle)
+
+            Do rField.$lineno.$assign(rMarker.$lineno)
+
+            
+
+         End If
+
+         
+
+      End If
+
+   End If
+
+End If
+
+Quit method rField</code></pre>
+</li>
+</ol>
+<p>Click the <strong>View Object Class</strong> button in the <strong>StudioTips Browser</strong> to see the <code>oReportTools</code> report class. Free free to copy the object class from StudioTips to your library.</p>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>The <code>oReportTools</code> object class in StudioTips includes a <code>$setHorzLines</code> method which can be called to dynamically position and stretch the horizontal lines across the report paper width.</p>
+</aside>
+
+<h3 id="dynamicheaderreportclass" name="dynamicheaderreportclass">Dynamic Header Report Class</h3>
+<p>Each standard report class will need to include the page header lines and appropriate linemarker fields for each standard page header field you want to include in the report page header.</p>
+<ol>
+ <li>Create a new report class.</li>
+ <li>Name the report class whatever name is appropriate for the particular report.</li>
+ <li>Add a <strong>Page Header</strong> section to the report.</li>
+ <li>Add invisible linemarker fields off the left side of the report class page. Name each linemarker with template field name and the suffix _linemarker. e.g. <code>PageCount_linemarker, Title_linemarker</code>.</li>
+ <li>Add the following code to the <code>$construct</code> method of the report class.<br>
+<br>
+<pre class="code-block"><code>; Construct the standard page header.
+
+Do ioReportTools.$constructPageHeader($cinst) Returns FlagOK</code></pre>
+<br>
+<br>
+The <code>ioReportTools</code> instance variable must be pointed to the the <code>oReportTools</code> object class.</li>
+</ol>Click the <strong>View Report Class</strong> button in the <strong>StudioTips Browser</strong> to see the <code>rDynamicPageHeader</code> report class. Free free to copy the report class from StudioTips to your library as a starting point for your report classes.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="../8_object_classes/3_data_objects.html"><span>Previous</span><strong>Data Objects</strong></a><a class="pager-next" href="1_reports.html"><span>Next</span><strong>Reports</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#reports">Reports</a></li><li class="outline-level-3"><a href="#backgroundobjectnames">Background Object Names</a></li><li class="outline-level-3"><a href="#dynamicsizepicturefield">Dynamic Size Picture Field</a></li><li class="outline-level-3"><a href="#fixedrecordsectionheight">Fixed Record Section Height</a></li><li class="outline-level-3"><a href="#horizontallines">Horizontal lines</a></li><li class="outline-level-3"><a href="#loadpagesetupinformation">Load page setup Information</a></li><li class="outline-level-3"><a href="#pagecountexternal">Page Count External</a></li><li class="outline-level-3"><a href="#reportsubtotals">Report Subtotals</a></li><li class="outline-level-3"><a href="#sendtoscreen">Send to screen</a></li><li class="outline-level-3"><a href="#sendtoscreentitle">Send to screen - Title</a></li><li class="outline-level-3"><a href="#testforprinter">Test for Printer</a></li><li class="outline-level-2"><a href="#dynamicreportpageheader">Dynamic Report Page Header</a></li><li class="outline-level-3"><a href="#pageheadertemplate">Page Header Template</a></li><li class="outline-level-3"><a href="#reporttoolsobjectclass">Report Tools Object Class</a></li><li class="outline-level-3"><a href="#dynamicheaderreportclass">Dynamic Header Report Class</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

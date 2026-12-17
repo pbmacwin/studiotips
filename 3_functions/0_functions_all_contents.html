@@ -1,0 +1,1640 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en style><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/functions/all.html 
+ saved date: Thu Dec 17 2026 12:54:11 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Functions (All Contents)</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=");--sf-img-2: url("data:image/gif;base64,R0lGODlhIwAjANUAAOTk5Ojo6KGhofPz89LS0r29vdfX16Wlpc7OzpGRkZ2dnbm5ueDg4K6urrS0tI2NjeLi4ubm5n5+foaGhtjY2JaWllxcXNzc3Kmpqdra2sbGxpmZmcLCwnFxccrKynl5eczMzNDQ0MTExNTU1MjIyGFhYWdnZ4qKioODg97e3mxsbHV1de/v7/Hx8e3t7ff39/r6+vX19fv7+/j4+P39/erq6v7+/vz8/Ovr6/T09O7u7vb29vDw8Pn5+ezs7P///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8ikcslsOpu9C6iwWHAIgSfSNhIkBA2ORlPAbBKOrFbo+Rp2NKPMx6kI1E3W5hAZ2miAgTZCMwgJBU0EDx43PzcykJGSMjdxPAcKO0oGJww/MjChoqM9jUIwNDcLFS9IOg8XNjOztLWzNy4eDiIvM6ENDUgbIjQvxsfILzs3EAkmJhowxjADCQRGFAk5MzHd3t8xLwMVJiUgP98yBgmmQjYKJD0D8/T18zIcHRYONDn1OTkSGCDSYkKNHC0SKlzYIoePBxYSiGPY4kUZIiMq8ODBoqPHjywsqjBxIQbIjjkIJOgxhIMCFjpcyJwZUyYLHwksCNgxs6cL/x4XUAwYUkCBCxw1kibVoaMjjhYeOpgwwEOp1RouUqBo4U5EhRoBwobFEULAAQMwBZRIwEOs27A+Rkzg+oMGhQkA3uIAIVUCAwYSSmjQ8dYtnQQx3LlAESIAgMePfRQoJ4CDiQ8AIkDe/DgAGJZCdhy4A6F0aQA41HZAUeIADtOwT1+QQEHGEBgUPhAA8Lc3gBQSnplAwLu3cQYADmxoMcgdDwywLkifDsByCRQMpmuXzkDDCgozisAAMEEAhQwG0hugwKCCBQwM1MuncMGDBAcDmhPZQUHCBgIGECAgARRo0IEIFAw44AgGcCABBjjYZoQNA3AiQQECIqAhAQsgEJOChhqGQAACB6zQQACgHdEPBCUmsAAIGsIIAgge1OiBBhhIgIIGOKSYxAw4ILDBCigo4AAHSIrhAQkgVNBBAym00M4SN+QQAAENnLDCCh98wOUBGoBwQgM+wLBGXS/oAMAFCHBAxQEfoLDAAxrEcaYfMMywQwwD1NCFBBNccKcSNuyAg3Q52DkoEjRQMuWikEaqRBAAOw==");--sf-img-3: url("data:image/gif;base64,R0lGODlhIwAjANUAAK+cRunIGeHh4JWUif/WALCbPP/prf7UZP/TFbq3qevr6/7vzP/RAP/dAP7+/v/NAP/dDv/hC//hAP/omf/DAf/457mlTfT09LGtnNOsJPvVNv7gg+bEIfW+E//KJf3EDfr6+v/bWf3VI//ieM3Mxv/KA8yhGv/UQa6rl/zOR//LAP/RCf/HAMOcGv769vn+///IA+K9J+/u7rqyj//TAZmSZf/MB+fn5//LA/n6/vjFGv/8+v/aAOnp6f/ZAP///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8hkUZGYkRwOpfQos2hEscR0S8QEJI1I4cbd9goQnq8RQJWn3gZvLia/keeIfM52349eEj4EhDx1f0V5PggjEyE0Em2IXV8rC0MhBIeTeTwiO0MTkJKTgT4iLqE0YWNRbw49AHqLFUMbNDyRfneBcjSXQpk8rDeuW7CyDXIMBkIOGgTDurxfyjwMG0IVCD7DYQDFxzeyYL4hQgsra8q6xkoOvdYEJ1EGDN3K33ZS43r5PARE1Jpwz1uDaXA4lNtDwNKPEQXzNYAAjh8ACHvUDHrQ7FG3OXMkcNiFBINCkBoJYPuhgYaPj3wo7jMSK83Lm4QYHHCBgAaB6ps3G4xMYrIB0Jc5P5x44PMnUB4yj9QcRKgqDQY4UhzwwLSqV6Ekh5j0QaOsWQYMSmzI8aOCB7RmzRJAUJFIrJ5o8+b9sOBFlAMs9OolMLRLjKuCGTx4QKGvEMAPEqOlu08GAASKF2terIJFigUuDHwooWLzZgZZhgiwgOOBitewX5dgQaGDBwosWJCODftBBxSuFADQ8QCH8RLGcZQoAYN2bhjLkyufbiNDAlA/LiQo0MKE9+/gw4v/3qJADQEghICQQQLFgPfw48ufHz+BgAuuHIC4IENBj/8ABijggD0oIMMFILgzyRZBAAA7");--sf-img-4: url("data:image/gif;base64,R0lGODlhIwAjANUAALTE1VN2mgdu1vPz8xGC9auxuA576zFvrwJZs9fX2At14bW7wQpy3BOF+Zqiquzs7MPFx1SMxgNixRlhqyd4zPr6+v39/XSPrANlyxWJ/g145uHh4m2bysLV6HKFmkF8uY6nwIW05Bt52tDS1IWctDBkmhNuyluJt//9+oyWosjM0Q997u/v8Gif2Q9lvgJgwg1oxg5rygNx4hB/8BGA8wVp0AZ36/X29nGp4wh46vPt5yNxwUOP3jSC0efo6P///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8ikcslsOpuDxAJELUA2z2SC9BGtCGCahnJaDLLDDYnSyLjfcMNnUclC2PB8XnNhNSsLFG8NbRmEbYeFNCdYSwsihomEKzk2BJJtBCcPSiqCmAQaPCE4IjOYGTMXN0gDH5iEOTysPwAKl5IZCgVIBRoNYMFgMiFCKCOmwsENH5xFLK/KwbI+OhsgCjTSYLtGCwwENOLj4jMKPRwRIgbk7QQBZ0MWFys0M/f4M5QyNRgYMivyCSSwYwSRAQEIrFjIcKGoFhBJaTDQsOEMBrzSHJhhoKPHjgpCxPvRwQTFjx5naCBhYciIHStQetRQo4cfFABMTJTZkU8d/yEvDWgYSnSoAQUwOvzAqVNoUaN8aP1IsMPp06EKYijFGUPBVaIKVgmxsOGA1atZtwLo+nUoAwc/f7AIoEGB3bt3GSRdCgAGA7x4NcQoEPdGCgGA8epV6zexXQ0HErQUUgHCBAUMMmvOLGAvThcCNov2wGLyDws+AjAQwLo16xoIlNZCgMF1awYuFkgVcmPBBNuvTURgheIGBxM1gAsIsME0ZR8eMNSYTv1Fiw0qAGgfweEF9ekCJpg5cmNEgOn+0ktAwL79i/T+arhw8MC5PBYQSsD3J6G///77veDBBnEZYcEDCwQgAQb/NdggBhOkkMBuR1TwgAoeTNDfCxx26FYhBi+U4MAGN9h3hAUsbFBAABO8sGGHEryAQAkeQOBDBSYiYYGFCRTgQQAlTCDkBCUEkMIVA+S4xI4pJgDBAgUUsMAIG/gwQIFojFXBDQN0ecMNODIRBAA7")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}kbd{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt;text-decoration:underline;color:black}li{padding-bottom:10px}div.image_sideline{min-height:45px;margin-top:5px;margin-bottom:5px;border-top:1px solid silver;border-bottom:1px solid silver}div.image_sideline img{float:left;padding-top:5px;padding-bottom:5px}div.image_sideline p{padding-left:50px;margin-top:5px;margin-bottom:5px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.file{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:blue}span.omcomment{color:red}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}ul{list-style-type:square}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/functions/all.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/functions/index.html> Functions </a> &nbsp; &gt; &nbsp; Functions (All Contents)</p>
+<a name=functions>
+<h2>Functions</h2>
+<p>Omnis Studio has a wealth of functions. Date functions, String functions, FileOps, FontOps, etc.</p>
+<p>You can view the various functions and help tips for each function as follows:</p>
+<ol>
+ <li>Press <span class=nav>F9</span> to open the <span class=nav>Catalog</span>.</li>
+ <li>Click on the <span class=nav>Functions</span> tab to see the list of available functions.</li>
+ <li>Click on <span class=code>FileOps</span> in column one of the <span class=code>Catalog</span></li>
+ <li>Move your mouse over one of the <span class=code>FileOps</span> functions in column two. If you have help tips turned on, a tooltip will appear giving you the syntax for the function and a short description of the function. (Right-click on the <span class=nav>F9 Catalog</span> and select <span class=nav>Help Tips</span> to toggle the help tips on our off. Right-click and select <span class=nav>Save Window Setup</span> to save the current state.)</li>
+</ol><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>You can drag any function from the <span class=nav>F9 Catalog</span> into a <span class=code>Do</span> statement in the code editor. The function and its parameters will be copied into your <span class=code>Do</span> statement.</p>
+</div><p>There were a number of handy functions which I was not using because I didn't know about them, didn't understand what they did, or didn't now how or where to use them.</p>
+Quick demos are provided in this section for functions, where applicable.
+</a><a name=datefunctions>
+<h2>Date Functions</h2>
+<p>This section provided explanations and demos of the various date function as applicable.</p>
+<p>To view all of the date functions:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <span class=nav>Catalog</span>.</li>
+ <li>Click the <span class=code>Functions</span> tab.</li>
+ <li>Click <span class=nav>Date and Time</span> in column one. All of the date and time functions are displayed in column two. <br>
+<br>
+If you hover or one of the date functions a tooltip tip appears providing you with the syntax and a short description of the function.</li>
+</ol><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>You can drag and drop any of the functions into your code. Omnis Studio conveniently copies the function and parameter names into your code.</p>
+</div><p>Many of the date functions require <span class=nav>Date Parts</span> contants values, (e.g. <span class=code>kDay, kDayOfWeek, kYear, kSaturday</span>), or <span class=nav>Date Codes</span> values. (e.g. <span class=code>y</span> - 1989, <span class=code>N</span> - minutes)</p>
+<p>To find the <span class=nav>Date Parts</span> and <span class=nav>Date Codes</span>:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <span class=nav>Catalog</span>.</li>
+ <li>Click the <span class=code>Constants</span> tab.</li>
+ <li>Click either <span class=nav>Date Code</span> or <span class=nav>Date Parts</span> in column one. The available constants will be displayed in column two.</li>
+</ol><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>If your are entering code in the code editor, you can drag and drop or double-click on any of the constants in the <span class=nav>F9 Catalog</span>. Omnis Studio will copy the constant to your code.</p>
+</div>
+</a><a name=dadd>
+<h3>dadd()</h3>
+<p><strong>Date Add</strong></p>
+<p><span class=code>dadd(kDateCode,Value,Date)</span></p>
+<p>Adds the <span class=code>Value</span>, in <span class=code>kDateConstant</span> units, to the <span class=code>Date</span>.</p>
+<p class=code><span class=omcomment>; Delete 1 day from today.</span><br>
+Calculate NewDate as dadd(kDay,-1,#D)<br>
+<br>
+<span class=omcomment>; Add 2 weeks to today.</span><br>
+Calculate NewDate as dadd(kWeek,2,#D)<br>
+<br>
+<span class=omcomment>; Add 1 year to today.</span><br>
+Calculate NewDate as dadd(kYear,1,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dat>
+<h3>dat()</h3>
+<p><strong>Date</strong></p>
+<p>dat(StringOrNumber,[date format])</p>
+<p>Converts a string or number to a date. The date format will be the default <span class=code>#FD</span> format, unless you specific a format in the 2nd parameter. Be sure the date format of the string matches the <span class=code>#FD</span> or include the optional date format parameter.</p>
+<p>I find this function useful when importing dates from a text file or spreadsheet.</p>
+<p class=code><span class=omcomment>; Convert date string to a date variable.</span><br>
+<br>
+Calculate String as '15-SEP-2006'<br>
+Calculate DateVar as dat(String,'D-m-y')<br>
+<br>
+Calculate String as '2006-08-31'<br>
+Calculate DateVar as dat(String,'y-M-D')<br>
+<br>
+Calculate String as '12/31/2005'<br>
+Calculate DateVar as dat(String,'M/D/y')</p>
+</a><a name=ddiff>
+<h3>ddiff()</h3>
+<p><strong>Date Difference</strong></p>
+<p>ddiff(kDateConstant,Date1,Date2)</p>
+<p>Calculates the value of <span class=code>Date2</span> minus <span class=code>Date1</span> in <span class=code>kDateConstant</span> units.</p>
+<p>If you want a <em>positive</em> result the bigger date must be the second date parameter. (Think of it as <em>ascending</em> order).</p>
+<p class=code>Calculate Date1 as #D<br>
+Calculate Date2 as dadd(kDay,20,#D)<br>
+<br>
+<span class=omcomment>; The number of days between Date1 and Date2.</span><br>
+Calculate DaysDiff as ddiff(kDay,Date1,Date2)</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p><span class=code>ddiff()</span> does not calculate decimal values. <span class=code>ddiff()</span> simply truncates the decimal remainder .<br>
+<br>
+If you want to know the difference between two dates by the number of weeks plus days, and you will need to calculate the difference using the kDay constant and then divide the result by 7.</p>
+</div><p class=code><span class=omcomment>; The number of full weeks between Date1 and Date2.</span><br>
+Calculate WeeksDiff as ddiff(kWeek,Date1,Date2)<br>
+<br>
+<span class=omcomment>; Use the mod() function to calculate the remainder in days.</span><br>
+Calculate RemainderInDays as mod(ddiff(kDay,Date1,Date2),7)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> to see the results of the above sample code.
+</a><a name=dim>
+<h3>dim()</h3>
+<p><strong>Date Increment Months</strong></p>
+<p><span class=code>dim(Date,NumberOfMonths)</span></p>
+<p>Adds the <span class=code>NumberOfMonths</span> to <span class=code>Date</span>. <span class=code>NumberOfMonths</span> can be a positive or negative integer.</p>
+<p class=code><span class=omcomment>; Calculate a new date that is one month after today.</span><br>
+Calculate NewDate as dim(#D,1)</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible dadd() function instead. <span class=code>dadd(kMonth,2,Date)</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dname>
+<h3>dname()</h3>
+<p><strong>Date Name</strong></p>
+<p><span class=code>dname(kDateConstant,Date)</span></p>
+<p>Calculates the month name or day of week name of the date.</p>
+<p class=code>Calculate MonthName as dname(kMonth,#D)<br>
+Calculate DateName as dname(kDay,#D)<br>
+<br>
+<span class=omcomment>; The jst() function is more flexible.</span><br>
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, y')</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible jst() function instead. <span class=code>jst(#D,'D:w, n D, y')</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dpart>
+<h3>dpart()</h3>
+<p><strong>Date Part</strong></p>
+<p><span class=code>dpart(kDateConstant,Date)</span></p>
+<p>Calculates the <span class=code>kDateConstant</span> value of <span class=code>Date</span>.</p>
+<p class=code>Calculate DayOfWeek as dpart(kDayofWeek,#D)<br>
+Calculate DayOfYear as dpart(kDayofYear,#D)<br>
+Calculate WeekOfMonth as dpart(kWeekofMonth)<br>
+Calculate MonthOfYear as dpart(kMonth,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dtcy>
+<h3>dtcy()</h3>
+<p><strong>Date Century Year</strong></p>
+<p><span class=code>dtcy(Date)</span></p>
+<p>Calculates the year including century of a date. (e.g. 1985)</p>
+<p class=code>Calculate CenturyYearString as dtcy(#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dtd>
+<h3>dtd()</h3>
+<p><strong>Date Day</strong><br>
+<p class=code>dtd(Date)</p>
+<p></p>
+<p>Calculates the day of a date (e.g. 6th).</p>
+<p class=code>Calculate Day as dtd(#D)<br>
+<br>
+<span class=omcomment>; The jst() function is more flexible.</span><br>
+Calculate DayMonthDateYearString as jst(#D,'D:w, n d, y')</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible jst() function instead. <span class=code>jst(#D,'D:d')</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dtm>
+<h3>dtm()</h3>
+<p><strong>Date Month</strong></p>
+<p><span class=code>dtm(Date)</span></p>
+<p>Calculates the month name of a date (e.g. September).</p>
+<p class=code>Calculate MonthName as dtm(#D)<br>
+<br>
+<span class=omcomment>; The jst() function is more flexible.</span><br>
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, y')</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible jst() function instead. <span class=code>jst(#D,'D:n')</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dtw>
+<h3>dtw()</h3>
+<p><strong>Date Weekday</strong></p>
+<p><span class=code>dtw(Date)</span></p>
+<p>Calculates the weekday name of a date (e.g. Wednesday).</p>
+<p class=code>Calculate DayOfWeekName as dtm(#D)<br>
+<br>
+<span class=omcomment>; The jst() function is more flexible.</span><br>
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, y')</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible jst() function instead. <span class=code>jst(#D,'D:w')</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dty>
+<h3>dty()</h3>
+<p><strong>Date Year</strong></p>
+<p><span class=code>dty(Date)</span></p>
+<p>Calculates the year excluding the century of a date (e.g. 06).</p>
+<p class=code>Calculate YearWithoutCentury as dty(#D)<br>
+<br>
+<span class=omcomment>; The jst() function is more flexible.</span><br>
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, Y')</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible jst() function instead. <span class=code>jst(#D,'D:Y')</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=fday>
+<h3>fday()</h3>
+<p><strong>First Day</strong></p>
+<p><span class=code>fday(kDateConstant,Date)</span></p>
+<p>Calculates the first day of the <span class=code>kDateConstant</span> unit.</p>
+<p class=code>Calculate FirstDateOfYear as fday(kYear,#D)<br>
+Calculate FirstDateOfMonth as fday(kMonth,#D)<br>
+Calculate FirstDateOfWeek as fday(kWeek,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=getfye>
+<h3>getfye()</h3>
+<p><strong>Get Fiscal Year End</strong></p>
+<p><span class=code>getfye()</span></p>
+<p class=code><span class=omcomment>; Get the current (global) Omnis Studio fiscal year end.</span><br>
+Calculate OmnisFiscalYrEnd as getfye()</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p>The fiscal year related date functions depend on the current Omnis Studio fiscal year end date. If your code makes use of the fiscal year date functions you must be careful to always set the Omnis Studio fiscal year end when you startup your application, or if the user can switch from one company to another company with different fiscal year ends within the same session of Omnis Studio. For setting the Omnis Studio fiscal year see the <span class=code>setfye()</span> function.</p>
+</div><p>Omnis Studio also has a fiscal year end date stored in each library's preference property.</p>
+<p class=code><span class=omcomment>; Each library has a $fiscalyearend property.</span><br>
+Calculate LibraryFiscalYrEnd as $clib.$prefs.$fiscalyearend()</p>
+<ol>
+ <li>Select any library in the <span class=nav>F2 Browser</span>.</li>
+ <li>Press <kbd>F6</kbd> to open the <span class=nav>Property Manager</span>.</li>
+ <li>Click the <span class=nav>Prefs</span> tab, and look for the <span class=code>$fiscalyearend</span> property.</li>
+</ol>The <span class=code>$fiscalyearend</span> property and <span class=code>getfye()</span> function are independent of each other.
+</a><a name=getws>
+<h3>getws()</h3>
+<p><strong>Get Week Start</strong></p>
+<p><span class=code>getws()</span></p>
+<p>Returns the day of the week which is set as the beginning of the week.</p>
+<p>The day of the week is returned as one of the date part constants: <span class=code>kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</span>.</p>
+<p>Omnis Studio also has a <span class=code>$weekstart</span> property stored in each library's preference property.</p>
+<p class=code><span class=omcomment>; Get the current (global) Omnis Studio week start.</span><br>
+Calculate OmnisWeekStart as getws()<br>
+<br>
+<span class=omcomment>; Each library has a $weekstart property.</span><br>
+Calculate LibraryWeekStart as $clib.$prefs.$weekstart()</p>
+<ol>
+ <li>Select any library in the <span class=nav>F2 Browser</span>.</li>
+ <li>Press <kbd>F6</kbd> to open the <span class=nav>Property Manager</span>.</li>
+ <li>Click the <span class=nav>Prefs</span> tab, and look for the <span class=code>$weekstart</span> property.</li>
+</ol>The <span class=code>$weekstart</span> property and <span class=code>getws()</span> function are independent of each other.
+</a><a name=isoweek>
+<h3>isoweek()</h3>
+<p class=nav>ISO Week</p>
+<p><span class=code>isoweek(Date)</span></p>
+<p>Returns the ISO 8601 standard week number for the week containing the specified date.</p>
+<p class=code><span class=omcomment>; Get the ISO week for today.</span><br>
+Calculate ISOWeekNum as isoweek(#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=lday>
+<h3>lday()</h3>
+<p><strong>Last Day</strong></p>
+<p><span class=code>lday(kDateConstant,Date)</span></p>
+<p>Calculates the last day of the <span class=code>kDateConstant</span> unit.</p>
+<p class=code>Calculate LastDateOfYear as lday(kYear,#D)<br>
+Calculate LastDateOfMonth as lday(kMonth,#D)<br>
+Calculate LastDateOfWeek as lday(kWeek,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=nday>
+<h3>nday()</h3>
+<p><strong>Next Day</strong></p>
+<p><span class=code>nday(kDateConstant,Date)</span></p>
+<p>Calculates the next day occurence of the <span class=code>kDateConstant</span> unit, after the <span class=code>Date</span>.</p>
+<p>Constants that can be used: <span class=code>kDay, kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</span></p>
+<p class=code>Calculate NextDay as nday(kDay,#D)<br>
+Calculate NextSaturday as nday(kSaturday,#D)<br>
+Calculate NextWednesday as nday(kWednesday,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=pday>
+<h3>pday()</h3>
+<p><strong>Previous Day</strong></p>
+<p><span class=code>pday(kDateConstant,Date)</span></p>
+<p>Calculates the previous day occurence of the <span class=code>kDateConstant</span> unit, after the <span class=code>Date</span>.</p>
+<p>Constants that can be used: <span class=code>kDay, kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</span></p>
+<p class=code>Calculate PrevDay as pday(kDay,#D)<br>
+Calculate PrevSaturday as pday(kSaturday,#D)<br>
+Calculate PrevWednesday as pday(kWednesday,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=setfye>
+<h3>setfye()</h3>
+<p><strong>Set Fiscal Year End</strong></p>
+<p><span class=code>setfye('Month Day')</span></p>
+<p class=code><span class=omcomment>; Set the current (global) Omnis Studio fiscal year end.</span><br>
+Do setfye('JAN 31')<br>
+<br>
+<span class=omcomment>; Check the Omnis Studio fiscal year end.</span><br>
+Calculate OmnisFiscalYrEnd as getfye()</p>
+<p>This affects fiscal <span class=code>kDateConstants</span> such as: <p class=code>kMonthofQuarter, kWeekofQuarter, kDayofQuarter</p>
+<p></p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p>The fiscal year related date functions depend on the current Omnis Studio fiscal year end date. If your code makes use of the fiscal year date functions you must be careful to always set the Omnis Studio fiscal year end when you startup your application, or if the user can switch from one company to another company with different fiscal year ends within the same session of Omnis Studio.</p>
+</div><p>Omnis Studio also has a fiscal year end date stored in each library's preference property.</p>
+<p class=code><span class=omcomment>; Each library has a $fiscalyearend property.</span><br>
+Calculate LibraryFiscalYrEnd as $clib.$prefs.$fiscalyearend()</p>
+<ol>
+ <li>Select any library in the <span class=nav>F2 Browser</span>.</li>
+ <li>Press <kbd>F6</kbd> to open the <span class=nav>Property Manager</span>.</li>
+ <li>Click the <span class=nav>Prefs</span> tab, and look for the <span class=code>$fiscalyearend</span> property.</li>
+</ol>
+<p>You can use notation to set the library fiscal year end property.</p>
+<p class=code><span class=omcomment>; Set the $fiscalyearend property for the current library.</span><br>
+Calculate LibraryFiscalYrEnd as dat('31-JAN-1900','D-m-Y')<br>
+Do $clib.$prefs.$fiscalyearend.$assign(LibraryFiscalYrEnd)<br>
+<br>
+<span class=omcomment>; Check the library fiscal year end property.</span><br>
+Calculate LibraryFiscalYrEnd as $clib.$prefs.$fiscalyearend()</p>
+</a><a name=setws>
+<h3>setws()</h3>
+<p>SET WEEK START</p>
+<p>setws(kDayConstant)</p>
+<p>Sets the beginning of the week to a particular day, using one of the day of the week datepart constants.</p>
+<p>The day of the week is returned as one of the datepart constants: kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday.</p>
+<p><strong>Set Week Start</strong></p>
+<p><span class=code>setws(kDayConstant)</span></p>
+<p>Sets the beginning of the week to a particular day. The datepart constants must be one of the following: <span class=code>kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</span>.</p>
+<p class=code><span class=omcomment>; Set the current (global) Omnis Studio week start day.</span><br>
+Do setws(kSunday)<br>
+<br>
+<span class=omcomment>; Check the Omnis Studio week start.</span><br>
+Calculate WeekStart as getws()</p>
+<p>Omnis Studio also has a week start stored in each library's preference property.</p>
+<p class=code><span class=omcomment>; Each library has a $weekstart property.</span><br>
+Calculate LibraryWeekStart as $clib.$prefs.$weekstart()</p>
+<ol>
+ <li>Select any library in the <span class=nav>F2 Browser</span>.</li>
+ <li>Press <kbd>F6</kbd> to open the <span class=nav>Property Manager</span>.</li>
+ <li>Click the <span class=nav>Prefs</span> tab, and look for the <span class=code>$weekstart</span> property.</li>
+</ol>
+<p>You can use notation to set the library week start property.</p>
+<p class=code><span class=omcomment>; Set the $weekstart property for the current library.</span><br>
+Do $clib.$prefs.$weekstart.$assign(kSunday)<br>
+<br>
+<span class=omcomment>; Check the library fiscal year end property.</span><br>
+Calculate LibraryWeekStart as $clib.$prefs.$weekstart()</p>
+</a><a name=tim>
+<h3>tim()</h3>
+<p class=nav>Time Function</p>
+<p><span class=code>tim(StringOrNumber,[Format])</span></p>
+<p>Convert a string or number to a time format.</p>
+<p>The time format will default to the current <span class=code>#FT</span> format, unless you specific a format in the 2nd parameter.</p>
+<p>It is pretty hard to mess up the <span class=code>tim()</span> function. You can send it <span class=code>'17:30'</span> or <span class=code>'5:30 PM'</span> and it works for any <span class=code>#FT</span> setting.</p>
+<p class=code><span class=omcomment>; Check the Omnis Studio week start.</span><br>
+Calculate ShortTimeVar as tim('5:30 PM')<br>
+Calculate ShortTimeVar as tim('17:30')</p>
+</a><a name=fileops>
+<h2>FileOps</h2>
+<p class=code>FileOps</p>
+<p>stands for <em>File Operations</em>.</p>
+<p>In Omnis Studio you can do file operations using the <em>FileOps functions</em> or the <em>FileOps external</em>.</p>
+<p>The <em>FileOps external</em> is use for reading and writing file contents. For information on the <span class=nav>FileOps External</span> section listed under the <span class=nav>Externals</span> subject.</p>
+<p>This section provided explanations and demos of the various <em>FileOps functions</em>.</p>
+<p>To view all of the <span class=code>FileOps</span> functions:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <span class=nav>Catalog</span>.</li>
+ <li>Click the <span class=code>Functions</span> tab.</li>
+ <li>Click <span class=nav>FileOps</span> in column one. All of the FileOps functions are displayed in column two. <br>
+<br>
+If you hover or one of the FileOps functions a tooltip tip appears providing you with the syntax and a short description of the function.</li>
+</ol><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>You can drag and drop any of the functions into your code. Omnis Studio conveniently copies the function and parameter names into your code.</p>
+</div><p>Many of the FileOps functions require <span class=nav>FileOps</span> contants values (e.g. <span class=code>kFileOpsInclFiles, kFileOpsInfoFullName</span>).</p>
+<p>To find the <span class=nav>FileOps</span> constants:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <span class=nav>Catalog</span>.</li>
+ <li>Click the <span class=code>Constants</span> tab.</li>
+ <li>Click <span class=nav>FileOps</span> in column one. A list of the available FileOps constants will be displayed in column 2.</li>
+</ol><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>If your are entering code in the code editor, you can drag and drop or double-click on any of the constants in the <span class=nav>F9 Catalog</span>. Omnis Studio will copy the constant to your code.</p>
+</div>
+</a><a name=errorcodes>
+<h3>Error Codes</h3>
+<p>A number of the <span class=code>FileOps</span> functions return an error code. If the error code is a non-zero value, an error has occurred.</p>
+<p>Omnis Studio provides a list of the possible <span class=code>FileOps</span> error codes in the <span class=nav>F1 Help</span>. For example:</p>
+<ul>
+ <li><span class=code>-47</span> = One or more files are open</li>
+ <li><span class=code>-48</span> = A file with the specified name already exists.</li>
+</ul>
+<p>However, Omnis Studio does not provide a way to get the error code text from within Omnis Studio.</p>
+<p>I created a <span class=code>$retFileOpsErrorText</span> method which returns the error text for each of the known <span class=code>FileOps</span> error codes. The method code is as follows:</p>
+<p class=code><span class=omcomment>; $retFileOpsErrorCodeText method.</span><br>
+<br>
+Switch pErrorCode<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsOK <span class=omcomment>;; 0</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method '' <span class=omcomment>;; No Error</span><br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsNoOperation <span class=omcomment>;; 999</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method 'Operation not supported on this platform'<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsUnknownError <span class=omcomment>;; 998</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method 'Unknown error'<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsOutOfMemory <span class=omcomment>;; 12</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method 'Out of memory'<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsParamError <span class=omcomment>;; 1</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method 'Too few parameters passed'<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsDirFull <span class=omcomment>;; -33</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method 'File/Directory full'<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsDiskFull <span class=omcomment>;; -34</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method 'Disk full'<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsVolumeNotFound <span class=omcomment>;; -35</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Specified volume doesn't exist"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsDiskIOError <span class=omcomment>;; -36</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method 'Disk I/O error'<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsBadName <span class=omcomment>;; -37</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Bad file name or volume name (perhaps zero-length)"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsFileNotOpen <span class=omcomment>;; -38</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "File not open"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsEndOfFile <span class=omcomment>;; -39</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Logical end-of-file reached during read operation"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsPositionBeforeStart <span class=omcomment>;; -40</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Attempt to position before the start of the file"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsTooManyFilesOpen <span class=omcomment>;; -42</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Too many files open"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsFileNotFound <span class=omcomment>;; -43</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "File not found"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsHardwareVolumeLock <span class=omcomment>;; -44</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Volume is locked by a hardware setting"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsFileLocked <span class=omcomment>;; -45</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "File is locked"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsSoftwareVolumeLock <span class=omcomment>;; -46</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Volume is locked by a software flag"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsMoreFilesOpen <span class=omcomment>;; -47</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "One or more files are open"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsAlreadyExists <span class=omcomment>;; -48</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "A file with the specified name already exists"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsAlreadyWriteOpen <span class=omcomment>;; -49</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Only one access path a file can allow writing"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsNoDefaultVolume <span class=omcomment>;; -50</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "No default volume"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsVolumeNotOnline <span class=omcomment>;; -53</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Volume not on-line"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsPermissionDenied <span class=omcomment>;; -54</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Permission denied"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsReadOnlyFile <span class=omcomment>;; -54? Error in F1 Help documentation?</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Read only file"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsVolumeAlreadyMounted <span class=omcomment>;; -55</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Specified volume is already mounted and on-line"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsBadDrive <span class=omcomment>;; -56</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "No such drive number"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsInvalidFormat <span class=omcomment>;; -57</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Volume lacks Macintosh-format directory"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsExternalSystemError <span class=omcomment>;; -58</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "External file system error"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsProblemDuringRename <span class=omcomment>;; -59</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Problem during rename"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsBadMasterBlock <span class=omcomment>;; -60</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Master directory block is bad; must re-initialize volume"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsCantOpenLockedFile <span class=omcomment>;; -61</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Cannot open a locked file"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsDirectoryNotFound <span class=omcomment>;; -120</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Directory not found"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsTooManyDirOpen <span class=omcomment>;; -121</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Too many working directories open"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsCantMoveToOffspring <span class=omcomment>;; -122</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Attempted to move into offspring"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsNonHFSOperation <span class=omcomment>;; -123</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Attempt to do HFS operation on a non-HFS volume"<br>
+&nbsp;&nbsp;&nbsp;Case kFileOpsInternalSystemError <span class=omcomment>;; -127</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method "Internal file system error"<br>
+&nbsp;&nbsp;&nbsp;Default<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quit method con("Undocumented FileOps error code ",pErrorCode)<br>
+End Switch</p>
+<p>In StudioTips I have copied the above code to the <span class=code>oFunctions</span> object which is instantiated using the task variable, <span class=code>fn</span>, of the <span class=code>Startup_Task</span>. I can then call the method from anywhere in my code as follows:</p>
+<p class=code><span class=omcomment>; Get the error text for the error code from oFunctions.</span><br>
+Do fn.$retFileOpsErrorText(ErrorCode) Returns ErrorText</p>
+You may want to do something similar in your own application. Instead of prompting the user with an error message that says <em>"File operations error -48 occurred"</em>, you can provide a more informative prompt like, <em>"File Operations error. A file with the specified name already exists."</em>.
+</a><a name=platformsensitivepathdeli>
+<h3>Platform Sensitive Path Delimiter</h3>
+<p class=code>sys(9)</p>
+<p>returns the platform sensitive path delimiter.</p>
+<p>Use <span class=code>sys(9)</span> where applicable can help make your <span class=code>FileOps</span> code platform independent.</p>
+<p class=code><span class=omcomment>; Calculate the file path name.</span><br>
+Calculate Path as con('DriveName',sys(9),'FolderName',sys(9),'FileName','.txt')</p>
+</a><a name=uppercasefilepaths>
+<h3>Uppercase File Paths</h3>
+<p>The Windows platform really used uppercase file paths. You need to be aware of this when writing any file operations related methods.</p>
+<p>Using the <span class=code>replace()</span> function on a file name, file path, or folder path is not a good idea.</p>
+<p>The following line of code might work on the Mac and Linux platforms, but it will likely fail on the Windows platform.</p>
+<p><span class=code>Calculate NewPath as replace(OldPath,"Modules","Libraries")</span></p>
+<p>One work around for Windows is to include the <span class=code>upp()</span> or <span class=code>low()</span> function... but then the <span class=code>NewPath</span> which you calculate might not work for the Linux platform which is case-sensitive with respect to file paths.</p>
+In the above example a better way to replace "Modules" with "Libaries" in the OldPath is to find the position of the text in the path, and then replace the "Modules" with "Libraries" using the <span class=code>mid()</span> function.
+</a><a name=changeworkingdir>
+<h3>$changeworkingdir</h3>
+<p><strong>Change Working Directory</strong></p>
+<p><span class=code>Do FileOps.$changeworkingdir(Path) Returns ErrorCode</span></p>
+<p>Changes the current working directory to the directory specified by <span class=code>Path</span>. <span class=code>$changeworkingdir()</span> only switches between folders on the same drive, not between drives.</p>
+<p>The function returns an error number, or zero if successful.</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p>Applications on Mac OS X do not have a working directory. If you use this function on Mac OS X, it returns the error code kFileOpsNoOperation ('999').</p>
+</div>
+</a><a name=converthsfpathtoposix>
+<h3>$converthsfpathtoposix</h3>
+<p class=nav>Convert HSF Path to Unix Path</p>
+<p class=code>Do FileOps.$converthfspathtoposixpath(HfsPath,PosixPath)</p>
+Converts an HFS file path to a unix file path. The function returns an error number, or zero if successful.
+</a><a name=convertposixpathtohfs>
+<h3>$convertposixpathtohfs</h3>
+<p class=nav>Convert Unix Path to HFS Path</p>
+<p class=code>Do FileOps.$convertposixpathtohfspath(PosixPath,HfsPath)</p>
+Converts unix file path to an HFS file path. The function returns an error number, or zero if successful.
+</a><a name=copyfile>
+<h3>$copyfile</h3>
+<p class=nav>Copy File</p>
+<p><span class=code>Do FileOps.$copyfile(PathFrom,PathTo) Returns ErrorCode</span></p>
+<p>Copies the file specified in <span class=code>PathFrom</span> to the new location in <span class=code>PathTo</span></p>
+<p>You can use this function to copy and rename the specified file to the same folder or a different location. The file named in <span class=code>PathTo</span> should not already exist.</p>
+The function returns an error number, or zero if successful.
+</a><a name=createdir>
+<h3>$createdir</h3>
+<p class=nav>Create Directory</p>
+<p><span class=code>Do FileOps.$createdir(Path) Returns ErrorCode</span></p>
+<p>Creates the folder specified in path. The folder named in path must not already exist. The function returns an error number, or zero if successful.</p>
+<p><span class=code>$createdir()</span> does <strong>not</strong> create intervening folders, it only creates the last folder named in path, therefore the intervening folders should already exist.</p>
+<p>The following sample code can be used to automatically create intervening folders for a specified path.</p>
+<p class=code><span class=omcomment>; Calculate a path to a new preferences/studiotips folder inside the Omnis folder.</span><br>
+Calculate Path as sys(115)<br>
+Calculate Path as con(Path,'preferences',sys(9),'studiotips',sys(9))<br>
+<br>
+<span class=omcomment>; Split the path and then loop through the folders path checking each directory.</span><br>
+Do FileOps.$splitpathname(Path,Drive,FoldersPath,FileName,Ext) Returns ErrorCode<br>
+<br>
+<span class=omcomment>; Loop through the folders path checking to make sure each directory exists.</span><br>
+Calculate CheckPath as Drive<br>
+Calculate FoldersPath as trim(FoldersPath,kTrue,kTrue,sys(9))<br>
+Calculate ErrorCode as 0 <span class=omcomment>;; Preset to zero.</span><br>
+While len(FoldersPath)<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Calculate NextDir as strtok('FoldersPath',sys(9))<br>
+&nbsp;&nbsp;&nbsp;Calculate CheckPath as con(CheckPath,sys(9),NextDir)<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Does the directory exists?</span><br>
+&nbsp;&nbsp;&nbsp;If not(FileOps.$doesfileexist(CheckPath))<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class=omcomment>; Create the intervening directory.</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do FileOps.$createdir(CheckPath) Returns ErrorCode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If ErrorCode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Break to end of loop<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+End While<br>
+If ErrorCode<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {The error code [ErrorCode] occurred when attempting to create the following directory:////[CheckPath]}<br>
+End If</p>
+</a><a name=deletefile>
+<h3>$deletefile</h3>
+<p class=nav>Delete File or Directory</p>
+<p><span class=code>Do FileOps.$deletefile(Path) Returns ErrorCode</span></p>
+<p>Deletes the file or folder named in path. Files deleted are not moved into the <span class=nav>Recycled</span> bin or <span class=nav>Trash</span> can, they are deleted irreversibly. You can delete a folder with $deletefile(), but only if the directory is empty.</p>
+<p>The function returns an error number, or zero if successful.</p>
+See the topic <span class=nav>deleteDirectory</span> in this section for code which drills down and deletes all the files and subdirectories of a directory and then delete the directory.
+</a><a name=doesfileexist>
+<h3>$doesfileexist</h3>
+<p><strong>Does File or Directory Exist</strong></p>
+<p><span class=code>Do FileOps.$doesfileexist(Path) Returns bFileExists</span></p>
+Returns true if the file or folder named in path exists.
+</a><a name=filelist>
+<h3>$filelist</h3>
+<p><strong>File List</strong></p>
+<p><span class=code>Do FileOps.$filelist(kFileOpsInclConstants,TargetPath[,kFileOpsInfoConstants]) Returns List</span></p>
+<p>Returns a list of files and/or directories inside the specified target path.</p>
+<p>The <span class=code>kFileOpsInclConstants</span> begin with <span class=code>kFileOpsIncl...</span></p>
+<p>The <span class=code>kFileOpsInfoConstants</span> begin with <span class=code>kFileOpsInfo...</span></p>
+<p class=code><span class=omcomment>; Get a list of the files in the target directory.</span><br>
+Do FileOps.$filelist(kFileOpsIncludeFiles,TargetPath) Returns List<br>
+<br>
+<span class=omcomment>; Get list of the files in the target directory. Include the date created &amp; size.</span><br>
+Do FileOps.$filelist(kFileOpsIncludeFiles,TargetPath,kFileOpsInfoCreated+kFileOpsInfoSize) Returns List<br>
+<br>
+<span class=omcomment>; Get a list of the folders in the target directory.</span><br>
+Do FileOps.$filelist(kFileOpsIncludeDirectories,TargetPath) Returns List<br>
+<br>
+<span class=omcomment>; Get a list of the files and directories in the directory specified by Path</span><br>
+Do FileOps.$filelist(kFileOpsIncludeFiles+kFileOpsIncludeDirectories,TargetPath) Returns List<br>
+<br>
+<span class=omcomment>; Get a list of the volumes (drives) on the startup drive by Path</span><br>
+Do FileOps.$filelist(kFileOpsIncludeVolumes,TargetPath) Returns List</p>
+</a><a name=getfileinfo>
+<h3>$getfileinfo</h3>
+<p><strong>Get File Info</strong></p>
+<p>FileOps.$getfileinfo(Path,kFileInfoConstants) Returns FileInfoList</p>
+<p>The <span class=code>kFileOpsInfoConstants</span> begin with <span class=code>kFileOpsInfo...</span></p>
+<p class=code>Do FileOps.$getfileinfo(Path,kFileOpsInfoName+kFileOpsInfoCreated+kFileOpsInfoSize) Returns List</p>
+</a><a name=getfilename>
+<h3>$getfilename</h3>
+<p><strong>Get File Name</strong></p>
+<p><span class=code>FileOps.$getfilename(Path[,Prompt,Filter,InitialDirectory]) Returns bFileSelected</span></p>
+<p>Prompts the user to select a file and sets the <span class=code>Path</span> variable to the selected file path. Returns true if the user selected a file.</p>
+<p>The following sample code is used for the demo for this tip.</p>
+<p class=code>Calculate Title as 'Select an Omnis Studio library'<br>
+Calculate Filter as 'Omnis Studio (*.lbs)|*.lbs'<br>
+<br>
+<span class=omcomment>; $getfilename(Path[,Prompt,Filter,InitialDirectory])</span><br>
+Do FileOps.$getfilename(Path,Title,Filter) Returns bFileSelected<br>
+If bFileSelected<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {The path to the file you selected is:////[Path]}<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {No file was selected.}<br>
+End If<br>
+<br>
+Quit method kTrue</p>
+<p>You can have multiple filters. The filter consists of a pipe delimited string.</p>
+<p class=code>Calculate Title as 'Select an xlv, txt, or csv file'<br>
+Calculate Filter as 'Excel (*.xlv)|*.xlv|Text (*.txt)|*.txt|CSV (*.csv)|*.csv'<br>
+<br>
+<span class=omcomment>; $getfilename(Path[,Prompt,Filter,InitialDirectory])</span><br>
+Do FileOps.$getfilename(Path,Title,Filter) Returns bFileSelected<br>
+If bFileSelected<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {The path to the file you selected is:////[Path]}<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {No file was selected.}<br>
+End If<br>
+<br>
+Quit method kTrue</p>
+</a><a name=getunixpermissions>
+<h3>$getunixpermissions</h3>
+<p class=nav>Get Unix Permissions</p>
+<p class=code>Do FileOps.$getunixpermissions(Path) Returns Path</p>
+Returns the Unix permissions string for the file identified by the specified path.
+</a><a name=getworkingdir>
+<h3>$getworkingdir</h3>
+<p><strong>Get Working Directory</strong></p>
+<p><span class=code>Do FileOps.$getworkingdir() Returns Path</span></p>
+<p>Returns the current working directory.</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p>Applications on Mac OS X do not have a working directory. If you use this function on Mac OS X, it returns an empty path.</p>
+</div>
+</a><a name=movefile>
+<h3>$movefile</h3>
+<p><strong>Move File</strong></p>
+<p><span class=code>Do FileOps.$movefile(PathFrom,PathTo) Returns ErrorCode</span></p>
+<p>Moves the file specified at <span class=code>PathFrom</span> to the new location at <span class=code>PathTo</span>. The file named in <span class=code>PathTo</span> should not already exist. The function returns an error number, or zero if successful</p>
+You can use this function to move and rename the specified file.
+</a><a name=parentdir>
+<h3>$parentdir</h3>
+<p class=code>Parent Directory</p>
+<p class=code>Do FileOps.$parentdir(Path) Returns ParentDirPath</p>
+Returns the path to the parent directory of the specified file path or folder path.
+</a><a name=putfilename>
+<h3>$putfilename</h3>
+<p><strong>Put File Name</strong></p>
+<p><span class=code>FileOps.$putfilename(Path[,PromptTitle,Filter,InitialPath]) Returns bFileSpecified</span></p>
+<p>Opens the <span class=nav>Save</span> dialog with the specified file name and the file name as the value of <span class=code>Path</span>.</p>
+<p>If the user clicks <span class=code>Save</span>, <span class=code>FileOps</span> calculates <span class=code>Path</span> as the full path including the file name and extension as entered by the user, and returns true. If the user clicks <span class=nav>Cancel</span> false is returned.</p>
+<p>The following sample code is used for the demo for this tip.</p>
+<p class=code>Calculate Title as 'Save file as'<br>
+Calculate Path as 'FileOpsDemo.txt'<br>
+Do FileOps.$putfilename(Path,Title) Returns bFileSpecified<br>
+If bFileSpecified<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {You specified to save a file at:////[Path]}<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {You did not specify a file path.}<br>
+End If</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>The prompt window defaults the <span class=nav>Save As</span> entry field to the value of <span class=code>Path</span> so if you want to suggest a file name and extension to the user, calculate the file name and extension to <span class=code>Path</span> before the <span class=code>$putfilename</span>.</p>
+</div>
+</a><a name=readentirefile>
+<h3>$readentirefile</h3>
+<p class=nav>Read Entire File</p>
+<p class=code>Do FileOps.$readentirefile(Path,BinVar) Returns ErrorCode</p>
+<p>Reads the entire file identified by path into the binary variable. The function returns an error code, or zero if successful.</p>
+<p>When called on Mac OS, the data read into variable includes the Mac OS resource fork and file type information. On return, the value in variable has the following format:</p>
+<ol>
+ <li>12 byte header containing the Type (4 bytes), Creator (4 bytes), and Data fork size (4 bytes). </li>
+ <li>Data fork information. </li>
+ <li>Resource fork information.</li>
+</ol>
+<p>The size of the data fork determines where the resource fork data is stored.</p>
+Under Windows and Unix, the Type defaults to �<span class=code>TEXT</span>�, the Creator to �<span class=code>mdos</span>�, and the resource fork is empty.
+</a><a name=rename>
+<h3>$rename</h3>
+<p><strong>Rename File or Directory</strong></p>
+<p><span class=code>Do FileOps.$rename(OldPath,NewPath) Returns ErrorCode</span></p>
+Renames the file or directory specified by the paths. The function returns an error number, zero if successful.
+</a><a name=selectdirectory>
+<h3>$selectdirectory</h3>
+<p><strong>Select Directory</strong></p>
+<p><span class=code>Do FileOps.$selectdirectory(Path[,Title,InitialDirectory]) Returns bDirSelected</span></p>
+<p>Opens the select directory dialog with the specified title. Returns true and calculates Path as the full path of the directory selcted by the user. Returns false if the user click the <span class=nav>Cancel</span> button.</p>
+<p>The following sample code is used for the demo for this tip.</p>
+<p class=code>Calculate Title as 'Select a folder'<br>
+Do FileOps.$selectdirectory(Path,Title) Returns bDirSelected<br>
+If bDirSelected<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {Path to the directly selected is:////[Path]}<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {Directory not selected.}<br>
+End If<br>
+Quit method kTrue</p>
+</a><a name=setfileinfo>
+<h3>$setfileinfo</h3>
+<p><strong>Set File Info</strong></p>
+<p>Do FileOps.$setfileinfo(FilePath,kFileInfoConstant,Value,...) Returns ErrorCode</p>
+<p>Sets the file info for the specified file and kFileInfo... constant to the specified value. You can include a series of constants and values.</p>
+<p>Not all <span class=code>kFileOpsInfo</span>... constants can be set. e.g. <span class=code>kFileInfoCreated, kFileInfoModified, kFileInfoSize</span> can not be set.</p>
+<p class=code><span class=omcomment>; Set the file to read-only.</span><br>
+Do FileOps.$setfileinfo(Path,kFileOpsInfoReadOnly) Returns ErrorCode<br>
+<br>
+<span class=omcomment>; Sets the file to hidden.</span><br>
+Do FileOps.$setfileinfo(kFileOpsInfoHidden,kTrue) Returns ErrorCode<br>
+<br>
+<span class=omcomment>; Set the file to read-only and hidden.</span><br>
+Do FileOps.$setfileinfo(Path,kFileOpsInfoReadOnly,kTrue,kFileOpsInfoHidden,kTrue) Returns ErrorCode</p>
+</a><a name=setunixpermissions>
+<h3>$setunixpermissions</h3>
+<p class=nav>Set Unix Permissions</p>
+<p class=code>Calculate Permissions as '-rw-r--r--'<br>
+Do FileOps.$setunixpermissions(Path,Permissions) Returns Path</p>
+Sets the Unix permissions for the specified file.
+</a><a name=splitpathname>
+<h3>$splitpathname</h3>
+<p><strong>Split Path Name</strong></p>
+<p><span class=code>Do FileOps.$splitpathname(Path,Drive,FolderPath,FileName,Ext) Returns ErrorCode</span></p>
+<p>Splits the specified path into drive-name, directory-name, file-name, and file-extension. The path can be to a file or a directory.</p>
+<p>The <span class=code>FolderPath</span> includes preceeding and trailing path delimiters. The function returns an error number, or zero if successful.</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p>If the path is a directory it <strong>must</strong> include the trailing path delimiter for <span class=code>$splitpathname</span> to work correctly. If the trailing path delimiter is missing, the last directory in the path will be parsed as the <span class=code>FileName</span>.</p>
+</div>
+</a><a name=writeentirefile>
+<h3>$writeentirefile</h3>
+<p class=nav>Write Entire File</p>
+<p class=code>Do FileOps.$writeentirefile(Path,BinVar) Returns ErrorCode</p>
+<p>Creates and writes the entire file identified by path, using the data supplied in the binary variable. The function returns an error code, or zero if successful.</p>
+<p>If the file already exists, <span class=code>$writeentirefile()</span> replaces it. The value in variable must have the following format:.</p>
+<p>When called on Mac OS, the data read into variable includes the Mac OS resource fork and file type information. On return, the value in variable has the following format:</p>
+<ol>
+ <li>12 byte header containing the Type (4 bytes), Creator (4 bytes), and Data fork size (4 bytes). </li>
+ <li>Data fork information. </li>
+ <li>Resource fork information.</li>
+</ol>
+<p>The size of the data fork determines where the resource fork data is stored.</p>
+Under Windows and Unix, the resource fork is not written.
+</a><a name=deletedirectory>
+<h3>deleteDirectory</h3>
+<p>See the topic deleteDirectory in this section for code which will drill down and delete all the files and subdirectories and then delete the directory.</p>
+<p>The following sample code can be used to delete a directory which is not empty. The method will drill down deleting enclosed files and folders. Be careful with this method, it could be used to irreversibly delete all folder and files from a drive.</p>
+<p class=code><span class=omcomment>; This sample code is for a custom 'deleteDirectory' method.</span><br>
+<span class=omcomment>; The method deletes a directory including all the contained files and subdirectories.</span><br>
+<br>
+<span class=omcomment>; The target directory path is passed in as the parameter 'pTargetDirPath'</span><br>
+<br>
+<span class=omcomment>; Make a list of any files inside the target directory.</span><br>
+Do FileOps.$filelist(kFileOpsIncludeFiles,pTargetDirPath,kFileOpsInfoFullName) Returns FilesList<br>
+<br>
+<span class=omcomment>; Loop through the list deleting each file.</span><br>
+For FilesList.$line from 1 to FilesList.$linecount step 1<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Calculate Path as FilesList.fullname<br>
+&nbsp;&nbsp;&nbsp;Do FileOps.$deletefile(Path) Returns ErrorCode<br>
+&nbsp;&nbsp;&nbsp;If ErrorCode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OK message (Icon) {Error code [ErrorCode] occured while attempting to delete the file at:////[Path]}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Break to end of loop<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;<br>
+End For<br>
+If not(ErrorCode)<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Make a list of any directories inside the target directory.</span><br>
+&nbsp;&nbsp;&nbsp;Do FileOps.$filelist(kFileOpsIncludeDirectories,pTargetDirPath,kFileOpsInfoFullName) Returns FilesList<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Loop through the list deleting directory and contents by calling this method.</span><br>
+&nbsp;&nbsp;&nbsp;For FilesList.$line from 1 to FilesList.$linecount step 1<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate Path as FilesList.fullname<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do method deleteDirectory (Path) Returns ErrorCode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If ErrorCode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class=omcomment>; The called method already reported the error.</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Break to end of loop<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;End For<br>
+&nbsp;&nbsp;&nbsp;If not(ErrorCode)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class=omcomment>; Delete the specified target directory.</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do FileOps.$deletefile(pTargetDirPath) Returns ErrorCode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If ErrorCode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OK message (Icon) {Error code [ErrorCode] occured while attempting to delete the directory at:////[Path]}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+End If<br>
+Quit method ErrorCode</p>
+</a><a name=kfileopsinfocreatorcode>
+<h3>kFileOpsInfoCreatorCode</h3>
+<p>The file creator code is a <span class=nav>MacInstosh</span> operating system only property. The creator code specifies the which application opens the file if the user double-clicks on the file to open it. It also affects the icon displayed for the file in the <span class=nav>Finder</span>.</p>
+<p>Mac OS 9 does not require file extensions so the creator code is important to Mac OS 9 if the file does not have an extension.</p>
+<p>Common creator codes are as follows:</p>
+<ol>
+ <li><span class=nav>Adobe Acroat</span>: <span class=code>CARO</span></li>
+ <li><span class=nav>Excel</span> : <span class=code>XCEL</span></li>
+ <li><span class=nav>Word</span>: <span class=code>MSWD</span></li>
+</ol><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>For cross-platform compatability (Win/Mac OS 9, Mac OS X) having the correct the file extension is the most important thing to do. Windows and Mac OS X set the file's icon and application based on the file extension. Mac OS 9 sets the application based on the file extension.<br>
+<br>
+On Mac OS X the creator code can override the file extension mapped application. The file extension <span class=file>.pdf</span> might be mapped to <span class=nav>Preview</span>, but if the creator is set to <span class=code>CARO</span> the file's icon and application will point to <span class=nav>Adobe Acrobat</span>.<br>
+<br>
+On Mac OS 9 if the creator code is not set the file's icon is will not be set, even if the file extension is set and mapped to an application.</p>
+</div>
+</a><a name=kfileopsinfotypecode>
+<h3>kFileOpsInfoTypeCode</h3>
+<p>The file type code is a <span class=nav>MacIntosh</span> operating system only property. The type code controls which application opens the file if the user double-clicks on the file to open it.</p>
+<p>Mac OS 9 does not require file extensions so the type code is important to Mac OS 9 if the file does not have an extension.</p>
+<p>If the file has an extension that is listed in the Mac OS 9 <span class=nav>Apple</span> menu &gt; <span class=nav>Control Panels</span> &gt; <span class=nav>File Exchange</span> &gt; <span class=nav>PC Exchange</span> tab, and <span class=nav>Open unmapped files</span> is checked, the application mapped to the file extension will be used to open the file.</p>
+<p>On Mac OS X if the file has a recognizable extension the file will be opened with the application that is mapped to the extension. If the file does not have an extension, or one that is not recongnized by Mac OS X, then the file is opened with the application mapped to the type code if one is found.</p>
+<p>Common type codes are as follows:</p>
+<ol>
+ <li><span class=nav>PDF</span>: <span class=nav>'PDF '</span> (Excluding the single quotes. Note the trailing space character!)</li>
+ <li><span class=nav>Text</span>: <span class=code>TEXT</span></li>
+ <li><span class=nav>Tif</span>: <span class=code>TIFF</span></li>
+</ol>
+<p>The type codes for <span class=nav>Word</span> and <span class=nav>Excel</span> files seem to include the application version. (e.g. <span class=code>W8BN</span>, <span class=code>XLS8</span>) It is better to set the creator code than the type code for <span class=nav>Word</span> and <span class=nav>Excel</span> files.</p>
+<p>Setting the type code on Mac OS 9 files is less important than setting the file extension and creator code.</p>
+On Mac OS X setting the type code and leaving the creator code blank lets the file be opened by the user's preferred application for the file type. (e.g. Setting the type code to <span class=code>'PDF '</span> and leaving the creator code blank allows the Mac OS X to open the PDF in the user's preferred PDF viewer - <span class=nav>Preview</span> or <span class=nav>Adobe Acrobat</span>. The only reason for setting the type code on Mac OS X is so that the file type isn't lost if the user removes the file extension or doesn't include a file extension when the file is created.)
+</a><a name=fontops>
+<h2>FontOps</h2>
+<p>The <span class=nav>FontOps</span> function let you calculate the size in pixels of text displayed in windows and size in inches or cms of text displayed in reports.</p>
+<p>To view all of the <span class=nav>FontOps</span> functions:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <span class=nav>Catalog</span>.</li>
+ <li>Click the <span class=code>Functions</span> tab.</li>
+ <li>Click <span class=nav>FontOps</span> in column one. All of the FontOps functions are displayed in column two. <br>
+<br>
+If you hover or one of the functions a tooltip tip appears providing you with the syntax and a short description of the function.</li>
+</ol><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>You can drag and drop any of the functions into your code. Omnis Studio conveniently copies the function and parameter names into your code.</p>
+</div>
+</a><a name=replistfonts>
+<h3>$replistfonts</h3>
+<p class=nav>Report Fonts List</p>
+<p><span class=code>Do FontOps.$replistfonts(List) Returns ErrorCode</span></p>
+<p>Populates the specified list with the report fonts installed on your system, and indicates whether or not they are truetype. The list must contain two columns, the first character type, the second boolean. The function returns zero for success, less than zero for failure. Having built the list you can search and manipulate the list using the standard list functions and methods.</p>
+<p class=code><span class=omcomment>; Define the fonts list.</span><br>
+Do FontsList.$cols.$add('font',kCharacter,kSimplechar,100)<br>
+Do FontsList.$cols.$add('istruetype',kBoolean)<br>
+<br>
+<span class=omcomment>; Populate the fonts list with the fonts listed in the system class #WIWFONTS</span><br>
+Do FontOps.$replistfonts(FontsList) Returns ErrorCode<br>
+If ErrorCode<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {Error code: [ErrorCode]}<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {There are [FontsList.$linecount] report fonts listed in your system.////The first font in the list is '[FontsList.1.font]'.////The last font in the list is '[FontsList.[FontsList.$linecount].font]'.}<br>
+End If</p>
+</a><a name=reptextheight>
+<h3>$reptextheight</h3>
+<p class=nav>Report Font - Text Height</p>
+<p><span class=code>Do FontOps.$reptextheight(font-name|font-table-index,point-size[,font-style,extra-points]) Returns Height</span></p>
+<p>Returns the height in report units of the specified report font. You specify the font using either the font-name or font-table-index. When called with a font table index. <span class=code>$reptextheight()</span> uses the window font system table of the current library which can be of the font. You can include a font-style constant and a number of extra-points.</p>
+<p class=code><span class=omcomment>; FontOps.$reptextheight(font-name|font-table-index,point-size[,font-style,extra-points])</span><br>
+Calculate FontName as 'Arial'<br>
+Do FontOps.$reptextheight(FontName,8) Returns Height<br>
+Do FontOps.$reptextheight(FontName,12,kItalic,2) Returns Height<br>
+Do FontOps.$reptextheight(FontName,72,kBold+kUnderline) Returns Height</p>
+</a><a name=reptextwidth>
+<h3>$reptextwidth</h3>
+<p class=nav>Report Text Width</p>
+<p><span class=code>Do FontOps.$reptextwidth(string, font-name|font-table-index,point-size[,font-style]) Returns Width</span></p>
+<p>Returns the width in report units required to display the string using the specified report font. You specify the font using either the font-name or font-table-index. When called with a font table index, <span class=code>$reptextwidth()</span> uses the report font system table of the current library which can contain up to 15 fonts numbered 1 to 15. You can include a font-style constant, or a combination of styles.</p>
+<p class=code>Calculate String as "Hello World!"<br>
+Calculate FontName as 'Arial'<br>
+<span class=omcomment>; FontOps.$reptextwidth(string, font-name|font-table-index,point-size[,font-style])</span><br>
+Do FontOps.$reptextwidth(String,FontName,8) Returns Width<br>
+Do FontOps.$reptextwidth(String,FontName,12,kItalic) Returns Width<br>
+Do FontOps.$reptextwidth(String,FontName,72,kBold+kUnderline) Returns Width</p>
+</a><a name=winlistfonts>
+<h3>$winlistfonts</h3>
+<p class=nav>Window Fonts List</p>
+<p><span class=code>Do FontOps.$winlistfonts(List) Returns ErrorCode</span></p>
+<p>Populates the list with the window fonts installed on your system, and indicates whether or not they are truetype. The list must contain two columns, the first character type, the second boolean.</p>
+<p>The function returns zero for success, less than zero for failure. Having built the list you can search and manipulate the list using the standard list functions and methods.</p>
+<p class=code><span class=omcomment>; Define the fonts list.</span><br>
+Do FontsList.$cols.$add('font',kCharacter,kSimplechar,100)<br>
+Do FontsList.$cols.$add('istruetype',kBoolean)<br>
+<br>
+<span class=omcomment>; Populate the fonts list with the fonts listed in the system class #WIWFONTS</span><br>
+Do FontOps.$winlistfonts(FontsList) Returns ErrorCode<br>
+If ErrorCode<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {Error code: [ErrorCode]}<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {There are [FontsList.$linecount] window fonts listed in your system.////The first font in the list is '[FontsList.1.font]'.////The last font in the list is '[FontsList.[FontsList.$linecount].font]'.}<br>
+End If</p>
+</a><a name=wintextheight>
+<h3>$wintextheight</h3>
+<p class=nav>Window Font - Text Height</p>
+<p><span class=code>Do FontOps.$wintextheight(font-name|font-table-index,point-size[,font-style,extra-points]) Returns Height</span></p>
+<p>Returns the height in screen units of the specified window font. You specify the font using either the font-name or font-table-index. When called with a font table index, <span class=code>$wintextheight()</span> uses the window font system table of the current library. You can include font-style constants and a number of extra-points.</p>
+<p class=code><span class=omcomment>; FontOps.$wintextheight(font-name|font-table-index,point-size[,font-style,extra-points])</span><br>
+Calculate FontName as 'Arial'<br>
+Do FontOps.$wintextheight(FontName,8) Returns Height<br>
+Do FontOps.$wintextheight(FontName,12,kItalic,2) Returns Height<br>
+Do FontOps.$wintextheight(FontName,72,kBold+kUnderline) Returns Height</p>
+</a><a name=wintextwidth>
+<h3>$wintextwidth</h3>
+<p class=nav>Window Text Width</p>
+<p><span class=code>Do FontOps.$wintextwidth(string, font-name|font-table-index,point-size[,font-style]) Returns Width</span></p>
+<p>Returns the width in screen units required to display the string using the specified window font. You specify the font using either the font-name or font-table-index. When called with a font table index, <span class=code>$wintextwidth()</span> uses the window font system table of the current library. You can include font-style constants.</p>
+<p class=code>Calculate String as "Hello World!"<br>
+Calculate FontName as 'Arial'<br>
+<span class=omcomment>; FontOps.$wintextwidth(string, font-name|font-table-index,point-size[,font-style])</span><br>
+Do FontOps.$wintextwidth(String,FontName,8) Returns Width<br>
+Do FontOps.$wintextwidth(String,FontName,12,kItalic) Returns Width<br>
+Do FontOps.$wintextwidth(String,FontName,72,kBold+kUnderline) Returns Width</p>
+</a><a name=stringfunctions>
+<h2>String Functions</h2>
+<p>This section provided explanations and demos of the various <em>string functions</em> in Omnis Studio.</p>
+<p>To view all of the string functions:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <span class=nav>Catalog</span>.</li>
+ <li>Click the <span class=code>Functions</span> tab.</li>
+ <li>Click <span class=nav>String</span> in column one. All of the string functions are displayed in column two. <br>
+<br>
+If you hover or one of the string functions a tooltip tip appears providing you with the syntax and a short description of the function.</li>
+</ol><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>You can drag and drop any of the functions into your code. Omnis Studio conveniently copies the function and parameter names into your code.</p>
+</div><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>If your are entering code in the code editor, you can drag and drop or double-click on any of the constants in the <span class=nav>F9 Catalog</span>. Omnis Studio will copy the constant to your code.</p>
+</div>
+</a><a name=ascascii>
+<h3>asc - ASCII</h3>
+<p class=code>asc(String,CharNum)</p>
+<p>Returns the ASCII value of a character in a string. The position of the character is specified by <span class=code>CharNum</span>. The value returned is between 0 and 255, or -1 if number is less than 1 or greater than the length of string.</p>
+<p class=code><span class=omcomment>; asc(string,number)</span><br>
+Calculate Ascii as asc('Quantity',1)</p>
+</a><a name=capcapitalize>
+<h3>cap - Capitalize</h3>
+<p class=code>cap(String)</p>
+<p>Returns the capitalized representation of a string. The first letter of each and every word in the string will capitalized, the rest of the letters of each work will be lower case.</p>
+<p class=code><span class=omcomment>; cap(String)</span><br>
+Calculate CapString as cap('gRaVeS, hutton, MONKS')</p>
+</a><a name=chkcheck>
+<h3>chk - Check</h3>
+<p class=code>chk(string1,string2,string3)</p>
+<p>Returns true or false depending on a character-by-character comparison of <span class=code>string1</span> with <span class=code>string2</span> and <span class=code>string3</span> using the ASCII value of each character for the basis of the comparison.</p>
+<p>Firstly, each character of <span class=code>string2</span> is compared with the corresponding character of <span class=code>string1</span> to ensure that, for each character, <span class=code>string2&lt;=string1</span>. A character is said to be less than or greater than another character if its ASCII code is less than or greater than the ASCII code of the corresponding character.</p>
+<p>Secondly and provided <span class=code>string2&lt;=string1</span>, each character of <span class=code>string1</span> is compared with the corresponding character of <span class=code>string3</span> to ensure that, for each character, <span class=code>string1&lt;=string3</span>.</p>
+<p>If both conditions are true, that is <span class=code>string2&lt;=string1</span> and <span class=code>string1&lt;=string3</span> are both satisfied, the function returns true, otherwise it returns false.</p>
+<p class=code><span class=omcomment>; Is 'b' &gt;= '' and &lt;= 'c'?</span><br>
+Do chk('b','','c') Returns FlagOK <span class=omcomment>;; Returns true.</span><br>
+<br>
+<span class=omcomment>; Is 'B' &gt;= 'B' and &lt;= 'C'?</span><br>
+Do chk('B','B','C') Returns FlagOK <span class=omcomment>;; Returns true.</span><br>
+<br>
+<span class=omcomment>; Is 'SD04' &gt;= 'AA00' and &lt;= 'ZZ99'?</span><br>
+Do chk('SD04','AA00','ZZ99') Returns FlagOK <span class=omcomment>;; Returns true.</span><br>
+<br>
+<span class=omcomment>; Is 'SDA4' &gt;= 'AA00' and &lt;= 'ZZ99'?</span><br>
+Do chk('SDA4','AA00','ZZ99') Returns FlagOK <span class=omcomment>;; Returns false.</span></p>
+</a><a name=chrcharacters>
+<h3>chr - Characters</h3>
+<p class=code>chr(CSVAsciiNumbers)</p>
+<p>Returns a string by converting ASCII codes to characters. Any argument with a value less than zero or greater than 255 is ignored.</p>
+<p>Only normal printable characters should be stored in Character or National fields. Also, since Omnis uses the character with ASCII value 0 as the end of string marker, this means that if you use this character in any other way, the part of the string following the 0 value is ignored.</p>
+<p>Control characters in the data file may also cause problems when trying to import or export data.</p>
+<p>Records with index fields which contain characters with ASCII value 255 may not have the correct index order. It is safe, however, to have unprintable characters in the text for the <span class=code>Transmit text</span> commands.</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Note style=content:var(--sf-img-4)!important><p>The lower ASCII values are non-visible characters. e.g. <span class=code>kCr=13, kTab=9, kLf=10</span></p>
+</div><p>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> window to view the ASCII characters from 1-255.</p>
+<p>The following sample code is used to build the list for the demo.</p>
+<p class=code><span class=omcomment>; Define the list.</span><br>
+Do List.$define()<br>
+Do List.$cols.$add('asciivalue',kInteger,kLongint)<br>
+Do List.$cols.$add('character',kCharacter,kSimplechar,10)<br>
+<br>
+<span class=omcomment>; Loop through the ascii characters from 1 to 255 building the list.</span><br>
+For Counter from 1 to 255 step 1<br>
+&nbsp;&nbsp;&nbsp;Do List.$add(Counter,chr(Counter))<br>
+End For<br>
+<br>
+<span class=omcomment>; The list can now be viewed in a string grid or data grid.</span></p>
+<br>
+</a><a name=conconcatenate>
+<h3>con - Concatenate</h3>
+<p class=code>con(string1,string2[,string3]...)</p>
+<p>Returns a string by concatenating two or more string values. <span class=code>con()</span> has a limit of 100 parameters.</p>
+<p class=code>Calculate FirstNameA as "Jack"<br>
+Calculate FirstNameB as "Jill"<br>
+Calculate LastName as "Hill"<br>
+Calculate FullName as con(FirstNameA," and ",FirstNameB," ",LastName)<br>
+<span class=omcomment>; Results in "Jack and Jill Hill"</span></p>
+<p>Note the use of spaces in the above example.</p>
+<p>The <span class=code>pick()</span> function can be useful in combination with <span class=code>con()</span> where you only want a character or string included if the value of another string is not empty.</p>
+<p class=code>Calculate FirstNameA as "Jack"<br>
+Calculate FirstNameB as ""<br>
+Calculate LastName as "Hill"<br>
+Calculate FullName as con(FirstNameA," and ",FirstNameB," ",LastName)<br>
+<span class=omcomment>; Results in "Jack and Hill"</span><br>
+<br>
+<span class=omcomment>; The pick() function can be used to decide whether or not to include ' and '.</span><br>
+Calculate FullName as con(FirstNameA,pick(FirstNameB&lt;&gt;"",""," and "),FirstNameB," ",LastName)<br>
+<span class=omcomment>; Results in "Jack Hill"</span></p>
+</a><a name=decstrdecodestring>
+<h3>decstr - Decode String</h3>
+<p class=code>decstr(String,Key)</p>
+<p>Decodes a string which was previously encoded using the <span class=code>encstr()</span> function. If the key is omitted, Omnis uses its default value for the key.</p>
+<p class=code><span class=omcomment>; Set the key.</span><br>
+Calculate Key as 'MySecretKey'<br>
+<br>
+<span class=omcomment>; Encode the string.</span><br>
+Calculate Encode as encstr('piano',Key)<br>
+<br>
+<span class=omcomment>; Decode the encoded string.</span><br>
+Calculate Decode as decstr(Encode,Key)</p>
+</a><a name=encstrencodestring>
+<h3>encstr - Encode String</h3>
+<p class=code>encstr(String,Key)</p>
+<p>Encodes the string using the key. If key is omitted, Omnis uses its default value. The return value of <span class=code>encstr()</span> is a string that is difficult to decode without knowing the key. To decode the string, and return the original value, use the <span class=code>decstr()</span> function.</p>
+<p class=code><span class=omcomment>; Set the key.</span><br>
+Calculate Key as 'MySecretKey'<br>
+<br>
+<span class=omcomment>; Encode the string.</span><br>
+Calculate Encode as encstr('piano',Key)<br>
+<br>
+<span class=omcomment>; Decode the encoded string.</span><br>
+Calculate Decode as decstr(Encode,Key)</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>For tougher encryption see the <span class=nav>Blowfish External</span> under the <span class=nav>Externals</span> subject.</p>
+</div>
+</a><a name=isnumberisnumber>
+<h3>isnumber - Is Number</h3>
+<p class=code>isnumber(String)</p>
+<p>Returns true if the specified string can be evaluated as a number, otherwise false is returned.</p>
+<p class=code><span class=omcomment>; isnumber(String)</span><br>
+Calculate bNumber as isnumber('5,678.45')<br>
+Calculate bNumber as isnumber('123QRJ')<br>
+Calculate bNumber as isnumber('123 45')</p>
+</a><a name=jstjustify>
+<h3>jst - Justify</h3>
+<p class=code>jst()</p>
+<p>is a function with <strong>many</strong> uses.</p>
+<p>Search the <span class=nav>F1 Help</span> for <span class=code>jst</span> to see all the different possibilities.</p>
+<p>Listed below are just a few examples of some of things you can do with the <span class=code>jst()</span> function.</p>
+<p class=code><span class=omcomment>; Today's date in the format: 'Saturday, 29th November 2010'</span><br>
+Calculate DateString as jst(#D,'D:w, d n y')<br>
+Calculate DateString as jst(#D,'D:y-M-D') <span class=omcomment>;; Return format YYYY-DD-MM</span><br>
+<br>
+<span class=omcomment>; Current time formated different ways.</span><br>
+Calculate TimeString as jst(#T,'T:h:N A') <span class=omcomment>;; Return format '2:07 PM'</span><br>
+<br>
+Calculate TimeString as jst(#T,'T:H-N') <span class=omcomment>;; Return format '14-07'</span><br>
+<br>
+<br>
+<span class=omcomment>; Pc�pads the part of the field not filled by the data to be filled by specified character.</span><br>
+Calculate LeftPadString as jst('abc','-5P*') <span class=omcomment>;; Returns '**abc'</span><br>
+Calculate RightPadString as jst('abc','10P~') <span class=omcomment>;; Returns '**abc'</span><br>
+<br>
+Calculate ValueString as jst(Value,'A') <span class=omcomment>;; Returns 'NULL' when Value is null </span><br>
+<br>
+<br>
+<br>
+Calculate TruncateString as jst('abcdef','4X') <span class=omcomment>;; Returns 'abcd' </span></p>
+</a><a name=leftleft>
+<h3>left - Left</h3>
+<p class=code>left(String,Length)</p>
+<p>The <span class=code>left()</span> function returns a substring of specified length, starting at the beginning of the specified string.</p>
+<p class=code>Calculate LeftString as left('The fox jumped',7)</p>
+</a><a name=lenlength>
+<h3>len - Length</h3>
+<p class=code>len(String)</p>
+<p>Returns the length of a string, that is, number of characters.</p>
+<p class=code>Calculate Length as len('Hello World!')</p>
+</a><a name=lowlowercase>
+<h3>low - Lowercase</h3>
+<p>code&gt;low(String)</p>
+<p>Returns the lower case representation of a string. Any non-alphabetic characters in the strings are unaffected by <span class=code>low()</span>.</p>
+<p class=code>Calculate String as low('Hello World!')</p>
+</a><a name=midmid>
+<h3>mid - Mid</h3>
+<p class=code>mid(String,Position,Length)</p>
+<p>Returns a substring of a specified length, starting at a specified position, from a larger string.</p>
+<p>If <span class=code>Position</span> is less than 1 it is taken as 1. If <span class=code>Position</span> is greater than the length of the string, an empty string is returned.</p>
+<p>If <span class=code>Length</span> is not included, or is greater than the maximum length of any substring of string starting at position, the returned substring will be the remainder of string starting at <span class=code>Position</span>.</p>
+mid('Information',6,3) ;; returns 'mat' int(mid(12.45,2,3)) ;; is the same as int('2.4'), returns 2<br>
+mid('interaction',6,24) ;; returns 'action'<br>
+mid('dog,cat,mouse',1,pos(",","dog,cat,mouse")-1) ;; returns 'dog'
+</a><a name=natcmpnationalsortcompare>
+<h3>natcmp - National Sort Compare</h3>
+<p class=code>natcmp(Value1,Value2)</p>
+<p>Returns the result of comparing two values using the national sort ordering. 0 if the strings are equal, 1 if <span class=code>Value1 &gt; Value2</span>, and -1 if <span class=code>Value 1 &lt; Value2</span>.</p>
+Both values are converted to strings before doing the comparison. Omnis uses the same rules for comparing the strings as it does for normal strings, except that it uses the national sort ordering.
+</a><a name=posposition>
+<h3>pos - Position</h3>
+<p class=code>pos(Substring,String)</p>
+<p>Returns the position of a substring within a larger string. The substring must be contained within string in its entirety for the returned value to be non-zero. Also, the comparison is case sensitive and only the first occurrence of substring is returned. Use the low() function for case-insenstitive comparisons.</p>
+<p class=code>Calculate Posn as pos('Mouse','Mickey Mouse') <span class=omcomment>;; Returns 8</span><br>
+Calculate Posn as pos('mouse','Mickey Mouse') <span class=omcomment>;; Returns 0 case sensitive.</span><br>
+Calculate Posn as pos('mouse',low('Mickey Mouse')) <span class=omcomment>;; Returns 8. Note use of low()</span></p>
+</a><a name=replacereplace>
+<h3>replace - Replace</h3>
+<p class=code>replace(source-string, target-string, replacement-string)</p>
+<p>Replaces the first occurrence of the <span class=code>target-string</span>, within the <span class=code>source-string</span>, with the <span class=code>replacement-string</span>. The <span class=code>replace()</span> function returns the new string containing the changes, if any.</p>
+<p class=code>Calculate String as 'Joe Smith'<br>
+Calculate NewString as replace(String,'Joe','John') <span class=omcomment>;; Returns 'John Smith'</span></p>
+</a><a name=replaceallreplaceall>
+<h3>replaceall - Replace All</h3>
+<p class=code>replaceall(source-string, target-string, replacement-string)</p>
+<p>Replaces <strong>all</strong> occurrences of the <span class=code>target-string</span>, within the <span class=code>source-string</span>, with the <span class=code>replacement-string</span>. The <span class=code>replaceall()</span> function returns the new string containing the changes, if any.</p>
+<p class=code><span class=omcomment>; To figure out the total width of a headed list from the $columnwidths.</span><br>
+Calculate ColWidths as '30,40,100,250'<br>
+<br>
+<span class=omcomment>; Replace the commas with + characters.</span><br>
+Calculate String as replaceall(ColWidths,",","+")<br>
+<br>
+<span class=omcomment>; Evaluate the string to calculate the total width.</span><br>
+Calculate TotalWidth as eval(String)</p>
+</a><a name=rightright>
+<h3>right - Right</h3>
+<p class=code>right(string,length)</p>
+<p>Returns a substring of specified length, starting from the <em>end</em> of the specified string.</p>
+<p class=code>Calculate String as "The Fox Jumped"<br>
+Calculate RightString as right(String,6) <span class=omcomment>;; Returns 'Jumped'</span></p>
+</a><a name=rposrightposition>
+<h3>rpos - Right Position</h3>
+<p class=code>rpos(Substring,String)</p>
+<p>Returns the furthest right position of a substring within a larger string. The substring must be contained within string in its entirety for the returned value to be non-zero. Also, the comparison is case sensitive. Use the <span class=code>low()</span> function to make the comparision case-insensitive.</p>
+<p class=code>Calculate String as "The fox jumped over the fence."<br>
+<br>
+<span class=omcomment>; Get the position of the last space in the string.</span><br>
+Calculate Posn as rpos(' ',String)<br>
+<br>
+<span class=omcomment>; Get the last word.</span><br>
+Calculate LastWord as mid(String,Posn+1)</p>
+</a><a name=strpbrkstringpointertobre>
+<h3>strpbrk - String Pointer to Break</h3>
+<p class=code>strpbrk(string1, string2)</p>
+<p>Returns a substring of <span class=code>string1</span> from the point where any of the characters in <span class=code>string2</span> match <span class=code>string1</span>.</p>
+<p class=code>Calculate String as "This is a test"<br>
+Calculate String as strpbrk(String,"absj") <span class=omcomment>;; returns "s a test"</span><br>
+Calculate String as strpbrk(String,"a") <span class=omcomment>;; returns "a test</span></p>
+</a><a name=strspnstringspan>
+<h3>strspn - String Span</h3>
+<p class=code>strspn(string1, string2)</p>
+<p>Returns the index of the first character in <span class=code>string1</span> that does not match any of the characters in the <span class=code>string2</span>. The <span class=code>strspn()</span> function computes the length of the maximum initial segment of the first string which consists entirely of characters in the second string. <span class=code>strspn()</span> is case sensitive.</p>
+<p class=code>Calculate String as "This is a test"<br>
+Calculate Length as strspn(String,'aehit')<br>
+<span class=omcomment>; Returns 1. "s" is missing, but the first letter "T" is upper case, so 1 is returned.</span><br>
+<br>
+Calculate String as "This is a test"<br>
+Calculate Length as strspn(low(String),'aehit')<br>
+<span class=omcomment>; Returns 4, the 's' character in 'This' Using the low() function on the string, makes the function case insensitive.</span><br>
+<br>
+Calculate String as "This is a test"<br>
+Calculate Length as strspn(low(String),'aehist')<br>
+<span class=omcomment>; Returns 5, the 'space' character.</span><br>
+<br>
+Calculate String as "This is a test"<br>
+Calculate Length as strspn(low(String),' aehist')<br>
+<span class=omcomment>; Returns 15. The length of 'This is a test' is 14. All characters match, so the index must be one greater than the length of the string.</span><br>
+<br>
+<span class=omcomment>; Using the low() function on the string, makes the function case insensitive. To test for an non-alpha character.</span><br>
+<br>
+Calculate String as 'ABC3'<br>
+Calculate Length as strspn(low(String),'abcdefghijklmnopqrstuvwxyz')<br>
+<span class=omcomment>; To test for an non-alphanumeric character.</span><br>
+<br>
+Calculate String as 'ABC34%'<br>
+Calculate Length as strspn(low(String),'abcdefghijklmnopqrstuvwxyz0123456789')</p>
+</a><a name=strtokstringtokenize>
+<h3>strtok - String Tokenize</h3>
+<p class=code>strtok('string1', string2)</p>
+<p>Tokenizes <span class=code>string1</span>, using <span class=code>string2</span> as the delimiter with which to tokenize. This function returns tokens which are a substring of <span class=code>string1</span> until <strong>any</strong> character in <span class=code>string2</span> matches a character in <span class=code>string1</span>. When <span class=code>strtok()</span> is called, the token found in <span class=code>string1</span> is removed, so that the function looks for the next token the next time it is called.</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p>You must remember to enclose the <span class=code>string1</span> variable in quotes or the <span class=code>strtok()</span> function will not work. e.g. <span class=code>'String1'</span></p>
+</div><p>The <span class=code>strtok()</span> function is great for parsing strings!</p>
+<p class=code><span class=omcomment>; Parse a comma delimited string into a list.</span><br>
+Calculate CSVString as "fox,dog,cat,mouse"<br>
+Do List.$cols.$add('name',kCharacter,kSimplechar,1000)<br>
+While len(CSVString)<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Calculate SubString as strtok("CSVString",",")<br>
+&nbsp;&nbsp;&nbsp;Do List.$add(SubString)<br>
+&nbsp;&nbsp;&nbsp;<br>
+End While<br>
+<br>
+<span class=omcomment>; Parse a string from a text file with carriage returns into a list.</span><br>
+Calculate String as con("Line1",kCr,"Line2",kCr,"Line3")<br>
+Do List.$cols.$add('test',kCharacter,kSimplechar,100000)<br>
+While len(String)<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Calculate SubString as strtok("String",kCr)<br>
+&nbsp;&nbsp;&nbsp;Do List.$add(SubString)<br>
+&nbsp;&nbsp;&nbsp;<br>
+End While</p>
+<br>
+</a><a name=stylestyle>
+<h3>style - Style</h3>
+<p class=code>style(style-character[,value])</p>
+<p>Inserts a <span class=code>style-character</span> represented by an Omnis constant into a calculation. Depending on the style character, you can also specify a value, which itself can be a constant from the <span class=nav>Text Escapes</span> constants group. This function is particularly useful for formatting the columns of a headed list box field. You can insert an icon by specifying its ID, a center tab, right tab, left tab, a color value, or text property such as italic. For example, to format the columns in a headed list box you could use the following calculation:</p>
+<p><span class=code>con(Col1,style(kEscBmp,1756),kTab,Col2,style(kEscColor,kRed),kTab,Col3,style(kEscStyle,kItalic))</span></p>
+This gives <span class=code>Col1</span> a blue spot icon, <span class=code>Col2</span> is red, and <span class=code>Col3</span> italic.
+</a><a name=trimtrim>
+<h3>trim - Trim</h3>
+<p class=code>trim(string[,leading=kTrue,trailing=kTrue,character=space_char])</p>
+<p>Removes the specified leading and/or trailing character from the string. You specify the character to be removed in the character argument. If this is omitted the space character is removed from the string by default. The character can only be a single character.</p>
+<p class=code><span class=omcomment>; Remove leading and trailing spaces.</span><br>
+Calculate String as trim(" this is a string with leading and trailing spaces ")<br>
+<br>
+<span class=omcomment>; Remove leading and trailing commas.</span><br>
+Calculate String as trim(",fox,cat,mouse,",kTrue,kTrue,",")<br>
+<br>
+<span class=omcomment>; Remove trailing path delimiter.</span><br>
+Calculate String as trim(FolderPath,kFalse,kTrue,sys(9))<br>
+<br>
+<span class=omcomment>; Remove trailing carriage returns and spaces.</span><br>
+Calculate String as trim(trim(String,kFalse,kTrue,kCr))</p>
+</a><a name=uppuppercase>
+<h3>upp - Uppercase</h3>
+<p class=code>upp(string)</p>
+<p>Returns the upper case representation of a string.</p>
+<p class=code>Calculate String as upp("Hello World!")<br>
+<br>
+<span class=omcomment>; String functions can be combined.</span><br>
+Calculate String as trim(upp(mid("Hello World! ",1,5)))</p>
+<br>
+</a><a name=retalphanumeric>
+<h3>retAlphaNumeric</h3>
+<p>The following is a custom method which removes non-alphanumeric characters from an input string.</p>
+<p>The method uses the <span class=code>strspn()</span> function to find the first non-matching character in the string, and then <span class=code>con()</span> and <span class=code>mid()</span> to remove the non-matching character from the string.</p>
+<p class=code>Calculate String as pString<br>
+Calculate Length as len(String)<br>
+If Length<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Repeat<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate IllegalCharPosn as strspn(String,"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_")<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If IllegalCharPosn&gt;Length<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Break to end of loop<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate String as con(mid(String,1,IllegalCharPosn-1),mid(String,IllegalCharPosn+1))<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate Length as Length-1<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Until break<br>
+&nbsp;&nbsp;&nbsp;<br>
+End If<br>
+Quit method String</p>
+</a><a name=sysfunctions>
+<h2>Sys Functions</h2>
+<p>The <span class=code>sys()</span> functions are great, but getting at the list of them through <span class=nav>F1 Help</span> is a bit of a hassle.</p>
+<p>This section provides you with documentation, tips, and demos for each of the <span class=code>sys()</span> functions.</p>
+<p>Also included are some undocumented sys() functions. See the bottom of the list.</p>
+<p>Syntax: <span class=code>sys(number) </span></p>
+<p>Returns information about the current system depending on a number argument.</p>
+Using the sys() functions, you can obtain system information such as the current printer name, the pathname of the current library, the screen width or height in pixels, etc.
+</a><a name=sys1omnisversion>
+<h3>sys(1) Omnis version #</h3>
+Returns the Omnis version number.
+</a><a name=sys2omnisprogramtype>
+<h3>sys(2) Omnis program type</h3>
+<p>Returns the Omnis program type byte:</p>
+<ul>
+ <li>bit 0 = full program (value 1),</li>
+ <li>bit 1 = runtime (value 2),</li>
+ <li>bit 2 = evaluation (value 4),</li>
+ <li>bit 3 = integrated (value 8), bit 4 = unicode (value 16).</li>
+</ul>
+</a><a name=sys3companyname>
+<h3>sys(3) Company name</h3>
+The company name entered on installation.
+</a><a name=sys4yourname>
+<h3>sys(4) Your name</h3>
+Your name entered on installation.
+</a><a name=sys5omnisserial>
+<h3>sys(5) Omnis serial #</h3>
+The Omnis serial number entered on installation.
+</a><a name=sys9pathnameseparator>
+<h3>sys(9) Pathname separator</h3>
+<p>Returns the pathname separator for the current platform:</p>
+<ul>
+ <li><span class=code>\</span> (back slash) for Windows, </li>
+ <li><span class=code>:</span> (colon) for Macintosh, </li>
+ <li><span class=code>/</span> (forward slash) for Linux.</li>
+</ul>
+</a><a name=sys10libraryfilepathname>
+<h3>sys(10) Library file pathname</h3>
+<p>Returns the pathname of the current library file.</p>
+You can also use notation: <span class=code>$clib().$pathname</span>
+</a><a name=sys1120datafilepathnames>
+<h3>sys(11,..,20) Data file pathnames</h3>
+Returns the pathname(s) of the current open data file segment(s) (empty if none are open).
+</a><a name=sys21printfilename>
+<h3>sys(21) Print file name</h3>
+Returns the pathname of the current print file name (empty if not open).
+</a><a name=sys22importfilename>
+<h3>sys(22) Import file name</h3>
+Returns the pathname of the current import file name (empty if not open).
+</a><a name=sys23portname>
+<h3>sys(23) Port name</h3>
+Returns the current port name (empty if no port open).
+</a><a name=sys24reportdevice>
+<h3>sys(24) Report device</h3>
+Returns the current report device, for example, Printer, Screen, Preview, File (Screen is the default).
+</a><a name=sys3049menusinstalled>
+<h3>sys(30,..,49) Menus installed</h3>
+<p>Returns the name of the installed user-defined menu(s) starting from the left-most menu (empty if none are installed).</p>
+<p>You can also use notation to make a list of all the installed menus.</p>
+<p class=code><span class=omcomment>; Make a list of all the installed menus.</span><br>
+Do $imenus.$makelist($ref().$name) Returns List</p>
+</a><a name=sys5079windowsopen>
+<h3>sys(50,..,79) Windows open</h3>
+<p>Returns the name of the open user-defined window(s) starting with the top window (empty if none are open).</p>
+<p>You can use notation to make a list of all the open windows.</p>
+<p class=code><span class=omcomment>; Make a list of all the open windows.</span><br>
+Do $iwindows.$makelist($ref().$name,$ref.$title) Returns List</p>
+</a><a name=sys80reportname>
+<h3>sys(80) Report name</h3>
+Returns the current report name (empty if no report set).
+</a><a name=sys85currentmethod>
+<h3>sys(85) Current method</h3>
+<p>Returns the name of currently executing method in the form <span class=code>ClassName/MethodName</span>.</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Note style=content:var(--sf-img-4)!important><p>You can not pass <span class=code>sys(185)</span> as a square bracket parameter. It will continue to evaluate/change to the next currently executing method. You can't <em>freeze</em> <span class=code>sys(85)</span> and pass it.<br>
+<br>
+The solution I found was to pass <span class=code>$cmethod</span>, receive it as an item reference parameter, and then evaluate the reference. (e.g. <span class=code>prMethod.$class().$name</span>)</p>
+</div>
+</a><a name=sys86eventparameters>
+<h3>sys(86) Event parameters</h3>
+Returns a list of event parameters for the current event. The first parameter is always <span class=code>pEventCode</span><br>
+containing an event code representing the event, for example, <span class=code>evClick</span> for a click on a button: a<br>
+second or third event parameter may be supplied which tells you more about the event.
+</a><a name=sys90methodstack>
+<h3>sys(90) Method Stack</h3>
+<p>Returns the number of methods on the method stack. This does not work for client requests running in a thread of the Multi-threaded Server.</p>
+<p>You can use sys(90) at the beginning of a timer object method, to prevent it from interrupting other methods.</p>
+<p class=code><span class=omcomment>; Check if there are any other method running before running the timer method.</span><br>
+If sys(90)&gt;1<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Do nothing</span><br>
+Else<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Run the timer triggered method/code.</span><br>
+End If</p>
+</a><a name=sys91decimalseparator>
+<h3>sys(91) Decimal separator</h3>
+Returns the decimal separator.
+</a><a name=sys92thousandseparator>
+<h3>sys(92) Thousand separator</h3>
+Returns the thousand separator
+</a><a name=sys93parameterseparator>
+<h3>sys(93) Parameter separator</h3>
+Returns the parameter separator for calculations.
+</a><a name=sys94fieldnameseparator>
+<h3>sys(94) Field name separator</h3>
+Returns the file class field name separator.
+</a><a name=sys122webclientlistener>
+<h3>sys(122) Web client listener</h3>
+Returns true if the web client server communications listener started successfully; it returns false if listener startup failed, or has not yet occurred.
+</a><a name=sys185currentmethod>
+<h3>sys(185) Current method</h3>
+<p>Returns the name of currently executing method in the format:</p>
+<p><span class=code>Library name.class name/method name/Line number</span></p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Note style=content:var(--sf-img-4)!important><p>You can not pass <span class=code>sys(185)</span> as a square bracket parameter. It will continue to evaluate/change to the next currently executing method. You can't <em>freeze</em> <span class=code>sys(185)</span> and pass it.</p>
+</div>
+</a><a name=sys190classesloadedfromdi>
+<h3>sys(190) Classes loaded from disk</h3>
+Returns the number of times Omnis has loaded a class from disk and added it to the memory class cache. See comments below in sys(191).
+</a><a name=sys191classesdeletedfromm>
+<h3>sys(191) Classes deleted from memory</h3>
+<p>Returns the number of times Omnis deleted a memory class cache entry, when it added a class to the cache, meaning that the class deleted from the cache may need to be reloaded.</p>
+sys(190) and sys(191) provide information you can use to monitor the impact of changing the preference <span class=code>$root.$prefs.$maxcachedclasses</span>. Too low a value for this preference may result in a performance hit due to too many classes being repeatedly loaded from disk.
+</a><a name=sys192methodstack>
+<h3>sys(192) Method Stack</h3>
+<p>The <span class=code>sys(192)</span> function caters for both error handlers and other situations where information about the method stack might be useful. It returns a list representing the current method call stack (with a line for each line that would appear on the debugger stack menu). The first line in the list corresponds to the call to <span class=code>sys(192)</span>, and subsequent lines correspond to how the method running the previous line was called.</p>
+<p>The list has the following columns:</p>
+<ol>
+ <li><span class=code>classitem</span> - item reference to the class containing the method. </li>
+ <li><span class=code>object</span> - the name of the object containing the method in the class; empty if it is a class method. </li>
+ <li><span class=code>method</span> - the name of the method. </li>
+ <li><span class=code>line</span> - the line number in the method, of the method line resulting in the method on the previous line running. </li>
+ <li><span class=code>linetext</span> - the text for the method line. </li>
+ <li><span class=code>params</span> - the parameters passed to the method. This is a two-column list, with columns name and value. The value is the value that would be displayed as a variable tooltip for the parameter.</li>
+ <li><span class=code>methoditem</span> - item reference to the method.</li>
+</ol>
+</a><a name=sys193tracelogcontents>
+<h3>sys(193) Trace log contents</h3>
+<p>Returns the contents of the trace log to a list. Available in both runtime and design mode. Useful for debugging runtime problems.</p>
+<span class=code>Send to trace log</span> has an option, <span class=code>Diagnostic message</span>. When this option is checked, the message will only be logged if the trace log is set to <span class=code>Log diagnostic messages</span>. See <span class=nav>F1 Help</span> for more information.
+</a><a name=sys194openwindows>
+<h3>sys(194) Open Windows</h3>
+<p>Generates a list of open window in the IDE. The list has columns as follows:</p>
+<ul>
+ <li><span class=code>windowname</span>: name of the window as it appears in the Window menu</li>
+ <li><span class=code>classitem</span>: item reference to the class or method editor if applicable; otherwise null</li>
+ <li><span class=code>ismethodeditor</span>: true if the window is a method editor window</li>
+</ul>The current line is non-zero if and only if the window is the top design window, i.e. the top class editor or method editor window. When deciding the top design window, the catalog, component store, and property inspector are ignored.
+</a><a name=sys195selectedobjects>
+<h3>sys(195) Selected Objects</h3>
+<p>Returns the list of selected objects, if there is a top design window (as defined by sys(194) above), and if the top design window is a window, report, toolbar, menu, or remote form editor (NOT a method editor).</p>
+The list has one column: <span class=code>objectitem</span> - the item reference of the selected object
+</a><a name=sys196vcsbuildproperties>
+<h3>sys(196) VCS Build Properties</h3>
+<p>Returns the list of all open libraries (including private libraries) and their VCS build properties. The list has the following columns:</p>
+<ol>
+ <li><span class=code>name</span> - the internal name of the library </li>
+ <li><span class=code>pathname</span> - the pathname of the library file </li>
+ <li><span class=code>vcsbuildersname</span> - the <span class=code>$vcsbuildersname</span> property of the library </li>
+ <li><span class=code>vcsbuildnotes</span> - the <span class=code>$vcsbuildnotes</span> property of the library </li>
+ <li><span class=code>vcsbuilddate</span> - the <span class=code>$vcsbuilddate</span> property of the library</li>
+</ol>
+</a><a name=sys198bindwebclientport>
+<h3>sys(198) Bind Web Client Port</h3>
+Returns an integer which indicates the status of binding the web client server port number to the socket on which the server receives incoming connections.The value is -1 if bind has not been attempted yet, 0 if bind was successful, or a positive value (a socket layer error code) if the bind failed.
+</a><a name=sys199methodcommandslist>
+<h3>sys(199) Method Commands List</h3>
+<p>Returns a list with a row for each method command. The list has two columns:</p>
+<ol>
+ <li><span class=code>group</span> - the command group</li>
+ <li><span class=code>command</span> - the command name</li>
+</ol>These are all the Omnis commands. <span class=code>If, End if, Set report name,</span> etc.
+</a><a name=sys204notationmethods>
+<h3>sys(204) Notation Methods</h3>
+<p>Returns a list with a row for each function. The list has three columns:</p>
+<ol>
+ <li><span class=code>group</span> - the function group</li>
+ <li><span class=code>function</span> - the function name</li>
+ <li><span class=code>description</span> - the function description</li>
+</ol>These are all the functions listed in the <span class=nav>F9 Catalog</span> &gt; <span class=nav>Functions</span> tab.
+</a><a name=sys205byteordering>
+<h3>sys(205) Byte Ordering</h3>
+Returns the byte ordering of the hardware. True (1) for big-endian machines, false (0) for little-endian machines.
+</a><a name=sys210numberofprocessors>
+<h3>sys(210) Number of Processors</h3>
+Returns the number of processors for the current machine (depending on the information reported by the operating system, the value may not reflect logical processor cores).
+</a><a name=sys212sortfieldsexecuting>
+<h3>sys(212) Sort Fields Executing</h3>
+<p>Returns the list of sort fields for the executing method stack. The list has the following columns:</p>
+<ol>
+ <li><span class=code>name</span> - the name of the sort field</li>
+ <li><span class=code>descending</span> - boolean, true if this field is sorted in descending order</li>
+ <li><span class=code>upper</span> - boolean, true if this field is sorting of this field is case-insensitive</li>
+ <li><span class=code>subtotals</span> - boolean, true if subtotals are printed when the sort field changes</li>
+ <li><span class=code>upper</span> - boolean, true if a new page is started when the sort field changes</li>
+</ol>(I think this function applies to a report class instance when the report is being printed.)
+</a><a name=sys3000tracetofilestart>
+<h3>sys(3000) Trace to file start</h3>
+<p>The first time you issue a <span class=code>sys(3000)</span> during a session of Omnis Studio, Omnis creates a sequential log file that is named <span class=file>SEQLOG#.TXT</span>, where # is a number. The file is created in the sys(115) directory. Each time you quit and restart Omnis Studio, the next time you issue a <span class=code>sys(3000)</span> Omnis Studio will start a new trace log file. The file name will have the next sequential number appended to it. e.g. <span class=file>SEQLOGO.TXT, SEQLOGO1.TXT, SEQLOGO2.TXT</span></p>
+<p>Omnis Studio then writes the trace log messages to that file.</p>
+<p>The first time you issue a s<span class=code>ys(3001)</span> during a session of Omnis Studio, Omnis give you an OK message telling you the trace log file name. Subsquent uses of <span class=code>sys(3001)</span> during the same session of Omnis Studio do not trigger the OK message.</p>
+<p>The <span class=code>sys(3000)</span> function is very useful thing if you have a procedure that crashes Omnis Studio. By issuing <span class=code>sys(3000)</span> and then running the code which causes Omnis Studio to crash, you can then open the trace log file and get some hints as to when in your methods the crash is occurring.</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p>If you delete the file with Omnis Studio still open and try to issue a <span class=code>sys(3000)</span>, Omnis will inform you that it can't find the file. Only delete the file after you quit Omnis Studio. To clear the trace file, open the file, select and delete all text and then close the file.</p>
+</div><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Note style=content:var(--sf-img-4)!important><p>The <span class=code>Send to trace log</span> method does not work for sending text to the <span class=code>sys(3000)</span> file trace log.</p>
+</div>Click <span class=nav>Run Demo</span> in the <span class=nav>StudioTips Browser</span> to see how it works.
+</a><a name=sys3001tracetofilestop>
+<h3>sys(3001) Trace to file stop</h3>
+<p>Stop trace to file.</p>
+See <span class=nav>sys(3000)</span> for more information.
+</a><a name=sys4019externalsbrowser>
+<h3>sys(4019) Externals browser</h3>
+Opens the External components Browser
+</a><a name=sysloop>
+<h3>sys() Loop</h3>
+<p>Loop through the sys functions. It's interesting what you can find out when you put sys(#) in a loop. :-)</p>
+<p class=code><span class=omcomment>; Loop through all the sys() functions.</span><br>
+For Num from 1 to 5000 step 1<br>
+&nbsp;&nbsp;&nbsp;If len(sys(Num))&gt;0<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yes/No message Loop through sys() functions (Icon) {////sys([Num]) = [sys(Num)]////////Continue?}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If flag false<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Break to end of loop<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+End For<br>
+Quit method kTrue</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> if you want to loop through the all the sys functions. You can click <span class=nav>No</span> any time you want to stop the loop.
+</a><a name=sysfunctionsdatabase>
+<h2>Sys Functions - Database</h2>
+This section provides you with documentation, tips, and demos for each of data file and database related the <span class=code>sys()</span> functions.
+</a><a name=sys81searchname>
+<h3>sys(81) Search name</h3>
+Returns the current search name (empty if no search set).
+</a><a name=sys82mainfilename>
+<h3>sys(82) Main file name</h3>
+Returns the main file name (empty if no main file set).
+</a><a name=sys83recordsinmainfile>
+<h3>sys(83) Records in main file</h3>
+Returns the number of records in main file.
+</a><a name=sys130servername>
+<h3>sys(130) Server name</h3>
+<p>(Old DAMS only) Returns the server name for the current session.</p>
+For example, 'Oracle version [1.2�r0]' (empty if no server connected).
+</a><a name=sys131sqlerrorcode>
+<h3>sys(131) SQL error code</h3>
+(Old DAMS only) Returns the SQL error code, or 0 for no error.
+</a><a name=sys132sqlerrortext>
+<h3>sys(132) SQL error text</h3>
+(Old DAMS only) Returns the SQL error text for the current error code (empty if not available).
+</a><a name=sys133sqlselecttablecolum>
+<h3>sys(133) SQL select table # columns</h3>
+(Old DAMS only) Returns the number of columns for the current Select table.
+</a><a name=sys134sqlrowsprocessed>
+<h3>sys(134) SQL rows processed</h3>
+<p>(Old DAMS only) Returns the number of rows processed by the previous Insert, Delete, or Update statement, returns�0 for most other statements.</p>
+<p class=code><span class=omcomment>; Notation equivalent in table class method</span><br>
+Do $cinst.$rowsaffected() Returns Num</p>
+</a><a name=sys135sqlrowsfetched>
+<h3>sys(135) SQL rows fetched</h3>
+<p>(Old DAMS only) Returns the number of rows fetched from the Select table.</p>
+<p class=code><span class=omcomment>; Notation equivalent in table class method</span><br>
+Do $cinst.$rowsfetched() Returns Num</p>
+</a><a name=sys136sqlcurrentcursor>
+<h3>sys(136) SQL current cursor</h3>
+(Old DAMS only) Returns the name of the current cursor.
+</a><a name=sys137sqlcurrentsession>
+<h3>sys(137) SQL current session</h3>
+(Old DAMS only) Returns the name of the current session.
+</a><a name=sys138sqlresultssets>
+<h3>sys(138) SQL results sets</h3>
+(Old DAMS only) Returns the number of Result sets to come back from the server following a Select. Returns�0 if no more results.
+</a><a name=sysfunctionshardware>
+<h2>Sys Functions - Hardware</h2>
+This section provides you with documentation, tips, and demos for each of hardware related the <span class=code>sys()</span> functions.
+</a><a name=sys6platformcode>
+<h3>sys(6) Platform code</h3>
+<p>Returns the platform code of the current executable:</p>
+<ul>
+ <li><span class=code>W</span> =�Windows�95, 98, or ME</li>
+ <li><span class=code>N</span>�=�Windows�NT</li>
+ <li><span class=code>M</span>�=�MacOS Classic</li>
+ <li><span class=code>X</span> = Mac OS X</li>
+ <li><span class=code>U</span>�=�Linux or Solaris</li>
+</ul>
+</a><a name=sys7osversion>
+<h3>sys(7) OS Version #</h3>
+<p>Returns a string containing the version number of the current OS.</p>
+For example, returns "3.11" under Windows for Workgroups version�3.11, "4.0" under Windows 95, and "7.5" when running under the MacOS System Software 7.5.
+</a><a name=sys8omnisplatformtype>
+<h3>sys(8) Omnis platform type</h3>
+Returns the platform type of the current Omnis program as a string: <span class=code>'MAC600', 'WIN32',�UNIX�,�SOLARIS�</span>
+</a><a name=sys87horizscreenres>
+<h3>sys(87) Horiz screen res</h3>
+Returns horizontal screen resolution in pixels per inch
+</a><a name=sys88vertscreenres>
+<h3>sys(88) Vert screen res</h3>
+Returns vertical screen resolution in pixels per inch
+</a><a name=sys101printername>
+<h3>sys(101) Printer name</h3>
+<p>Returns the current printer name, and network path (empty if not connected).</p>
+<p>This is useful to put in your <span class=code>Startup_Task</span> method. If the user doesn't have a printer selected, it can take you quite a while to figure this out what the problem is when the call to say "none of my reports will print", or "my application crashes every time I try to print a report".</p>
+<p class=code><span class=omcomment>; Test to make sure the user has selected a printer.</span><br>
+If sys(101)=''&amp;sys(6)&lt;&gt;'U' <span class=omcomment>;; Test for selected printer.</span><br>
+&nbsp;&nbsp;&nbsp;OK message [sys(85)] (Icon,Sound bell) {You currently do not have a printer selected.////Reports will not run until you select a printer.}<br>
+End If</p>
+</a><a name=sys104screenwidth>
+<h3>sys(104) Screen width</h3>
+Returns the screen width in pixels.
+</a><a name=sys105screenheight>
+<h3>sys(105) Screen height</h3>
+Returns the screen height in pixels.
+</a><a name=sys106appheapsize>
+<h3>sys(106) App heap size</h3>
+MacOS Classic: returns the application heap size in bytes.<br>
+Mac OS X: not relevant - returns a fixed large value.<br>
+Other platforms: returns the size in bytes of available physical memory.
+</a><a name=sys107appfreememory>
+<h3>sys(107) App free memory</h3>
+MacOS Classic: returns the current free memory in bytes in the application heap after adding memory used for discardable objects.<br>
+Mac OS X: not relevant - returns a fixed large value.<br>
+Other platforms: returns the total size in bytes of physical memory.
+</a><a name=sys108freememory>
+<h3>sys(108) Free memory</h3>
+MacOS Classic: returns the current free memory in bytes in the application heap without adding memory used for discardable objects.<br>
+Mac OS X: not relevant - returns a fixed large value.<br>
+Other platforms: returns a number between 0 and 100 that gives a general idea of current memory utilization, in which 0 indicates no memory use and 100 indicates full memory use.
+</a><a name=sys109unusedmemory>
+<h3>sys(109) Unused memory</h3>
+Returns the unused memory in bytes. On Windows and Unix, this is the number of bytes available in the paging file, added to the number of bytes of available physical memory.
+</a><a name=sys110cputype>
+<h3>sys(110) CPU type</h3>
+<p>Returns the CPU type for PCs, Macs, and compatibles.</p>
+<p>For PC:<br>
+3�=�80386,<br>
+4�=�80486<br>
+5�=�Pentium</p>
+<p>For PC:<br>
+3�=�68030<br>
+4�=�68040.</p>
+For PowerMac:<br>
+257�=�PowerPC 601<br>
+259�=�PowerPC 603<br>
+260�=�PowerPC 604<br>
+262 = PowerPC 603e<br>
+263 = PowerPC 603ev<br>
+264 = PowerPC 750 &amp; G3<br>
+265 = PowerPC 604e<br>
+266 = PowerPC 604ev<br>
+268 = G4<br>
+313 = G5
+</a><a name=sys111appleromversion>
+<h3>sys(111) Apple ROM version</h3>
+(MacOS only) returns the Apple ROM version: 121�=�SI, 124�=�IIsi, CI &amp; FX.
+</a><a name=sys112balloonhelp>
+<h3>sys(112) Balloon help</h3>
+<p>(MacOS only) returns�1 (true) if balloon help is available, 0 otherwise.</p>
+Since the Mac OS X version of Omnis does not support balloon help, the return value is always zero on Mac OS X.
+</a><a name=sys113publishandsubscribe>
+<h3>sys(113) Publish and Subscribe</h3>
+<p>(MacOS only) returns 1 (true) if Publish and Subscribe is available, 0 otherwise.</p>
+Since the Mac OS X version of Omnis does not support Publish and Subscribe, the return value is always zero on Mac OS X.
+</a><a name=sys114appleevents>
+<h3>sys(114) Apple events</h3>
+(MacOS only) returns�1 (true) if Apple events are available, 0 otherwise.
+</a><a name=sys115omnisapppathname>
+<h3>sys(115) Omnis App pathname</h3>
+On all platforms except Windows Vista returns the pathname of the folder containing the Omnis executable, including the terminating path separator.<br>
+On Windows Vista returns the pathname of the folder containing the installed writeable files, including the terminating path separator (usually a sub-folder of the AppData Local folder). To get the pathame of the folder containing the Omnis executable, use sys(215).
+</a><a name=sys116linuxlowercasefilen>
+<h3>sys(116) Linux lowercase filenames</h3>
+(Linux only) returns 1 (true) if Omnis has been configured to force all file names to be lower case, 0 otherwise.
+</a><a name=sys118windowsosinformatio>
+<h3>sys(118) Windows OS information</h3>
+<p>(Windows only) returns additional information about the operating system version.</p>
+The information includes major and minor version numbers, a build number, a platform identifier, and information about product suites and the latest Service Pack installed on the system. This function returns the operating system version information in the Windows OSVERSIONINFOEX structure, so you should obtain information about this structure for full details about the information returned (see the Microsoft web site).
+</a><a name=sys120windowsdialogwidth>
+<h3>sys(120) Windows dialog width</h3>
+(Windows only) Returns the width of the current dialog base-width unit based on the current system font; this differs for Small and Large font mode.
+</a><a name=sys121windowsdialogheight>
+<h3>sys(121) Windows dialog height</h3>
+(Windows only) Returns the height of the current dialog base-width unit based on the current system font; this differs for Small and Large font mode.
+</a><a name=sys197windowsxpthemes>
+<h3>sys(197) Windows XP Themes</h3>
+Returns true (1) if running on Windows XP with themes enabled, false (0) if not.
+</a><a name=sys203win32omnisasservice>
+<h3>sys(203) Win32 Omnis as Service</h3>
+(Win32 only) returns 1 (true) if Omnis is running as a service.
+</a><a name=sys209appbundlefolder>
+<h3>sys(209) App Bundle Folder</h3>
+(Mac OS X) Returns the pathname of the folder containing the <span class=file>Omnis.app</span> bundle, including the terminating path separator; this may be different to the pathname of the folder containing the Omnis executable (returned by sys(115)) if you are using Omnis as a bundle. For other platforms, returns the same pathname as sys(115).
+</a><a name=sys215omnisexecutablepath>
+<h3>sys(215) Omnis Executable pathname</h3>
+Returns the pathname of the folder containing the Omnis executable, including the terminating path separator.
+</a><a name=otherfunctions>
+<h2>Other Functions</h2>
+<p>There are some many functions in Omnis Studio, we tend to forget about some of them.</p>
+<p>I had created a "$retRemoveLeadingTrailingSpaces" method that used the mid() function in two While loops. I was proud of this fine function until Rudolf Bargholz pointed out the "trim()". Wow ... trim() did the job a lot easier in a single line of code and has all kinds of flexibility.</p>
+This topic covers some of the handy Omnis Studio functions not covered by the other topics in this section.
+</a><a name=modmodulus>
+<h3>mod - Modulus</h3>
+<p class=code>mod(number1,number2)</p>
+<p>Returns the remainder of a number division, that is, when number1 is divided by number2 to produce a remainder; it is a true modulus function.</p>
+<p class=code>Calculate Remainder as mod(6,4) <span class=omcomment>;; Returns 2</span><br>
+<br>
+Calculate Remainder as mod(4,6) <span class=omcomment>;; Returns 4</span><br>
+<br>
+Calculate Remainder as mod(-5,-2) <span class=omcomment>;; Returns -1</span><br>
+<br>
+Calculate Remainder as mod(4,2) <span class=omcomment>;; Returns 0</span></p>
+</a><a name=msgcancelledmessagecancel>
+<h3>msgcancelled - Message Cancelled</h3>
+<p>Use this function to detect if the user cancels in a Yes/No or No/Yes message which has the optional <span class=nav>Cancel</span> button checked.</p>
+Yes/No message (Cancel button) {Do you want to proceed?}<br>
+If flag false<br>
+If msgcancelled()<br>
+user chose Cancel<br>
+Else<br>
+user chose No<br>
+End If<br>
+Else<br>
+user chose Yes<br>
+End If
+</a><a name=pickpick>
+<h3>pick - Pick</h3>
+<p class=code>pick(number,value0,value1[,value2]...) </p>
+<p>Selects an item from a list of values (strings or numbers) depending on the value or result of the number argument. The number argument is rounded to an integer and used to select the item. value0 is returned if the result is 0, value1 if the result is 1, value2 if the result is 2, and so on.</p>
+<p>If the number is less than zero or greater than the number of values in the list, an empty value is returned. Note the list of values can be a mixture of string and numeric values.</p>
+I find pick() to work great for working with radio button results, picking day or month short forms, and for concatenating fields where some of the field values might be empty.
+</a><a name=rndround>
+<h3>rnd - Round</h3>
+<p class=code>rnd(Value,DecimalPlaces)</p>
+<p class=code>Calculate RoundedValue as rnd(2.105693,5) <span class=omcomment>;; Returns�2.10569</span><br>
+Calculate RoundedValue as rnd(2.105693,3) <span class=omcomment>;; Returns�2.106</span><br>
+Calculate RoundedValue as rnd(0.5,1) <span class=omcomment>;; Returns�1</span></p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p>The return value of the <span class=code>rnd()</span> function is a character string. This is the only representation of the returned number guaranteed to hold the result correctly, due to potential floating point inaccuracies. You need to be careful when comparing the return values of two calls to rnd(), since the return values are character strings, and will be compared as strings.</p>
+</div><p>The <span class=code>rnd()</span> function in Omnis does <strong>not</strong> round to the <em>left</em> of the decimal place. <span class=nav>Excel</span> does this with negative parameter values: <span class=code>-1,-2,-3</span>. You can round to the left of the decimal place by:</p>
+<ol>
+ <li>Multiplying the value by <span class=code>.1, .01, .001</span></li>
+ <li>Rounding the multiplied value to zero decimal places.</li>
+ <li>Multiplying the result by <span class=code>10,100,1000, </span></li>
+</ol>
+<p>The above can be compressed into one-liners as follows:</p>
+<p class=code><span class=omcomment>; Round to the left of the decimal. Nearest 10.</span><br>
+Calculate RoundedValue as rnd(1386*.1,0)*10 <span class=omcomment>;; Returns�1390</span><br>
+<br>
+<span class=omcomment>; Round to the left of the decimal. Nearest 100.</span><br>
+Calculate RoundedValue as rnd(1386*.01,0)*100 <span class=omcomment>;; Returns�1400</span><br>
+<br>
+<span class=omcomment>; Round to the left of the decimal. Nearest 1000.</span><br>
+Calculate RoundedValue as rnd(1386*.001,0)*1000 <span class=omcomment>;; Returns�1000</span></p>
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=rndround>
+</a>

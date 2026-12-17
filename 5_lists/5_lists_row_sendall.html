@@ -1,0 +1,72 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/lists/rowsendall.html 
+ saved date: Thu Dec 17 2026 12:59:57 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Row Sendall</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}li{padding-bottom:10px}div.image_sideline{min-height:45px;margin-top:5px;margin-bottom:5px;border-top:1px solid silver;border-bottom:1px solid silver}div.image_sideline img{float:left;padding-top:5px;padding-bottom:5px}div.image_sideline p{padding-left:50px;margin-top:5px;margin-bottom:5px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.omcomment{color:red}ul{list-style-type:square}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/lists/rowsendall.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/lists/index.html> Lists </a> &nbsp; &gt; &nbsp; Row Sendall</p>
+<a name=rowsendall>
+<h2>Row Sendall</h2>
+<p>You can use <span class=code>$sendall</span> for setting values in columns of a row variable.</p>
+<p>A row is composed of a group of columns (<span class=code>$cols</span>), so <span class=code>Row.$cols.$sendall()</span> allows you to loop through the columns in a row applying whatever tricks you can pack between the brackets of the <span class=code>$sendall</span>.</p>
+<p><span class=code>Do Row.$cols.$sendall(Row.[$ref.$ident].$assign(Value),[Criteria]) Returns Count</span></p>
+<p>Splitting the <span class=code>$sendall</span> notation:</p>
+<ul>
+ <li><span class=code>Row.$cols.$sendall </span> - This loops through the group of columns in the specified row variable. </li>
+ <li><span class=code>Row.[$ref.$ident].$assign(Value)</span> - This is the calculation that is applied to each column.</li>
+ <li><span class=code> [Criterial]</span> - This is optional criteria which can limit the columns to apply the calcuation to.</li>
+ <li><span class=code>Count</span> - The number of rows the sendall was applied to.</li>
+</ul>
+</a><a name=setrowvalues>
+<h3>Set Row Values</h3>
+@SAMPLECODE:1
+</a><a name=setrownullstoblank>
+<h3>Set Row Nulls to blank</h3>
+@SAMPLECODE:1
+</a><a name=countrownulls>
+<h3>Count Row Nulls</h3>
+<p class=code>$sendall</p>
+<p>returns the number of objects that the <span class=code>$sendall</span> was applied to. We can use this to tell us the number of null values columns in a row.</p>
+<p>In this example we leave out the calculation portion of the <span class=code>$sendall</span>, and only include the criteria portion.</p>
+<p class=code><span class=omcomment>; Count the number of nulls in the row.</span><br>
+Do Row.$cols.$sendall(,isnull(Row.[$ref.$ident])) Returns NumNulls<br>
+<br>
+<br>
+<span class=omcomment>; To do the above in a For loop.</span><br>
+Do Row.$cols.$first() Returns rCol<br>
+While rCol<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;If isnull(Row.[rCol.$ident])<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate NumNulls as NumNulls+1<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Do Row.$cols.$next(rCol) Returns rCol<br>
+&nbsp;&nbsp;&nbsp;<br>
+End While</p>
+</a><a name=comparerowvalues>
+<h3>Compare Row Values</h3>
+<p>We can use <span class=code>$sendall</span> to compare 2 rows and return the number of column values which are different. This might be useful for figuring out if the user has made changes to a new row compared to the old row.</p>
+<p class=code><span class=omcomment>; Compare the new row with the old row to see if there have been any changes.</span><br>
+Do NewRow.$cols.$sendall(,NewRow.[$ref.$ident]&lt;&gt;OldRow.[$ref.$ident]) Returns NumDiff<br>
+<br>
+<br>
+<span class=omcomment>; To do the above in a For loop.</span><br>
+Do NewRow.$cols.$first() Returns rCol<br>
+While rCol<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;If NewRow.[rCol.$ident]&lt;&gt;OldRow.[$ref.$ident]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate NumDiff as NumDiff+1<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Do NewRow.$cols.$next(rCol) Returns rCol<br>
+&nbsp;&nbsp;&nbsp;<br>
+End While</p>
+<div class=image_sideline><img src=data:image/gif;base64,R0lGODlhIwAjANUAAK+cRunIGeHh4JWUif/WALCbPP/prf7UZP/TFbq3qevr6/7vzP/RAP/dAP7+/v/NAP/dDv/hC//hAP/omf/DAf/457mlTfT09LGtnNOsJPvVNv7gg+bEIfW+E//KJf3EDfr6+v/bWf3VI//ieM3Mxv/KA8yhGv/UQa6rl/zOR//LAP/RCf/HAMOcGv769vn+///IA+K9J+/u7rqyj//TAZmSZf/MB+fn5//LA/n6/vjFGv/8+v/aAOnp6f/ZAP///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8hkUZGYkRwOpfQos2hEscR0S8QEJI1I4cbd9goQnq8RQJWn3gZvLia/keeIfM52349eEj4EhDx1f0V5PggjEyE0Em2IXV8rC0MhBIeTeTwiO0MTkJKTgT4iLqE0YWNRbw49AHqLFUMbNDyRfneBcjSXQpk8rDeuW7CyDXIMBkIOGgTDurxfyjwMG0IVCD7DYQDFxzeyYL4hQgsra8q6xkoOvdYEJ1EGDN3K33ZS43r5PARE1Jpwz1uDaXA4lNtDwNKPEQXzNYAAjh8ACHvUDHrQ7FG3OXMkcNiFBINCkBoJYPuhgYaPj3wo7jMSK83Lm4QYHHCBgAaB6ps3G4xMYrIB0Jc5P5x44PMnUB4yj9QcRKgqDQY4UhzwwLSqV6Ekh5j0QaOsWQYMSmzI8aOCB7RmzRJAUJFIrJ5o8+b9sOBFlAMs9OolMLRLjKuCGTx4QKGvEMAPEqOlu08GAASKF2terIJFigUuDHwooWLzZgZZhgiwgOOBitewX5dgQaGDBwosWJCODftBBxSuFADQ8QCH8RLGcZQoAYN2bhjLkyufbiNDAlA/LiQo0MKE9+/gw4v/3qJADQEghICQQQLFgPfw48ufHz+BgAuuHIC4IENBj/8ABijggD0oIMMFILgzyRZBAAA7 alt=Warning><p>This method does <strong>not</strong> work for null value columns.</p>
+</div>
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=comparerowvalues>
+</a>

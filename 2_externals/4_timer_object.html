@@ -1,0 +1,88 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/externals/timerobject.html 
+ saved date: Thu Dec 17 2026 12:52:18 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Timer Object</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}kbd{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt;text-decoration:underline;color:black}li{padding-bottom:10px}div.image_sideline{min-height:45px;margin-top:5px;margin-bottom:5px;border-top:1px solid silver;border-bottom:1px solid silver}div.image_sideline img{float:left;padding-top:5px;padding-bottom:5px}div.image_sideline p{padding-left:50px;margin-top:5px;margin-bottom:5px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.omcomment{color:red}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/externals/timerobject.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/externals/index.html> Externals </a> &nbsp; &gt; &nbsp; Timer Object</p>
+<a name=timerobject>
+<h2>Timer Object</h2>
+<p>The first time I tried to use the timer object it took a while to find because it wasn't loaded. Review the topic on <span class=nav>Loading External Components</span> if the <span class=nav>Timer</span> object doesn't show up in your external components treelist.</p>
+<p>To use the timer object you first create an <em>object class</em> which has the timer object as its <em>superclass</em>.</p>
+<ol>
+ <li>Create a new object class. e.g. <kbd>oCustomTimer</kbd></li>
+ <li>With the object class selected, press <kbd>F6</kbd> to open the <span class=nav>Property Manager</span>.</li>
+ <li>Click the <span class=code>$superclass</span> property droplist button.</li>
+ <li>Scroll down the treelist to the <span class=nav>External Objects</span> node and select the <span class=nav>Timer</span> child node.</li>
+</ol>
+<p>Once the timer <em>object class</em> is created, you can instantiate it using an object data type <em>variable</em>. Depending on the purpose you can use a task variable, class variable, or instance variable to instantiate your object class which has the timer object as its superclass.</p>
+<ol>
+ <li>Go to the variables pane in the method editor of the class where you wish to instantiate the timer object subclass.</li>
+ <li>Add a new variable. eg. instance variable <kbd>ioTimerObj</kbd></li>
+ <li>Set the <span class=nav>Type</span> to <kbd>Object</kbd>.</li>
+ <li>Click the droplist of the variable's <span class=nav>Subtype</span>.</li>
+ <li>Navigate to the timer object class which you created in your library.</li>
+</ol>
+<p>Your <span class=nav>Timer</span> object class will have several properties and methods which are reviewed below.</p>
+Click the <span class=nav>Run Demo</span> button to open a window which demonstrates an <span class=code>oTimerDemo</span> object class and a technique for adding an <em>observer</em> to a timer object. The observer is notified each time a <span class=code>$timer</span> message is received by the timer object.
+</a><a name=autoreset>
+<h3>$autoreset</h3>
+<p>The timer object <span class=code>$autoreset</span> property can be set to <span class=code>kTrue</span> or <span class=code>kFalse</span>.</p>
+If set to <span class=code>kFalse</span> the timer object will send a <span class=code>$timer</span> message once and then stop. If set to <span class=code>kTrue</span> the timer object will continue to send <span class=code>$timer</span> messages at the interval specified by the <span class=code>$timervalue</span> and <span class=code>$useseconds</span> properties until it is sent a <span class=code>$stoptimer</span> message.
+</a><a name=reentrant>
+<h3>$reentrant</h3>
+<p>The timer object <span class=code>$reentrant</span> property can be set to <span class=code>kTrue</span> or <span class=code>kFalse</span>.</p>
+<p>If set to <span class=code>kTrue</span> the timer sends a <span class=code>$timer</span> message and immediately restarts the timer without waiting for the <span class=code>$timer</span> method to execute.</p>
+If set to <span class=code>kFalse</span> the timer sends a <span class=code>$timer</span> message and waits for the <span class=code>$timer</span> method to complete before restarting the timer.
+</a><a name=resettimer>
+<h3>$resettimer</h3>
+Sending a <span class=code>$resettimer</span> message to the timer object stops and then restarts the timer using the current value of <span class=code>$timervalue</span>.
+</a><a name=starttimer>
+<h3>$starttimer</h3>
+Sending a <span class=code>$starttimer</span> message to the timer object starts the timer using the current value of <span class=code>$timervalue</span>.
+</a><a name=stoptimer>
+<h3>$stoptimer</h3>
+Sending a <span class=code>$starttimer</span> message to the timer object stops the timer.
+</a><a name=timer>
+<h3>$timer</h3>
+When the timer counts down to zero a <span class=code>$timer</span> message to the timer object. The <span class=code>pEventCode</span> is <span class=code>evTimer</span>. You override the <span class=code>$timer</span> method of your timer object subclass and enter the code you want executed when the timer counts down to zero.
+</a><a name=timervalue>
+<h3>$timervalue</h3>
+The timer object <span class=code>$timervalue</span> property can be set to any integer value. The unit of measure will either be seconds or milliseconds depending on the <span class=code>$useseconds</span> property setting.
+</a><a name=useseconds>
+<h3>$useseconds</h3>
+<p>The timer object <span class=code>$useseconds</span> property can be set to <span class=code>kTrue</span> or <span class=code>kFalse</span>.</p>
+If set to <span class=code>kTrue</span> the unit of measure for <span class=code>$timervalue</span> will be <em>seconds</em>. If set to <span class=code>kFalse</span> the unit of measure will be <em>milliseconds</em>.
+</a><a name=timercrashesomnis>
+<h3>Timer Crashes Omnis</h3>
+<p>Some Omnis developers have reported that a timer object initiated method will crash Omnis Studio if the timer object initiated method kicks in when another Omnis Studio method is executing.</p>
+<p>To prevent this from happening you can use the <span class=code>sys(90)</span> function to check the number of methods in the method stack and abort running the timer object method if other methods are running at the same time.</p>
+<p>Place the following code at the start of your <span class=code>$timer</span> method:</p>
+<p class=code><span class=omcomment>; Check the number of methods currently in the method stack.</span><br>
+Calculate MethodStackLineCount as sys(90)<br>
+If MethodStackLineCount&lt;&gt;1<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; A method other than this one is currently running.</span><br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Restart the timer object if it is not $reentrant.</span><br>
+&nbsp;&nbsp;&nbsp;If $cinst.$reentrant=kFalse<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do $cinst.$starttimer()<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;Calculate FlagOK as kTrue<br>
+&nbsp;&nbsp;&nbsp;<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; No other methods are in the method stack.</span><br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Run the timer object method initiated code.</span><br>
+&nbsp;&nbsp;&nbsp;Breakpoint<br>
+&nbsp;&nbsp;&nbsp;<br>
+End If<br>
+Quit method FlagOK</p>
+<div class=image_sideline><img src=data:image/gif;base64,R0lGODlhIwAjANUAALTE1VN2mgdu1vPz8xGC9auxuA576zFvrwJZs9fX2At14bW7wQpy3BOF+Zqiquzs7MPFx1SMxgNixRlhqyd4zPr6+v39/XSPrANlyxWJ/g145uHh4m2bysLV6HKFmkF8uY6nwIW05Bt52tDS1IWctDBkmhNuyluJt//9+oyWosjM0Q997u/v8Gif2Q9lvgJgwg1oxg5rygNx4hB/8BGA8wVp0AZ36/X29nGp4wh46vPt5yNxwUOP3jSC0efo6P///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8ikcslsOpuDxAJELUA2z2SC9BGtCGCahnJaDLLDDYnSyLjfcMNnUclC2PB8XnNhNSsLFG8NbRmEbYeFNCdYSwsihomEKzk2BJJtBCcPSiqCmAQaPCE4IjOYGTMXN0gDH5iEOTysPwAKl5IZCgVIBRoNYMFgMiFCKCOmwsENH5xFLK/KwbI+OhsgCjTSYLtGCwwENOLj4jMKPRwRIgbk7QQBZ0MWFys0M/f4M5QyNRgYMivyCSSwYwSRAQEIrFjIcKGoFhBJaTDQsOEMBrzSHJhhoKPHjgpCxPvRwQTFjx5naCBhYciIHStQetRQo4cfFABMTJTZkU8d/yEvDWgYSnSoAQUwOvzAqVNoUaN8aP1IsMPp06EKYijFGUPBVaIKVgmxsOGA1atZtwLo+nUoAwc/f7AIoEGB3bt3GSRdCgAGA7x4NcQoEPdGCgGA8epV6zexXQ0HErQUUgHCBAUMMmvOLGAvThcCNov2wGLyDws+AjAQwLo16xoIlNZCgMF1awYuFkgVcmPBBNuvTURgheIGBxM1gAsIsME0ZR8eMNSYTv1Fiw0qAGgfweEF9ekCJpg5cmNEgOn+0ktAwL79i/T+arhw8MC5PBYQSsD3J6G///77veDBBnEZYcEDCwQgAQb/NdggBhOkkMBuR1TwgAoeTNDfCxx26FYhBi+U4MAGN9h3hAUsbFBAABO8sGGHEryAQAkeQOBDBSYiYYGFCRTgQQAlTCDkBCUEkMIVA+S4xI4pJgDBAgUUsMAIG/gwQIFojFXBDQN0ecMNODIRBAA7 alt=Note><p>The <span class=code>sys(9)</span> function does not work for web client requests running in a thread of the multi-threaded server.</p>
+</div>
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=timercrashesomnis>
+</a>

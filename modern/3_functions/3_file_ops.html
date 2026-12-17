@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>FileOps — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="1_functions.html">Functions</a></li><li><a href="2_data_functions.html">Date Functions</a></li><li><a href="3_file_ops.html" aria-current="page">FileOps</a></li><li><a href="4_font_ops.html">FontOps</a></li><li><a href="5_string_functions.html">String Functions</a></li><li><a href="6_sys_functions.html">Sys Functions</a></li><li><a href="7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Functions</span><span aria-hidden="true">/</span><span aria-current="page">FileOps</span></nav>
+    <p class="original-link"><a href="../../3_functions/3_file_ops.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_functions_all_contents.html"> Functions </a>   &gt;   FileOps</p>
+
+<h2 id="fileops" name="fileops">FileOps</h2>
+<pre class="code-block"><code>FileOps</code></pre>
+<p>stands for <em>File Operations</em>.</p>
+<p>In Omnis Studio you can do file operations using the <em>FileOps functions</em> or the <em>FileOps external</em>.</p>
+<p>The <em>FileOps external</em> is use for reading and writing file contents. For information on the <strong>FileOps External</strong> section listed under the <strong>Externals</strong> subject.</p>
+<p>This section provided explanations and demos of the various <em>FileOps functions</em>.</p>
+<p>To view all of the <code>FileOps</code> functions:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <strong>Catalog</strong>.</li>
+ <li>Click the <code>Functions</code> tab.</li>
+ <li>Click <strong>FileOps</strong> in column one. All of the FileOps functions are displayed in column two. <br>
+<br>
+If you hover or one of the FileOps functions a tooltip tip appears providing you with the syntax and a short description of the function.</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>You can drag and drop any of the functions into your code. Omnis Studio conveniently copies the function and parameter names into your code.</p>
+</aside><p>Many of the FileOps functions require <strong>FileOps</strong> contants values (e.g. <code>kFileOpsInclFiles, kFileOpsInfoFullName</code>).</p>
+<p>To find the <strong>FileOps</strong> constants:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <strong>Catalog</strong>.</li>
+ <li>Click the <code>Constants</code> tab.</li>
+ <li>Click <strong>FileOps</strong> in column one. A list of the available FileOps constants will be displayed in column 2.</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>If your are entering code in the code editor, you can drag and drop or double-click on any of the constants in the <strong>F9 Catalog</strong>. Omnis Studio will copy the constant to your code.</p>
+</aside>
+
+<h3 id="errorcodes" name="errorcodes">Error Codes</h3>
+<p>A number of the <code>FileOps</code> functions return an error code. If the error code is a non-zero value, an error has occurred.</p>
+<p>Omnis Studio provides a list of the possible <code>FileOps</code> error codes in the <strong>F1 Help</strong>. For example:</p>
+<ul>
+ <li><code>-47</code> = One or more files are open</li>
+ <li><code>-48</code> = A file with the specified name already exists.</li>
+</ul>
+<p>However, Omnis Studio does not provide a way to get the error code text from within Omnis Studio.</p>
+<p>I created a <code>$retFileOpsErrorText</code> method which returns the error text for each of the known <code>FileOps</code> error codes. The method code is as follows:</p>
+<pre class="code-block"><code>; $retFileOpsErrorCodeText method.
+
+
+
+Switch pErrorCode
+
+   Case kFileOpsOK ;; 0
+
+      Quit method '' ;; No Error
+
+   Case kFileOpsNoOperation ;; 999
+
+      Quit method 'Operation not supported on this platform'
+
+   Case kFileOpsUnknownError ;; 998
+
+      Quit method 'Unknown error'
+
+   Case kFileOpsOutOfMemory ;; 12
+
+      Quit method 'Out of memory'
+
+   Case kFileOpsParamError ;; 1
+
+      Quit method 'Too few parameters passed'
+
+   Case kFileOpsDirFull ;; -33
+
+      Quit method 'File/Directory full'
+
+   Case kFileOpsDiskFull ;; -34
+
+      Quit method 'Disk full'
+
+   Case kFileOpsVolumeNotFound ;; -35
+
+      Quit method "Specified volume doesn't exist"
+
+   Case kFileOpsDiskIOError ;; -36
+
+      Quit method 'Disk I/O error'
+
+   Case kFileOpsBadName ;; -37
+
+      Quit method "Bad file name or volume name (perhaps zero-length)"
+
+   Case kFileOpsFileNotOpen ;; -38
+
+      Quit method "File not open"
+
+   Case kFileOpsEndOfFile ;; -39
+
+      Quit method "Logical end-of-file reached during read operation"
+
+   Case kFileOpsPositionBeforeStart ;; -40
+
+      Quit method "Attempt to position before the start of the file"
+
+   Case kFileOpsTooManyFilesOpen ;; -42
+
+      Quit method "Too many files open"
+
+   Case kFileOpsFileNotFound ;; -43
+
+      Quit method "File not found"
+
+   Case kFileOpsHardwareVolumeLock ;; -44
+
+      Quit method "Volume is locked by a hardware setting"
+
+   Case kFileOpsFileLocked ;; -45
+
+      Quit method "File is locked"
+
+   Case kFileOpsSoftwareVolumeLock ;; -46
+
+      Quit method "Volume is locked by a software flag"
+
+   Case kFileOpsMoreFilesOpen ;; -47
+
+      Quit method "One or more files are open"
+
+   Case kFileOpsAlreadyExists ;; -48
+
+      Quit method "A file with the specified name already exists"
+
+   Case kFileOpsAlreadyWriteOpen ;; -49
+
+      Quit method "Only one access path a file can allow writing"
+
+   Case kFileOpsNoDefaultVolume ;; -50
+
+      Quit method "No default volume"
+
+   Case kFileOpsVolumeNotOnline ;; -53
+
+      Quit method "Volume not on-line"
+
+   Case kFileOpsPermissionDenied ;; -54
+
+      Quit method "Permission denied"
+
+   Case kFileOpsReadOnlyFile ;; -54? Error in F1 Help documentation?
+
+      Quit method "Read only file"
+
+   Case kFileOpsVolumeAlreadyMounted ;; -55
+
+      Quit method "Specified volume is already mounted and on-line"
+
+   Case kFileOpsBadDrive ;; -56
+
+      Quit method "No such drive number"
+
+   Case kFileOpsInvalidFormat ;; -57
+
+      Quit method "Volume lacks Macintosh-format directory"
+
+   Case kFileOpsExternalSystemError ;; -58
+
+      Quit method "External file system error"
+
+   Case kFileOpsProblemDuringRename ;; -59
+
+      Quit method "Problem during rename"
+
+   Case kFileOpsBadMasterBlock ;; -60
+
+      Quit method "Master directory block is bad; must re-initialize volume"
+
+   Case kFileOpsCantOpenLockedFile ;; -61
+
+      Quit method "Cannot open a locked file"
+
+   Case kFileOpsDirectoryNotFound ;; -120
+
+      Quit method "Directory not found"
+
+   Case kFileOpsTooManyDirOpen ;; -121
+
+      Quit method "Too many working directories open"
+
+   Case kFileOpsCantMoveToOffspring ;; -122
+
+      Quit method "Attempted to move into offspring"
+
+   Case kFileOpsNonHFSOperation ;; -123
+
+      Quit method "Attempt to do HFS operation on a non-HFS volume"
+
+   Case kFileOpsInternalSystemError ;; -127
+
+      Quit method "Internal file system error"
+
+   Default
+
+      Quit method con("Undocumented FileOps error code ",pErrorCode)
+
+End Switch</code></pre>
+<p>In StudioTips I have copied the above code to the <code>oFunctions</code> object which is instantiated using the task variable, <code>fn</code>, of the <code>Startup_Task</code>. I can then call the method from anywhere in my code as follows:</p>
+<pre class="code-block"><code>; Get the error text for the error code from oFunctions.
+
+Do fn.$retFileOpsErrorText(ErrorCode) Returns ErrorText</code></pre>
+You may want to do something similar in your own application. Instead of prompting the user with an error message that says <em>"File operations error -48 occurred"</em>, you can provide a more informative prompt like, <em>"File Operations error. A file with the specified name already exists."</em>.
+
+<h3 id="platformsensitivepathdeli" name="platformsensitivepathdeli">Platform Sensitive Path Delimiter</h3>
+<pre class="code-block"><code>sys(9)</code></pre>
+<p>returns the platform sensitive path delimiter.</p>
+<p>Use <code>sys(9)</code> where applicable can help make your <code>FileOps</code> code platform independent.</p>
+<pre class="code-block"><code>; Calculate the file path name.
+
+Calculate Path as con('DriveName',sys(9),'FolderName',sys(9),'FileName','.txt')</code></pre>
+
+<h3 id="uppercasefilepaths" name="uppercasefilepaths">Uppercase File Paths</h3>
+<p>The Windows platform really used uppercase file paths. You need to be aware of this when writing any file operations related methods.</p>
+<p>Using the <code>replace()</code> function on a file name, file path, or folder path is not a good idea.</p>
+<p>The following line of code might work on the Mac and Linux platforms, but it will likely fail on the Windows platform.</p>
+<p><code>Calculate NewPath as replace(OldPath,"Modules","Libraries")</code></p>
+<p>One work around for Windows is to include the <code>upp()</code> or <code>low()</code> function... but then the <code>NewPath</code> which you calculate might not work for the Linux platform which is case-sensitive with respect to file paths.</p>
+In the above example a better way to replace "Modules" with "Libaries" in the OldPath is to find the position of the text in the path, and then replace the "Modules" with "Libraries" using the <code>mid()</code> function.
+
+<h3 id="changeworkingdir" name="changeworkingdir">$changeworkingdir</h3>
+<p><strong>Change Working Directory</strong></p>
+<p><code>Do FileOps.$changeworkingdir(Path) Returns ErrorCode</code></p>
+<p>Changes the current working directory to the directory specified by <code>Path</code>. <code>$changeworkingdir()</code> only switches between folders on the same drive, not between drives.</p>
+<p>The function returns an error number, or zero if successful.</p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>Applications on Mac OS X do not have a working directory. If you use this function on Mac OS X, it returns the error code kFileOpsNoOperation ('999').</p>
+</aside>
+
+<h3 id="converthsfpathtoposix" name="converthsfpathtoposix">$converthsfpathtoposix</h3>
+<p class="nav">Convert HSF Path to Unix Path</p>
+<pre class="code-block"><code>Do FileOps.$converthfspathtoposixpath(HfsPath,PosixPath)</code></pre>
+Converts an HFS file path to a unix file path. The function returns an error number, or zero if successful.
+
+<h3 id="convertposixpathtohfs" name="convertposixpathtohfs">$convertposixpathtohfs</h3>
+<p class="nav">Convert Unix Path to HFS Path</p>
+<pre class="code-block"><code>Do FileOps.$convertposixpathtohfspath(PosixPath,HfsPath)</code></pre>
+Converts unix file path to an HFS file path. The function returns an error number, or zero if successful.
+
+<h3 id="copyfile" name="copyfile">$copyfile</h3>
+<p class="nav">Copy File</p>
+<p><code>Do FileOps.$copyfile(PathFrom,PathTo) Returns ErrorCode</code></p>
+<p>Copies the file specified in <code>PathFrom</code> to the new location in <code>PathTo</code></p>
+<p>You can use this function to copy and rename the specified file to the same folder or a different location. The file named in <code>PathTo</code> should not already exist.</p>
+The function returns an error number, or zero if successful.
+
+<h3 id="createdir" name="createdir">$createdir</h3>
+<p class="nav">Create Directory</p>
+<p><code>Do FileOps.$createdir(Path) Returns ErrorCode</code></p>
+<p>Creates the folder specified in path. The folder named in path must not already exist. The function returns an error number, or zero if successful.</p>
+<p><code>$createdir()</code> does <strong>not</strong> create intervening folders, it only creates the last folder named in path, therefore the intervening folders should already exist.</p>
+<p>The following sample code can be used to automatically create intervening folders for a specified path.</p>
+<pre class="code-block"><code>; Calculate a path to a new preferences/studiotips folder inside the Omnis folder.
+
+Calculate Path as sys(115)
+
+Calculate Path as con(Path,'preferences',sys(9),'studiotips',sys(9))
+
+
+
+; Split the path and then loop through the folders path checking each directory.
+
+Do FileOps.$splitpathname(Path,Drive,FoldersPath,FileName,Ext) Returns ErrorCode
+
+
+
+; Loop through the folders path checking to make sure each directory exists.
+
+Calculate CheckPath as Drive
+
+Calculate FoldersPath as trim(FoldersPath,kTrue,kTrue,sys(9))
+
+Calculate ErrorCode as 0 ;; Preset to zero.
+
+While len(FoldersPath)
+
+   
+
+   Calculate NextDir as strtok('FoldersPath',sys(9))
+
+   Calculate CheckPath as con(CheckPath,sys(9),NextDir)
+
+   
+
+   ; Does the directory exists?
+
+   If not(FileOps.$doesfileexist(CheckPath))
+
+      
+
+      ; Create the intervening directory.
+
+      Do FileOps.$createdir(CheckPath) Returns ErrorCode
+
+      If ErrorCode
+
+         Break to end of loop
+
+      End If
+
+      
+
+   End If
+
+End While
+
+If ErrorCode
+
+   OK message (Icon) {The error code [ErrorCode] occurred when attempting to create the following directory:////[CheckPath]}
+
+End If</code></pre>
+
+<h3 id="deletefile" name="deletefile">$deletefile</h3>
+<p class="nav">Delete File or Directory</p>
+<p><code>Do FileOps.$deletefile(Path) Returns ErrorCode</code></p>
+<p>Deletes the file or folder named in path. Files deleted are not moved into the <strong>Recycled</strong> bin or <strong>Trash</strong> can, they are deleted irreversibly. You can delete a folder with $deletefile(), but only if the directory is empty.</p>
+<p>The function returns an error number, or zero if successful.</p>
+See the topic <strong>deleteDirectory</strong> in this section for code which drills down and deletes all the files and subdirectories of a directory and then delete the directory.
+
+<h3 id="doesfileexist" name="doesfileexist">$doesfileexist</h3>
+<p><strong>Does File or Directory Exist</strong></p>
+<p><code>Do FileOps.$doesfileexist(Path) Returns bFileExists</code></p>
+Returns true if the file or folder named in path exists.
+
+<h3 id="filelist" name="filelist">$filelist</h3>
+<p><strong>File List</strong></p>
+<p><code>Do FileOps.$filelist(kFileOpsInclConstants,TargetPath[,kFileOpsInfoConstants]) Returns List</code></p>
+<p>Returns a list of files and/or directories inside the specified target path.</p>
+<p>The <code>kFileOpsInclConstants</code> begin with <code>kFileOpsIncl...</code></p>
+<p>The <code>kFileOpsInfoConstants</code> begin with <code>kFileOpsInfo...</code></p>
+<pre class="code-block"><code>; Get a list of the files in the target directory.
+
+Do FileOps.$filelist(kFileOpsIncludeFiles,TargetPath) Returns List
+
+
+
+; Get list of the files in the target directory. Include the date created &amp; size.
+
+Do FileOps.$filelist(kFileOpsIncludeFiles,TargetPath,kFileOpsInfoCreated+kFileOpsInfoSize) Returns List
+
+
+
+; Get a list of the folders in the target directory.
+
+Do FileOps.$filelist(kFileOpsIncludeDirectories,TargetPath) Returns List
+
+
+
+; Get a list of the files and directories in the directory specified by Path
+
+Do FileOps.$filelist(kFileOpsIncludeFiles+kFileOpsIncludeDirectories,TargetPath) Returns List
+
+
+
+; Get a list of the volumes (drives) on the startup drive by Path
+
+Do FileOps.$filelist(kFileOpsIncludeVolumes,TargetPath) Returns List</code></pre>
+
+<h3 id="getfileinfo" name="getfileinfo">$getfileinfo</h3>
+<p><strong>Get File Info</strong></p>
+<p>FileOps.$getfileinfo(Path,kFileInfoConstants) Returns FileInfoList</p>
+<p>The <code>kFileOpsInfoConstants</code> begin with <code>kFileOpsInfo...</code></p>
+<pre class="code-block"><code>Do FileOps.$getfileinfo(Path,kFileOpsInfoName+kFileOpsInfoCreated+kFileOpsInfoSize) Returns List</code></pre>
+
+<h3 id="getfilename" name="getfilename">$getfilename</h3>
+<p><strong>Get File Name</strong></p>
+<p><code>FileOps.$getfilename(Path[,Prompt,Filter,InitialDirectory]) Returns bFileSelected</code></p>
+<p>Prompts the user to select a file and sets the <code>Path</code> variable to the selected file path. Returns true if the user selected a file.</p>
+<p>The following sample code is used for the demo for this tip.</p>
+<pre class="code-block"><code>Calculate Title as 'Select an Omnis Studio library'
+
+Calculate Filter as 'Omnis Studio (*.lbs)|*.lbs'
+
+
+
+; $getfilename(Path[,Prompt,Filter,InitialDirectory])
+
+Do FileOps.$getfilename(Path,Title,Filter) Returns bFileSelected
+
+If bFileSelected
+
+   OK message (Icon) {The path to the file you selected is:////[Path]}
+
+Else
+
+   OK message (Icon) {No file was selected.}
+
+End If
+
+
+
+Quit method kTrue</code></pre>
+<p>You can have multiple filters. The filter consists of a pipe delimited string.</p>
+<pre class="code-block"><code>Calculate Title as 'Select an xlv, txt, or csv file'
+
+Calculate Filter as 'Excel (*.xlv)|*.xlv|Text (*.txt)|*.txt|CSV (*.csv)|*.csv'
+
+
+
+; $getfilename(Path[,Prompt,Filter,InitialDirectory])
+
+Do FileOps.$getfilename(Path,Title,Filter) Returns bFileSelected
+
+If bFileSelected
+
+   OK message (Icon) {The path to the file you selected is:////[Path]}
+
+Else
+
+   OK message (Icon) {No file was selected.}
+
+End If
+
+
+
+Quit method kTrue</code></pre>
+
+<h3 id="getunixpermissions" name="getunixpermissions">$getunixpermissions</h3>
+<p class="nav">Get Unix Permissions</p>
+<pre class="code-block"><code>Do FileOps.$getunixpermissions(Path) Returns Path</code></pre>
+Returns the Unix permissions string for the file identified by the specified path.
+
+<h3 id="getworkingdir" name="getworkingdir">$getworkingdir</h3>
+<p><strong>Get Working Directory</strong></p>
+<p><code>Do FileOps.$getworkingdir() Returns Path</code></p>
+<p>Returns the current working directory.</p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>Applications on Mac OS X do not have a working directory. If you use this function on Mac OS X, it returns an empty path.</p>
+</aside>
+
+<h3 id="movefile" name="movefile">$movefile</h3>
+<p><strong>Move File</strong></p>
+<p><code>Do FileOps.$movefile(PathFrom,PathTo) Returns ErrorCode</code></p>
+<p>Moves the file specified at <code>PathFrom</code> to the new location at <code>PathTo</code>. The file named in <code>PathTo</code> should not already exist. The function returns an error number, or zero if successful</p>
+You can use this function to move and rename the specified file.
+
+<h3 id="parentdir" name="parentdir">$parentdir</h3>
+<pre class="code-block"><code>Parent Directory</code></pre>
+<pre class="code-block"><code>Do FileOps.$parentdir(Path) Returns ParentDirPath</code></pre>
+Returns the path to the parent directory of the specified file path or folder path.
+
+<h3 id="putfilename" name="putfilename">$putfilename</h3>
+<p><strong>Put File Name</strong></p>
+<p><code>FileOps.$putfilename(Path[,PromptTitle,Filter,InitialPath]) Returns bFileSpecified</code></p>
+<p>Opens the <strong>Save</strong> dialog with the specified file name and the file name as the value of <code>Path</code>.</p>
+<p>If the user clicks <code>Save</code>, <code>FileOps</code> calculates <code>Path</code> as the full path including the file name and extension as entered by the user, and returns true. If the user clicks <strong>Cancel</strong> false is returned.</p>
+<p>The following sample code is used for the demo for this tip.</p>
+<pre class="code-block"><code>Calculate Title as 'Save file as'
+
+Calculate Path as 'FileOpsDemo.txt'
+
+Do FileOps.$putfilename(Path,Title) Returns bFileSpecified
+
+If bFileSpecified
+
+   OK message (Icon) {You specified to save a file at:////[Path]}
+
+Else
+
+   OK message (Icon) {You did not specify a file path.}
+
+End If</code></pre>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>The prompt window defaults the <strong>Save As</strong> entry field to the value of <code>Path</code> so if you want to suggest a file name and extension to the user, calculate the file name and extension to <code>Path</code> before the <code>$putfilename</code>.</p>
+</aside>
+
+<h3 id="readentirefile" name="readentirefile">$readentirefile</h3>
+<p class="nav">Read Entire File</p>
+<pre class="code-block"><code>Do FileOps.$readentirefile(Path,BinVar) Returns ErrorCode</code></pre>
+<p>Reads the entire file identified by path into the binary variable. The function returns an error code, or zero if successful.</p>
+<p>When called on Mac OS, the data read into variable includes the Mac OS resource fork and file type information. On return, the value in variable has the following format:</p>
+<ol>
+ <li>12 byte header containing the Type (4 bytes), Creator (4 bytes), and Data fork size (4 bytes). </li>
+ <li>Data fork information. </li>
+ <li>Resource fork information.</li>
+</ol>
+<p>The size of the data fork determines where the resource fork data is stored.</p>
+Under Windows and Unix, the Type defaults to �<code>TEXT</code>�, the Creator to �<code>mdos</code>�, and the resource fork is empty.
+
+<h3 id="rename" name="rename">$rename</h3>
+<p><strong>Rename File or Directory</strong></p>
+<p><code>Do FileOps.$rename(OldPath,NewPath) Returns ErrorCode</code></p>
+Renames the file or directory specified by the paths. The function returns an error number, zero if successful.
+
+<h3 id="selectdirectory" name="selectdirectory">$selectdirectory</h3>
+<p><strong>Select Directory</strong></p>
+<p><code>Do FileOps.$selectdirectory(Path[,Title,InitialDirectory]) Returns bDirSelected</code></p>
+<p>Opens the select directory dialog with the specified title. Returns true and calculates Path as the full path of the directory selcted by the user. Returns false if the user click the <strong>Cancel</strong> button.</p>
+<p>The following sample code is used for the demo for this tip.</p>
+<pre class="code-block"><code>Calculate Title as 'Select a folder'
+
+Do FileOps.$selectdirectory(Path,Title) Returns bDirSelected
+
+If bDirSelected
+
+   OK message (Icon) {Path to the directly selected is:////[Path]}
+
+Else
+
+   OK message (Icon) {Directory not selected.}
+
+End If
+
+Quit method kTrue</code></pre>
+
+<h3 id="setfileinfo" name="setfileinfo">$setfileinfo</h3>
+<p><strong>Set File Info</strong></p>
+<p>Do FileOps.$setfileinfo(FilePath,kFileInfoConstant,Value,...) Returns ErrorCode</p>
+<p>Sets the file info for the specified file and kFileInfo... constant to the specified value. You can include a series of constants and values.</p>
+<p>Not all <code>kFileOpsInfo</code>... constants can be set. e.g. <code>kFileInfoCreated, kFileInfoModified, kFileInfoSize</code> can not be set.</p>
+<pre class="code-block"><code>; Set the file to read-only.
+
+Do FileOps.$setfileinfo(Path,kFileOpsInfoReadOnly) Returns ErrorCode
+
+
+
+; Sets the file to hidden.
+
+Do FileOps.$setfileinfo(kFileOpsInfoHidden,kTrue) Returns ErrorCode
+
+
+
+; Set the file to read-only and hidden.
+
+Do FileOps.$setfileinfo(Path,kFileOpsInfoReadOnly,kTrue,kFileOpsInfoHidden,kTrue) Returns ErrorCode</code></pre>
+
+<h3 id="setunixpermissions" name="setunixpermissions">$setunixpermissions</h3>
+<p class="nav">Set Unix Permissions</p>
+<pre class="code-block"><code>Calculate Permissions as '-rw-r--r--'
+
+Do FileOps.$setunixpermissions(Path,Permissions) Returns Path</code></pre>
+Sets the Unix permissions for the specified file.
+
+<h3 id="splitpathname" name="splitpathname">$splitpathname</h3>
+<p><strong>Split Path Name</strong></p>
+<p><code>Do FileOps.$splitpathname(Path,Drive,FolderPath,FileName,Ext) Returns ErrorCode</code></p>
+<p>Splits the specified path into drive-name, directory-name, file-name, and file-extension. The path can be to a file or a directory.</p>
+<p>The <code>FolderPath</code> includes preceeding and trailing path delimiters. The function returns an error number, or zero if successful.</p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>If the path is a directory it <strong>must</strong> include the trailing path delimiter for <code>$splitpathname</code> to work correctly. If the trailing path delimiter is missing, the last directory in the path will be parsed as the <code>FileName</code>.</p>
+</aside>
+
+<h3 id="writeentirefile" name="writeentirefile">$writeentirefile</h3>
+<p class="nav">Write Entire File</p>
+<pre class="code-block"><code>Do FileOps.$writeentirefile(Path,BinVar) Returns ErrorCode</code></pre>
+<p>Creates and writes the entire file identified by path, using the data supplied in the binary variable. The function returns an error code, or zero if successful.</p>
+<p>If the file already exists, <code>$writeentirefile()</code> replaces it. The value in variable must have the following format:.</p>
+<p>When called on Mac OS, the data read into variable includes the Mac OS resource fork and file type information. On return, the value in variable has the following format:</p>
+<ol>
+ <li>12 byte header containing the Type (4 bytes), Creator (4 bytes), and Data fork size (4 bytes). </li>
+ <li>Data fork information. </li>
+ <li>Resource fork information.</li>
+</ol>
+<p>The size of the data fork determines where the resource fork data is stored.</p>
+Under Windows and Unix, the resource fork is not written.
+
+<h3 id="deletedirectory" name="deletedirectory">deleteDirectory</h3>
+<p>See the topic deleteDirectory in this section for code which will drill down and delete all the files and subdirectories and then delete the directory.</p>
+<p>The following sample code can be used to delete a directory which is not empty. The method will drill down deleting enclosed files and folders. Be careful with this method, it could be used to irreversibly delete all folder and files from a drive.</p>
+<pre class="code-block"><code>; This sample code is for a custom 'deleteDirectory' method.
+
+; The method deletes a directory including all the contained files and subdirectories.
+
+
+
+; The target directory path is passed in as the parameter 'pTargetDirPath'
+
+
+
+; Make a list of any files inside the target directory.
+
+Do FileOps.$filelist(kFileOpsIncludeFiles,pTargetDirPath,kFileOpsInfoFullName) Returns FilesList
+
+
+
+; Loop through the list deleting each file.
+
+For FilesList.$line from 1 to FilesList.$linecount step 1
+
+   
+
+   Calculate Path as FilesList.fullname
+
+   Do FileOps.$deletefile(Path) Returns ErrorCode
+
+   If ErrorCode
+
+      OK message (Icon) {Error code [ErrorCode] occured while attempting to delete the file at:////[Path]}
+
+      Break to end of loop
+
+   End If
+
+   
+
+End For
+
+If not(ErrorCode)
+
+   
+
+   ; Make a list of any directories inside the target directory.
+
+   Do FileOps.$filelist(kFileOpsIncludeDirectories,pTargetDirPath,kFileOpsInfoFullName) Returns FilesList
+
+   
+
+   ; Loop through the list deleting directory and contents by calling this method.
+
+   For FilesList.$line from 1 to FilesList.$linecount step 1
+
+      
+
+      Calculate Path as FilesList.fullname
+
+      Do method deleteDirectory (Path) Returns ErrorCode
+
+      If ErrorCode
+
+         ; The called method already reported the error.
+
+         Break to end of loop
+
+      End If
+
+      
+
+   End For
+
+   If not(ErrorCode)
+
+      
+
+      ; Delete the specified target directory.
+
+      Do FileOps.$deletefile(pTargetDirPath) Returns ErrorCode
+
+      If ErrorCode
+
+         OK message (Icon) {Error code [ErrorCode] occured while attempting to delete the directory at:////[Path]}
+
+      End If
+
+   End If
+
+End If
+
+Quit method ErrorCode</code></pre>
+
+<h3 id="kfileopsinfocreatorcode" name="kfileopsinfocreatorcode">kFileOpsInfoCreatorCode</h3>
+<p>The file creator code is a <strong>MacInstosh</strong> operating system only property. The creator code specifies the which application opens the file if the user double-clicks on the file to open it. It also affects the icon displayed for the file in the <strong>Finder</strong>.</p>
+<p>Mac OS 9 does not require file extensions so the creator code is important to Mac OS 9 if the file does not have an extension.</p>
+<p>Common creator codes are as follows:</p>
+<ol>
+ <li><strong>Adobe Acroat</strong>: <code>CARO</code></li>
+ <li><strong>Excel</strong> : <code>XCEL</code></li>
+ <li><strong>Word</strong>: <code>MSWD</code></li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>For cross-platform compatability (Win/Mac OS 9, Mac OS X) having the correct the file extension is the most important thing to do. Windows and Mac OS X set the file's icon and application based on the file extension. Mac OS 9 sets the application based on the file extension.<br>
+<br>
+On Mac OS X the creator code can override the file extension mapped application. The file extension <span>.pdf</span> might be mapped to <strong>Preview</strong>, but if the creator is set to <code>CARO</code> the file's icon and application will point to <strong>Adobe Acrobat</strong>.<br>
+<br>
+On Mac OS 9 if the creator code is not set the file's icon is will not be set, even if the file extension is set and mapped to an application.</p>
+</aside>
+
+<h3 id="kfileopsinfotypecode" name="kfileopsinfotypecode">kFileOpsInfoTypeCode</h3>
+<p>The file type code is a <strong>MacIntosh</strong> operating system only property. The type code controls which application opens the file if the user double-clicks on the file to open it.</p>
+<p>Mac OS 9 does not require file extensions so the type code is important to Mac OS 9 if the file does not have an extension.</p>
+<p>If the file has an extension that is listed in the Mac OS 9 <strong>Apple</strong> menu &gt; <strong>Control Panels</strong> &gt; <strong>File Exchange</strong> &gt; <strong>PC Exchange</strong> tab, and <strong>Open unmapped files</strong> is checked, the application mapped to the file extension will be used to open the file.</p>
+<p>On Mac OS X if the file has a recognizable extension the file will be opened with the application that is mapped to the extension. If the file does not have an extension, or one that is not recongnized by Mac OS X, then the file is opened with the application mapped to the type code if one is found.</p>
+<p>Common type codes are as follows:</p>
+<ol>
+ <li><strong>PDF</strong>: <strong>'PDF '</strong> (Excluding the single quotes. Note the trailing space character!)</li>
+ <li><strong>Text</strong>: <code>TEXT</code></li>
+ <li><strong>Tif</strong>: <code>TIFF</code></li>
+</ol>
+<p>The type codes for <strong>Word</strong> and <strong>Excel</strong> files seem to include the application version. (e.g. <code>W8BN</code>, <code>XLS8</code>) It is better to set the creator code than the type code for <strong>Word</strong> and <strong>Excel</strong> files.</p>
+<p>Setting the type code on Mac OS 9 files is less important than setting the file extension and creator code.</p>
+On Mac OS X setting the type code and leaving the creator code blank lets the file be opened by the user's preferred application for the file type. (e.g. Setting the type code to <code>'PDF '</code> and leaving the creator code blank allows the Mac OS X to open the PDF in the user's preferred PDF viewer - <strong>Preview</strong> or <strong>Adobe Acrobat</strong>. The only reason for setting the type code on Mac OS X is so that the file type isn't lost if the user removes the file extension or doesn't include a file extension when the file is created.)
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="2_data_functions.html"><span>Previous</span><strong>Date Functions</strong></a><a class="pager-next" href="4_font_ops.html"><span>Next</span><strong>FontOps</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#fileops">FileOps</a></li><li class="outline-level-3"><a href="#errorcodes">Error Codes</a></li><li class="outline-level-3"><a href="#platformsensitivepathdeli">Platform Sensitive Path Delimiter</a></li><li class="outline-level-3"><a href="#uppercasefilepaths">Uppercase File Paths</a></li><li class="outline-level-3"><a href="#changeworkingdir">$changeworkingdir</a></li><li class="outline-level-3"><a href="#converthsfpathtoposix">$converthsfpathtoposix</a></li><li class="outline-level-3"><a href="#convertposixpathtohfs">$convertposixpathtohfs</a></li><li class="outline-level-3"><a href="#copyfile">$copyfile</a></li><li class="outline-level-3"><a href="#createdir">$createdir</a></li><li class="outline-level-3"><a href="#deletefile">$deletefile</a></li><li class="outline-level-3"><a href="#doesfileexist">$doesfileexist</a></li><li class="outline-level-3"><a href="#filelist">$filelist</a></li><li class="outline-level-3"><a href="#getfileinfo">$getfileinfo</a></li><li class="outline-level-3"><a href="#getfilename">$getfilename</a></li><li class="outline-level-3"><a href="#getunixpermissions">$getunixpermissions</a></li><li class="outline-level-3"><a href="#getworkingdir">$getworkingdir</a></li><li class="outline-level-3"><a href="#movefile">$movefile</a></li><li class="outline-level-3"><a href="#parentdir">$parentdir</a></li><li class="outline-level-3"><a href="#putfilename">$putfilename</a></li><li class="outline-level-3"><a href="#readentirefile">$readentirefile</a></li><li class="outline-level-3"><a href="#rename">$rename</a></li><li class="outline-level-3"><a href="#selectdirectory">$selectdirectory</a></li><li class="outline-level-3"><a href="#setfileinfo">$setfileinfo</a></li><li class="outline-level-3"><a href="#setunixpermissions">$setunixpermissions</a></li><li class="outline-level-3"><a href="#splitpathname">$splitpathname</a></li><li class="outline-level-3"><a href="#writeentirefile">$writeentirefile</a></li><li class="outline-level-3"><a href="#deletedirectory">deleteDirectory</a></li><li class="outline-level-3"><a href="#kfileopsinfocreatorcode">kFileOpsInfoCreatorCode</a></li><li class="outline-level-3"><a href="#kfileopsinfotypecode">kFileOpsInfoTypeCode</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

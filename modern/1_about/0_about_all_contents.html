@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>About (All Contents) — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="0_about_all_contents.html" aria-current="page">About (All Contents)</a></li><li><a href="1_about_studio_tips.html">About StudioTips</a></li><li><a href="2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="5_books.html">Books</a></li><li><a href="6_omnis_organization.html">Omnis Organizations</a></li><li><a href="7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>About</span><span aria-hidden="true">/</span><span aria-current="page">About (All Contents)</span></nav>
+    <p class="original-link"><a href="../../1_about/0_about_all_contents.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_about_all_contents.html"> About </a>   &gt;   About (All Contents)</p>
+
+<h2 id="aboutstudiotips" name="aboutstudiotips">About StudioTips</h2>
+<p>StudioTips is aimed at:</p>
+<ul>
+ <li>Providing helpful tips, code samples, demos, and utilites to Omnis developers.</li>
+ <li>Assisting developers who are <em>new</em> to Omnis Studio learn how to use this powerful development tool.</li>
+</ul>
+<p><em>Shared knowledge is the best kind of knowledge!</em></p>
+<p>StudioTips does not intend to replace the Omnis Studio documentation, rather, is aimed at <em>supplementing</em> the Omnis Studio documentation. The Omnis Studio documentation is accurate, but is lacking in code examples. When I was learning Omnis Studio that was the most difficult part. I needed to <em>see</em> how to write the code, not just read about. StudioTips focuses on providing developers with tips, code snips, and real demos..</p>
+<p>The tips and code snips included in the StudioTips libraries are available and searchable on-line at <a href="http://www.studiotips.net/">www.studiotips.net</a>. The on-line information is <strong>free</strong> to all Omnis developers. The code samples, demos, and utilties are only available to StudioTips members.</p>
+<p>The cost of maintaining and updating the StudioTips website and creating new demos and utilities is covered through StudioTips <em>memberships</em>. The StudioTips libraries, code samples, demos, and extra utilities, are available to StudioTips members only. Visit the <a href="http://www.studiotips.net/">studiotips.net</a> website to find out more about the benefits of being a member and how you can join. The cost of membership is very reasonable. You will receive a quick return on your investment in joining the StudioTips community.</p>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>If Omnis Studio provided developers with code examples, developers would probably start sending them emails telling them better ways to write their code. We're all better off if the engineers at Mitford House focus on Omnis Studio itself, not how to write code with Omnis Studio, that's our job. As a third party, StudioTips doesn't have to debate or defend the best way to write code, it simply presents developers with ideas that each developer is free to implement however best suits their situation.</p>
+</aside>
+
+<h3 id="feedback" name="feedback">Feedback</h3>
+<p>StudioTips evolves based on questions and feedback received from developers who use StudioTips.</p>
+<p>In some cases I am expressing my opinion, not necessarily the <em>right</em> opinion. Please email me if you have any suggestions for improvements, are confused by an explanation, notice any typos, or disagree with something I've stated in any of the tips. I don't want to mislead anyone using StudioTips with bad advice.</p>
+<p>If there is something you'd like to see in StudioTips, please email me with your suggestion.</p>
+<p>If there are user interface improvements that could be made to StudioTips ... let me know.</p>
+<p>Many of the improvements and sections added to StudioTips are based on requests and feedback from other developers who use StudioTips.</p>
+<p>Every time StudioTips improves, all the StudioTips users benefit. So send me those suggestions!</p>
+<a href="mailto:doug@vencor.ca">Doug Kuyvenhoven</a> doug@vencor.ca
+
+<h3 id="personalbiases" name="personalbiases">Personal Biases</h3>
+<p>Everyone has certain biases when it come to programming so it is best that I tell you my biases.</p>
+<ol>
+ <li>The Omnis data file is a decent SQL learning tool and useable for single user applications. If you get into multi-user applications or mission critical data you should move to a real RDBMS (Relational Database Management System). The good news is that Omnis Studio makes it very easy to connect your application to different RDBMSs.</li>
+ <li>I prefer to use Omnis notation rather than the Omnis Omnis commands. Notation might seem harder to write, but it is much more flexible and powerful that the Omnis Omnis commands. Once you start to understand the syntax of Omnis notation is gets easier to follow and write. I am not speaking against the Omnis commands and wouldn't get into an argument over which is better. Notation is my personal bias.</li>
+ <li>I avoid using hash variables (<code>#F, #S1-#S5, #L1=#L5</code>) and memory-only file classes. They are <em>global</em> variables and therefore not good practice for object-oriented programming.</li>
+ <li>I only use SQL for communicating with the Omnis data file. You could use Omnis commands (<code>Open data file, Set main file, Prepare for insert, Update files,...</code>) but that marries you to the Omnis data file, excluding other RDBMSs. Using SQL exclusively is my personal bias.</li>
+ <li>I believe in the power of community and therefore promote StudioWorks. The vision of StudioWorks is to build a community of highly effective Omnis Studio developers who benefit from each by working together on a common framework. The StudioWorks framework is a set of libraries that include a host of classes and code which is commonly used for writing custom software applications in Omnis Studio. The StudioWorks framework source libraries are completely open to StudioWorks members. You will hear me talk about StudioWorks now an then in StudioTips. It's something I believe in so I can't help but talk about it.</li>
+</ol>
+
+<h3 id="legalstuff" name="legalstuff">Legal Stuff</h3>
+<p>Use of the <strong>StudioTips Browser</strong> requires that you keep up your StudioTips membership. Please be sure to renew each year. Your continued support through your StudioTips members is important.</p>
+<p>The contact information for <strong>Vencor Software</strong> and the author are not to be removed from StudioTips or any classes or methods which you copy from StudioTips.</p>
+Vencor Software, Doug Kuyvenhoven, and any other persons or companies mentioned in the StudioTips libraries assume <strong>no</strong> liability for the code or advice given in StudioTips. The information provided is to be weighed against the Omnis Studio documentation and your own judgement as to what will work best for your application.
+
+<h3 id="theauthor" name="theauthor">The Author</h3>
+<p>Doug Kuyvenhoven <a href="mailto:doug@vencor.ca">doug@vencor.ca</a><br>
+Vencor Software <a href="http://www.vencor.ca/">www.vencor.ca</a></p>
+<p><strong>Background</strong></p>
+<p>I first learned about Omnis through First Avenue Information Systems in Kitchener, Ontario, Canada. First Avenue was hired to write a Pricebook and Sale Quote package for Royal Homes to run on Mac Pluses being used in our Sales Offices. The first version was written in 1987 using Omnis 3.</p>
+<p>Eventually we purchased Omnis 5 to create our own application for Production Scheduling. Bit by bit the Production Scheduling application was expanded and then moved to Omnis 7. In 1994 we had to downsize the company and in the process had to let our computer systems person go. With no programming background I started tinkering in Omnis 7. Programming with Omnis became a hobby that I enjoyed.</p>
+<p>As the year 2000 approached a decision had to be made regarding Royal's old main frame computer and accounting software. The computer and software were not Y2K compatible. We made the decision to purchase Omnis Studio and write our own software. I spent many long hours in 1998/1999 learning Studio, learning SQL, and making the "paradigm" shift to object-oriented programming.</p>
+<p>The Accounting, Payroll, Purchasing, Inventory, and Timeclock modules were on-line and running live by the end of 1999.</p>
+<p>Besides being a lot of fun, the effort was well worth it. By combining the TimeClock, Timesheets, Personnel data, and Payroll into one Omnis Studio application, we immediately saved one man day a week plus the excessive maintenance charges from the Timeclock reader software vendor. The Purchasing Department and Warehouse efficiency and control improved dramatically as they were now able to quickly view and update information on screen. The application continues to grow as more departments and functions are intregrated.</p>
+<p>Many thanks go to Tech Support for their patient and responsive assistance. Many thanks go to the helpful people on the Omnis Underground list server for answering all the questions I posted to the list server.</p>
+<p>Attending the Omnis Developers Conference in Denver in 1999 was a real turning point for me. Through the seminars and off-line discussions I learned the beauty of table classes, and I began the paradigm shift to thinking in terms of object-oriented programming. (It really is a mind shift.)</p>
+<p>Programming with Omnis Studio was so much fun that in 2001 I decided to end my 23 year career with Royal Homes and go full time into Vencor Software. Vencor Software still does the computer systems support for Royal Homes, but now has the flexibility to work on other projects as well.</p>
+<p>Vencor Software's goal is to help other developers to learn and adopt Omnis Studio as quickly and efficiently as possible. StudioTips, StudioWorks, training and consulting are the ways which Vencor Software strives to achieve this goal.</p>
+<p>This StudioTips library is aimed at helping other Omnis programmers who are learning and working with Studio.</p>
+<p>Omnis Studio is a GREAT product, and a lot of fun to work with! Happy programming!</p>
+<p><strong>Personal Note</strong></p>
+<p>The thing that matters most in my life is my Saviour and Lord, Jesus Christ. I attended church all my life, but in 1989 at the age of 30, I discovered there was a lot more to church than "religion". I discovered that Christianity was about a "relationship" and invited Jesus to be my Lord and Saviour.</p>
+<p>If you are looking for real joy, real purpose, and real peace in your life ... I invite you to do the same. There isn't anything in life more worthwhile than finding Jesus and life eternal through Him. God is so great! There is nothing I'd want more than for you to get to know him too. Feel free to talk to or email me anytime about this subject.</p>
+<p><strong>Photos</strong></p>
+<p>So you can recognize me at an Omnis Conference, click the Go to URL button at the bottom of the <strong>StudioTips Browser</strong> window or go to <a href="http://www.vencor.ca/aboutus/">www.vencor.ca/aboutus/</a></p>
+<p>Sincerely,</p>
+<strong>Doug Kuyvenhoven, Vencor Software</strong>
+
+<h2 id="studiotipslibraries" name="studiotipslibraries">StudioTips Libraries</h2>
+<p>StudioTips is a multi-library Omnis Studio application that is used by Omnis developers to aid them with code development. When StudioTips is installed and opened on your computer a <strong>Tips</strong> menu is added to the Omnis Studio application menus. Using the <strong>Tips</strong> menu you can open the <strong>StudioTips Browser</strong> window. The <strong>StudioTips Browser</strong> window is an off-line interface to all of the tips, sample code, and demos which are included with the StudioTips libraries. The <strong>StudioTips Browser</strong> window has a <strong>Go to URL</strong> button which allows you to jump to the on-line version of the tip which you are currently viewing.</p>
+When you become a StudioTips member you can download and install the StudioTips libraries. You are licensed to use the StudioTips libraries as long as you are a StudioTips member in good standing. (Paying your annual membership dues.)
+
+<h3 id="installingstudiotips" name="installingstudiotips">Installing StudioTips</h3>
+<ol>
+ <li>Download the latest version of StudioTips.</li>
+ <li>Unzip the downloaded file.</li>
+ <li>Drag the <span>studiotips</span> folder and contents into your <span>Omnis</span> folder located either in the <span>Program Files</span> (Win) or <span>Applications</span> (Mac) folder.</li>
+ <li>Download the <span>open_studiotips</span> file.</li>
+ <li>Unzip the downloaded file.</li>
+ <li>Drag the <span>open_studiotips.lbs</span> file into your <span>Omnis/startup</span> folder. The <span>open_studiotips.lbs</span> library will automatically open the StudioTips when you start up Omnis Studio.</li>
+</ol>
+
+<h3 id="studiotipsbrowser" name="studiotipsbrowser">StudioTips Browser</h3>
+<p>The <strong>StudioTips Browser</strong> window is your interface to StudioTips. There are several ways to open the <strong>StudioTips Browser</strong> window.</p>
+<ol>
+ <li><strong>Tips</strong> menu &gt; select <strong>Tips Browser</strong>.</li>
+ <li>Use the shortcut key combination, Ctrl/Cmnd+B.</li>
+</ol>
+<p>If the <strong>StudioTips Browser</strong> window is already open, pressing Ctrl/Cmnd+B will minimize the <strong>StudioTips Browser</strong> window.</p>
+<p>If the <strong>StudioTips Browser</strong> window is minimized, pressing Ctrl/Cmnd+B will maximize the <strong>StudioTips Browser</strong> window.</p>
+<p>When you close StudioTips the last state of the <strong>StudioTips Browser</strong> window is stored in a preferences file so that when you reopen StudioTips the <strong>StudioTips Browser</strong> window will be restored to the previous state.</p>
+<p>There is a <strong>Group selector</strong> field at the top left corner of the <strong>StudioTips Browser</strong> window. The selector lists the different libraries which contain documentation. Think of each line in the group selector as representing a different book that you can pull off the shelf to read.</p>
+<p>When you select a group, the <strong>StudioTips Browser</strong> builds a list of the topics available for that group. If there are numerous topics within a group, subgroups are listed in a tab pane across the top of the <strong>StudioTips Browser</strong> window.</p>
+<p>The topic titles for the selected tab are displayed in a treelist on the left side of the <strong>StudioTips Browser</strong> window. Some topics may include several subtopics. The subtopics will be available as child nodes of the main topic.</p>
+You navigate the information contained in StudioTips by selecting a group, clicking a tab if displayed, and then selecting a topic node in the treelist.
+
+<h3 id="showhidestudiotipslibrari" name="showhidestudiotipslibrari">Show/Hide StudioTips Libraries</h3>
+<p>You can hide the StudioTips libraries so that they are not listed in the <strong>F2 Browser</strong>.</p>
+<p>Select the <strong>Hide StudioTips Libraries</strong> menu line in the <strong>Tips</strong> menu.</p>
+To show the StudioTips libraries select the <strong>Show StudioTips Libraries</strong> menu line in the <strong>Tips</strong> menu.
+
+<h3 id="readingstudiotips" name="readingstudiotips">Reading StudioTips</h3>
+<p>In the StudioTips tips and instructions you see something like this:</p>
+<p><strong>F2 Browser</strong> &gt; <code>Contacts</code> &gt; <code>wWindowName</code> &gt; <strong>F6 Property Manager</strong> &gt; <strong>Appearance</strong> tab</p>
+<p>The above instruction would <em>read</em> as: "Press the <kbd>F2</kbd> function key to open the <strong>Browser</strong> window, select the <code>Contacts</code> library, select the <code>wWindowName</code> window class, press the <kbd>F6</kbd> function key to open the <strong>Property Manager</strong>, then click on the <strong>Appearance</strong> tab of the <strong>Property Manager</strong> window."</p>
+<p>If you see "<kbd>Ctrl/Cmd+B</kbd>", for Wintel users that means press the shortcut key combination "<kbd>Control+B</kbd>", for <code>Mac</code> users that means press the shortcut key combination "<kbd>Command+B</kbd>".</p>
+Any time you see a shortcut key combination, the part preceeding the "<kbd>/</kbd>" is for Wintel users, the part after the "<kbd>/</kbd>" is for Mac users. The parts on either side of the "<kbd>/</kbd>" group is for both users. For example <kbd>Shift+Ctrl/Cmd+B</kbd>, Wintel users press <kbd>Shift+Ctrl+B</kbd>, Mac users press <kbd>Shift+Cmnd+B</kbd>.
+
+<h3 id="searchingstudiotips" name="searchingstudiotips">Searching StudioTips</h3>
+<p>You can search for any topic contained in StudioTips as follows:</p>
+<ol>
+ <li>Enter a <em>keyword</em> in the search entry field above the treelist and click the <strong>Search</strong> button to the left of the search entry field.</li>
+ <li>StudioTips will search all of the topic titles and present you with a list of the <strong>Search Results</strong>. </li>
+ <li>Clicking on a topic in the <strong>Search Results</strong> list will display information about the topic.</li>
+ <li>After selecting a topic, you can click the <strong>Treelist</strong> tab of the <strong>Search Results</strong> list to switch to the treelist view for the selected topic. Related topics will be visible on other nodes of the treelist.</li>
+</ol>
+<p>Advanced searches can be done as follows:</p>
+<ol>
+ <li><strong>Full Text Search</strong> - Shift-click the <strong>Search</strong> button. StudioTips will search both topic titles and tips text for matches.</li>
+ <li><strong>&amp; Operator</strong> - You can include '<code>&amp;</code>' in your search criteria. <br>
+<br>
+If you enter <kbd>$ctarget &amp; Grid</kbd> and shift-click the <strong>Search</strong> button, StudioTips will search for topics and text that includes <code>$ctarget</code> and <code>Grid</code>. You can include as many '<code>&amp;</code>' conditions as you like. Each <code>&amp;</code> operator must have an <em>empty</em> character before and after it.</li>
+</ol>If you search for a keyword and can't find the tip you are looking for, send an email to <a href="mailto:doug@vencor.ca">doug@vencor.ca</a>. Your request will be added to <strong>StudioTips To Do</strong> list.
+
+<h3 id="gotourlrundemosamplecode" name="gotourlrundemosamplecode">Go to URL, Run Demo, Sample Code</h3>
+<p>When you click on a node in the <strong>StudioTips Browser</strong> treelist, the topic text is displayed in the area to the right of the treelist. At the bottom of the <strong>StudioTips Browser</strong> window several push buttons may appear.</p>
+<ol>
+ <li><strong>Go to URL</strong>. This button opens your default web browser to the on-line version web page for the topic.</li>
+ <li><strong>Run Demo</strong>. This button appears if there is a demo for the selected topic. Clicking the button runs the demo. The demo might be an OK message, a window, or it may take you to a <code>Breakpoint</code> in a method where code comments might ask you to step through the code to see how it works.</li>
+ <li><strong>Sample Code</strong>. This button appears if the topic includes sample code. Clicking the button opens the method editor to the method which contains the sample code.</li>
+</ol>
+<p>StudioTips members are free to copy and paste any sample code or demo code from the StudioTips libaries to their own application.</p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Most push buttons in StudioTips are coded so that if you shift-click on the button it will take you to <code>Breakpoint</code> in the <code>$event</code> method of the push button. This is useful if you want to step through the code in a demo.</p>
+</aside>
+
+<h3 id="shortcutkeys" name="shortcutkeys">Shortcut Keys</h3>
+<p>There are a few shortcut key combinations that you should learn and use to enhance your StudioTips experience.</p>
+<ol>
+ <li>Use the <kbd>Ctrl/Cmd+B</kbd> shortcut key combination to open/maximize or minimize the <strong>StudioTips Browser</strong> window.</li>
+ <li>The <strong>Tips</strong> menu has a menu line named <strong>Top Window's Methods</strong>. Selecting this menu line takes you directly to the top window's class methods in the method editor. The shortcut key combination is <kbd>Shift+Ctrl/Cmd+T</kbd>. When you get used to this shortcut it become indispensible. Try it on the <strong>StudioTips Browser</strong> window right now. Think of the shortcut key combination as a modified version OMST's <kbd>Ctrl/Cmd+T</kbd> shortcut key combination.</li>
+</ol>
+<p><strong>Omnis Studio Shortcut Keys</strong></p>
+<p>Click on the Omnis Studio <strong>View</strong> menu. You will see most of the IDE function keys listed in the View menu. For your information, here is a list of the IDE (Integrated Development Environment) function keys.</p>
+<ul>
+ <li>F1 = Omnis Studio Help</li>
+ <li>F2 = Browser</li>
+ <li>F3 = Component Store (Except when "behind" a window or report, then F3 jumps you to the design/layout view)</li>
+ <li>F4 = Notation Inspector</li>
+ <li>F5 = Inheritance Tree</li>
+ <li>F6 = Property Manager </li>
+ <li>F7 = Browser Options (If the browser window is selected.) </li>
+ <li>F8 = Opens the method(s) for the selected class, or the superclass method if <code>Do inherited</code> is selected.</li>
+ <li>F9 = Catalog</li>
+</ul>
+
+<h3 id="preferences" name="preferences">Preferences</h3>
+<ol>
+ <li>You can resize and reposition the StudioTips Browser window. It will reopen to the size and location you last closed it.</li>
+ <li>You can resize the treelist width by dragging its right edge. The treelist width is saved when you close the StudioTips Browser window. </li>
+ <li>StudioTips will reopen to the treelist you were working with when you last closed the StudioTips Browser window.</li>
+ <li>You can change the <strong>StudioTips Browser</strong> font size in the <strong>Preferences</strong>. (<strong>Tips</strong> menu &gt; select <strong>Preferences</strong>)</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>To save screen space, StudioTips makes heavy use of context menus. Be sure to right-click on the various windows and fields to discover the context menu options.</p>
+</aside>
+
+<h3 id="printingtips" name="printingtips">Printing Tips</h3>
+<p>If you wish to print any of the tips, click the <strong>Go to URL</strong> button, and print the on-line version of the tip.</p>
+At the top of the on-line version page you will see a series of links to web pages which are higher up the directory tree. Clicking one of these links takes you to a <strong>Table of Contents</strong> page. Some of the table of contents titles include the description <strong>All Contents</strong>. The <strong>All Contents</strong> pages include all of the contents of the pages within that section (directory).
+
+<h3 id="technicalstuff" name="technicalstuff">Technical Stuff</h3>
+<p>All of the documentation in StudioTips is stored in the <code>$desc</code> property of <em>object class</em> methods.</p>
+<p>The <strong>StudioTips Browser</strong> window is similar to the <strong>F2 Browser</strong> in that it lets you navigate the libraries, classes, and methods, of the libraries which are currently open in Omnis Studio.</p>
+<p>The <strong>StudioTips Browser</strong> window filters what you view to just the object classes and methods that begin with the <code>@</code> character.</p>
+<p>If you right-click the topic text and select <strong>Switch to Edit Mode</strong>, you can edit the StudioTips text. A toolbar appears in the <strong>StudioTips Browser</strong> window. The toolbar buttons are used add pseudo HTML tags to the tips text. The pseudo HTML is processed by StudioTips into XHTML, saved to a local file, and then uploaded to the <a href="http://www.studiotips.net/">studiotips.net</a> website.</p>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>The <strong>StudioTips Browser</strong> window is designed so that any developer can use the <strong>StudioTips Browser</strong> window to write their own documentation and upload it to their own website where their users can read and print the documentation. Being able to write and update documentation without leaving Omnis Studio is a very fast and convenient way to write and publish documentation. Having the documentation stored inside Omnis Studio libraries makes it easy for multiple developers working with the VCS to share and maintain the documenation.</p>
+</aside>
+
+<h2 id="learningomnisstudio" name="learningomnisstudio">Learning Omnis Studio</h2>
+<p>If you are a new to Omnis, or moving from Omnis Classic to Omnis Studio... where do you start?</p>
+<p>Omnis Studio has incredible depth. The only limit to the solution you are building is your imagination. (I might be exaggerating a bit ... but not much.) As with any product with depth, there is a lot to learn. You might get frustrated with Studio for the first couple months, but believe me, it's worth the effort.</p>
+<p>Here are some suggestions for learning Omnis Studio:</p>
+<ol>
+ <li><strong>Give Yourself Time</strong> - Learning to use Omnis Studio is <strong>not</strong> a one week job. It took me a year to get comfortable with Studio. (I'm a bit slow) You should budget 3-6 months to learn Omnis Studio. In that time build lots of mini libraries and self demos. Try out all the different field objects, build headed lists, build complex grids, test multi-libraries, multi-tasks, etc. If you have an existing application, take a small piece of it, and build it from scratch in Omnis Studio. Expect to get frustrated. In the first 3 months of learning Omnis Studio, there were times I thought I'd making a big mistake in deciding to go with Omnis Studio (vs. Omnis Classic). Now, you couldn't pay me to write an application in Omnis Classic. Omnis Studio is a great development tool!</li>
+ <li><strong>Read the Manuals</strong> - Print the PDF manuals and read them through once. With a printed copy of the manual you can flip through it quickly without leaving the method editor. Hilite and underline points of interest in the manuals. Don't worry about understanding everything in the manuals. On the first read through a lot will go over your head, don't worry, you're just getting an overview of Omnis Studio.</li>
+ <li><strong>Browse the Studio Examples</strong> - Take a look at the <strong>Tools</strong> menu &gt; <strong>New Users</strong>. There is a lot of good information for new users and some good stuff for experienced users too.</li>
+ <li><strong>StudioTips Tutorials</strong> - Go through the Studio 101 tutorial (it's free). If you like it, become a StudioTips members, and continue through the rest of the Studio 100 series tutorials.</li>
+ <li><strong>StudioTips</strong> - Using the <strong>StudioTips Browser</strong> go through all the topics and demos in StudioTips. There is a lot of practical advice, tips and tricks, and code saving ideas in StudioTips. Why not learn from the experience of others developers.</li>
+ <li><strong>Purchase Tech Support</strong> - You need tech support for those times when you just can't solve a problem. I have found Omnis Tech Support to be very knowledgable and very responsive. Sometimes it turns out that the problem I'm experiencing is a bug and they can offer me a workaround and the bug is fixed in the next version. Think about, if you waste a couple days trying to solve a problem which Tech Support could have answered for you with a single email, that quickly starts to pay for the cost of tech support.</li>
+ <li><strong>Attend an Omnis Developers Conference</strong> - The cost of attending the conference is peanuts compared to the time you'll save in writing code. I hesitantly attended my first Omnis Developers conference in Denver, feeling very insecure about my lack of knowlegdge. I came back a changed programmer. Through the sessions and off-line discussions my eyes were opened to so many different things. The Omnis community is <strong>very</strong> helpful. I haven't met anyone unwilling to help. We've all <em>been there</em> and have been helped by others, so we know how important it is to help each other.</li>
+ <li><strong>Read Books on OOP</strong> - If you don't have any object-oriented programming training or experience you have got to make a pardigm shift in your brain in order to think and code in an object-oriented style. I'm still learning, and still reading. Keep feeding your brain with new information. It takes year of learning, one layer at at time before you really start to think in object-oriented terms. When you do, you start to see how complex, fragile, and hard to maintain the old structured style of writing code really is.</li>
+ <li>Join the Omnis Developers Mail List - I joined the Omnis developers list once, couldn't understand most of what I read, and unsubscribed within 3 months. After attending my first Omnis conference I gave it another shot and subscribed again. Now the Omnis developers list is where I learn the most. It is a tremendously helpful community. Even if you don't submit questions and just lurk, you can learn a lot. Participating is even better. Don't worry about asking a dumb question. Before long, you'll be answering questions from other developers on the list. As you advance with Omnis Studio, you'll start to grasp deeper and deeper concepts and apply more and more of them to your own application.</li>
+ <li><strong>Establish a Good Consistent Naming Convention</strong> - Every programmer has their own naming conventions with their own merits. If you are coming from Classic to Studio there is a whole batch of new ingredients to add to the mix and you might need to rethink and add to your current naming conventions. It took me 5 years to work out my current naming conventions. They continue to evolve as I see code from other developers. If you are starting Omnis Studio or your naming conventions are still in flux, take a good look at the <strong>Naming Conventions</strong> section in StudioTips... print it and keep it handy. Take what you like, change what you don't like.</li>
+ <li><strong>Comment Your Code</strong> - Writing StudioTips and StudioWorks forced me to think in terms of other developers looking at my code. This discipline is helping me be more diligent at commenting the code in my own applications ... and it pays back when I'm modifying that code 6-12 months later. </li>
+ <li><strong>Read the Manuals Again</strong> - After a year, it's a good idea to go back and read the manuals again. The stuff that went over your head on the first read, should make sense now. And you'll pick up a ton of details that you missed or had forgotten.</li>
+</ol>So dig in, have fun, and keep a positive attitude! Programming has got to be one of the best jobs on the plant... and with an amazing tool like Omnis Studio... it just doesn't get any better!
+
+<h3 id="problemsolving" name="problemsolving">Problem Solving</h3>
+<p>There have been days where I have been 10 feet (3 meters) deep in my own code, trying for hours on end to solve a problem. Window events and report behavior would make me crazy some days. Changing one thing would cause something else to fail and around and around I would go.</p>
+<p>Looking through the manuals, looking through the F1 Help, failed to shed any light on the situation.</p>
+<p>One of the things that I found works good is to create a brand new demo library to isolate the problem.</p>
+<p>You know the routine, create a new library, create a new window, or object, or whatever it is. Recreate the situation from the ground up.</p>
+<p>It's amazing how many times this has solved the problem. And if it doesn't, you've got a demo library ready to send to Tech Support (or another developer) for them to review and suggest the solution.</p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>If your demo uses a list, a quick way to build a demo list is to use <code>$makelist</code>. The following line of code, creates a 3 column list which you can sort, add, delete, rename, etc.<br>
+<br>
+<code><br>
+; Quick way to create a 3 column list for testing purposes.<br>
+Do $clib.$classes.$makelist($ref().$name,$ref.$classtype,$ref.$moddate) Returns List<br>
+</code><br>
+<br>
+You can either refer to the columns using the column aliases <code>C1,C2,C3</code> or assign new names to the columns.</p>
+</aside>
+
+<h3 id="studioworks" name="studioworks">StudioWorks</h3>
+Take a look at StudioWorks, it give you a head start on writing a new application and it comes with years of Omnis Studio experience. A lot of the trial and error work is already done for you. StudioWorks will pay you back within the first year, if you are willing to budget the time it takes to learn Omnis Studio and get your head inside StudioWorks.
+
+<h3 id="conversionfromclassic" name="conversionfromclassic">Conversion from Classic</h3>
+<p>To convert or not to convert? That is the question.</p>
+<p>I had an application in Omnis Classic which I had to move to Omnis Studio. I decide to write it from scratch in Omnis Studio. Running the Classic to Studio converter is quicker in the short run, but in the long run, writing from scratch is more efficient. Had I converted my Classic application, I'd still be spending time getting rid of the old Classic <em>skeletons</em> hiding in my new application.</p>
+<p>You can not write object-oriented programming code in Omnis Classic. Omnis Studio is an object-oriented programming development tool. If you convert an Omnis Classic app to Omnis Studio using the converter tool you will end up with a pile of non object-oriented programming code running inside of an object-oriented programming development tool.</p>
+<p>How many opportunties will you get to make a clean, fresh start at rewriting your application? Moving from Omnis Classic to Omnis Studio is your chance.</p>
+If you aren't already using SQL, do yourself a favor and jump to SQL at the same time. Take a look at StudioWorks, it will make the move from Omnis Classic to Omnis Studio, object-oriented programming, and SQL much easier to accomplish.
+
+<h2 id="hottipsandtricks" name="hottipsandtricks">Hot Tips and Tricks</h2>
+This section lists my favorite tips and tricks. The tips and tricks are in alphabetic order (Not rated from best to least.)
+
+<h3 id="breakintookmessage" name="breakintookmessage">Break into OK Message</h3>
+<p>You can break into the method editor and continue stepping through the code from any <code>OK, Yes/No, No/Yes, Prompt for Input</code> dialog window.</p>
+<p>When the prompt dialog window is open, depending on your platform press the following key(s):</p>
+<ul>
+ <li>Mac platform - <kbd>Cmnd+Opt+Delete</kbd> </li>
+ <li>Windows platform - <kbd>Break</kbd></li>
+</ul><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Use OK messages to assist with debugging by adding OK messages into your code which report the method being executed and the values you want to watch. Run the process you are trying to debug and at any one of the OK messages you can break into the code and continue stepping through the code in the method editor.<br>
+<br>
+I like to include <code>@DEBUG</code> in the title of any debug OK messages so that I can easily search for <code>@DEBUG</code> to find and remove them later on.</p>
+</aside>In the <strong>StudioTips Browser</strong> click the <strong>Run Demo</strong> button and trying breaking into the demo code.
+
+<h3 id="changeomniscommand" name="changeomniscommand">Change Omnis Command</h3>
+<p>You can change some of the Omnis commands without losing the calculations or text which you've entered. You can:</p>
+<ul>
+ <li>Change between <code>If calculation</code> and <code>Else if calculation</code>.</li>
+ <li>Change a prompt message between <code>OK message</code>, <code>Yes/No message</code>, and <code>No/Yes Message</code></li>
+ <li>Change between <code>Calculate</code> and <code>Do</code>.</li>
+</ul>You simply select the line of code in the method editor and then click on the <em>other</em> Omnis command in the commands list. Omnis Studio switches the command while retaining the text you've entered.
+
+<h3 id="changevariablescope" name="changevariablescope">Change Variable Scope</h3>
+<p>You can change the scope of any variable by dragging it from one tab pane to another tab pane of the <strong>Variables</strong> pane in the method editor.</p>
+<p>If you are decreasing the scope from a class or instance variable to a local or parameter variable you might get a message that tells you that the scope can't be changed while the class is open. If this occurs use the <strong>Window</strong> menu to <strong>Close Others</strong>, then try again.</p>
+<p>If you are decreasing the scope of a variable it can't be in more than one method and you must have that one method selected at the time you decrease the scope.</p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>If you are changing the scope of a class variable or instance variable, make sure you don't have any subclasses which are using that variable! The subclass methods will not be aware of the change. The next time you look at the subclass method, those variables will be prefixed with <code>$cinst.</code> and your subclass method code will be broken.</p>
+</aside><p>A situation where this trick comes in useful, is if you have a very long method which you want to break down into several submethods in the same class, or even into a separate object class.</p>
+<ol>
+ <li>Select and copy a block of the long method to the clipboard</li>
+ <li>Create the submethod and paste in the code.</li>
+ <li>Look at the local variables in the variable pane and decide which local variables need to become parameters to be send to the submethod. </li>
+ <li>Add a letter <code>p</code> prefix to the local variable name. (if you follow this naming convention).</li>
+ <li>Drag the local variable to the <strong>Parameter</strong> variables pane.</li>
+ <li>If you following the coding convention of always returning something from a method, a value or a true or false flag, at the end of the method add a <code>Quit method Returns FlagOrValue</code>.</li>
+ <li>Back in the long method, delete the copied code and replace it with:<br>
+<br>
+<code>Do method newMethodName(parameters) Returns RetFlagOrValue</code></li>
+</ol>
+
+<h3 id="chromacoding" name="chromacoding">ChromaCoding</h3>
+<p>Omnis Studio notation methods displays in <em>plain brown text</em> in the method editor.</p>
+<p>Custom methods display in <em>bold green text</em> in the method editor.</p>
+<p>If you misspell an Omnis Studio notation method it displays in bold green text. Once you pick up on this you can immediately notice if you've correctly or incorrectly typed an Omnis Studio notation method.</p>
+<pre class="code-block"><code>; $doesfileexist is displayed in plain brown text.
+
+Do FileOps.$doesfileexist(Path) Returns bFileExists
+
+
+
+; Misspelled $doesfilexist (missing the double 'ee') is displayed in bold green text.
+
+Do FileOps.$doesfilexist(Path) Returns bFileExists</code></pre>
+
+<h3 id="copyfieldproperties" name="copyfieldproperties">Copy Field Properties</h3>
+<p>I use this trick a lot if I decide to change a <code>kEntry</code> field to a <code>kMaskedEntry</code> field or a <code>kMultiline</code> field.</p>
+<ol>
+ <li>Select the <code>kEntry</code> field.</li>
+ <li>Press <kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Right-click in the blank area of the <strong>Property Manager</strong> window below the last property and select <strong>Copy Properties</strong>. This copies the field's properties to the clipboard.</li>
+ <li>Move the <code>kEntry</code> field away from its current location on the window.</li>
+ <li>Drag a <code>kMaskedEntry</code> or <code>kMultiline</code> entry field out of the <strong>Component Store</strong> anywhere onto your window class. The field will be selected.</li>
+ <li>Right-click in the blank area of the <strong>Property Manager</strong> window and select <strong>Paste Properties</strong>. A warning message appear, click <strong>Yes</strong>. All of the applicable properties from the original <code>kEntry</code> field will be copied to the selected field. The field will move to the exact location of the <code>kEntry</code> field before you moved it. (That's why we moved the kEntry field after copying the properties.)</li>
+ <li>If there are any methods behind the <code>kEntry</code> field, you will need to copy and paste those methods to the new field.</li>
+ <li>Delete the <code>kEntry</code> field.</li>
+</ol>
+
+<h3 id="currentnotation" name="currentnotation">Current Notation</h3>
+When and wherever possible and applicable use <code>$clib, $cinst, $class, $cclass. $cobj, $cfield, $cmethod, $crecipient, $ctask, $cwind, $topwind</code> in your notation. Your notation strings will be much shorter and much more flexible. See the <strong>Notation</strong> section under the <strong>StudioTips</strong> group.
+
+<h3 id="cyclethroughwindows" name="cyclethroughwindows">Cycle Through Windows</h3>
+<p>You can cycle through the open IDE windows using a shortcut key combination.</p>
+<ul>
+ <li>Mac platform - <kbd>Cmnd+`</kbd> (backquote character)</li>
+ <li>Windows platform - Does anyone know the key combination?</li>
+</ul>This is very handy when you have multiple method editor windows open and are comparing or copy and pasting code from one class to another.
+
+<h3 id="dragcopyfields" name="dragcopyfields">Drag Copy Fields</h3>
+<p>You probably already know about this trick because it is used in lots of drawing program... but in case you don't here it is.</p>
+<p>To copy an existing field in a window.</p>
+<ol>
+ <li>Select the field(s).</li>
+ <li>Hold down the <strong>Ctrl</strong> key (Windows) or the <strong>Opt</strong> key (Mac).</li>
+ <li>Drag the field(s) to a new location on the window. When you release the mouse Omnis Studio <strong>copies</strong> the dragged field(s) to the new location.</li>
+</ol>
+
+<h3 id="editcodeastext" name="editcodeastext">Edit Code as Text</h3>
+<p>You can commnet out a line of code in the method editor, edit the code as text, and then uncomment the line of code.</p>
+<p>A couple of situations where I use this trick:</p>
+<ul>
+ <li>Change <code>Do method $MethodName</code> to <code>Do $cinst.$MethodName</code></li>
+ <li>Change <code>Do List.$search(...</code> to <code>If List.$search(...</code></li>
+</ul>
+<p>The steps for editing code as text are shown in the following example.</p>
+<ol>
+ <li>Select the line of code you wish to edit.<br>
+<br>
+<pre class="code-block"><code>Do iList.$search($ref.ColName=Value,1,0,0,0) Returns LineNum
+
+If LineNum
+
+   ; Do something
+
+End If</code></pre>
+</li>
+ <li>Press <kbd>Ctrl/Cmnd+;</kbd> to comment out the code.<br>
+<br>
+<pre class="code-block"><code>; Do iList.$search($ref.ColName=Value,1,0,0,0) Returns LineNum</code></pre>
+</li>
+ <li>Change the commented out code.<br>
+<br>
+<pre class="code-block"><code>; If iList.$search($ref.ColName=Value,1,0,0,0)</code></pre>
+</li>
+ <li>Press <kbd>Ctrl/Cmnd+:</kbd> to uncomment the code.<br>
+<br>
+<pre class="code-block"><code>If iList.$search($ref.ColName=Value,1,0,0,0)
+
+   ; Do something
+
+End If</code></pre>
+</li>
+</ol>
+
+<h3 id="f9catalog" name="f9catalog">F9 Catalog</h3>
+<p>The <strong>F9 Catalog</strong> is <strong>loaded</strong> with <strong>Constants</strong>, <strong>Functions</strong>, and other goodies which you need to know about when writing code. A very cool feature of the <strong>Functions</strong> is that you can drag any function along with its parameters directly into your code.</p>
+Be sure you have tooltips enabled! Hovering over a function or other item displays a tooltiip with more information. Right-click on the <strong>Catalog</strong> to set it and then right-click and <strong>Save Window Setup</strong> after you have it set.
+
+<h3 id="findandreplaceselectedlin" name="findandreplaceselectedlin">Find and Replace Selected Lines</h3>
+<p>You can use the Omnis Studio Find and Replace tool on selected lines in the method editor. As situation where I use this trick is if I copy a block of code from one method to another, but after copying the code I see that one of the variables used in the pasted in section of code needs to be change to the name of a local variable already included in the existing method. The steps for changing the variable name in pasted section of code area as follows:</p>
+<ol>
+ <li>Select the pasted in lines of code in the code list of the method editor.</li>
+ <li>Press <kbd>Ctrl/Cmnd+F</kbd> to open the <strong>Find and Replace</strong> window.</li>
+ <li>Enter the old variable name in the <strong>Find</strong> field.</li>
+ <li>Enter the new variable name in the <strong>Replace</strong> field.</li>
+ <li>Check the following checkboxes: <strong>Match whole words only, Use selected method, Select lines only</strong>.</li>
+ <li>Click the <strong>Replace All</strong> button.</li>
+</ol>
+<p>Find and relace selected lines... a handy feature of OMST!</p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>You can remove selected <strong>Find and Replace</strong> log lines by right-clicking and selecting <strong>Delete Selected Lines</strong>.</p>
+</aside>
+
+<h3 id="incorrectvariablecase" name="incorrectvariablecase">Incorrect Variable Case</h3>
+<p>After you enter a line of code Omnis Studio automatically corrects the case (upper or lower) of any characters in variables you type in your code to match the declared variable.</p>
+<p>If you have variable named <code>iBooksList</code> and you enter <code>ibookslist</code> in your code, Omnis Studio will change <code>ibookslist</code> to <code>iBooksList</code> after you press the <strong>Enter</strong> key or move to a different line in the code list.</p>
+<p>If you are editing an existing line of code, you can <em>intentionally</em> type the variable name in all lower case characters and then watch as you press the <kbd>Enter</kbd> key to make sure Omnis Studio changes the case. If the case is changed you know you've correctly entered the variable name.</p>
+<pre class="code-block"><code>; There is no variable declared named 'iBookList' (singular)
+
+Do ibooklist.$search(kTrue)
+
+
+
+; There is a variable named 'iBooksList' plural.
+
+; After I change 'ibooklist' to 'ibookslist' and press the Enter key
+
+; Omnis changes the case to match the declared variable.
+
+Do iBooksList.$search(kTrue)</code></pre>
+
+<h3 id="interfacemanager" name="interfacemanager">Interface Manager</h3>
+<p>If you aren't using the <strong>Interface Manager</strong>, then you are missing a powerful tool in Omnis Studio which can assist you greatly in writing your code.</p>
+<p>The <strong>Interface Manager</strong> lets you look at all the public methods of a class, their parameters, and description.</p>
+<p>You can drag methods from the <strong>Interface Manager</strong> directly into your code along with the list of parameters.</p>
+To learn more, go throught the StudioTips <strong>Tutorials</strong>. The time you take to go through the tutorials will pay back in the time you save over the next month of writing your own code.
+
+<h3 id="jumptoline" name="jumptoline">Jump to Line</h3>
+<p>Omnis Studio allows you to find and jump to lines of interest in the <strong>Trace Log</strong> list, <strong>Find &amp; Replace</strong> list, and <strong>Omnis Commands</strong> list:</p>
+<ol>
+ <li>First, click in the list to move the focus to the list.</li>
+ <li>Type an asterisk followed by the search criteria (Example: <kbd>*do m, *$add</kbd>). The line containing the first occurrence will immediately be selected.</li>
+ <li>Use the plus (+) or minus signs (-) to move to the next or previous occurrence.</li>
+ <li>A single press of the backspace key, or clicking again in the list will reset the search.</li>
+ <li>You can use wild cards any number of times as in <kbd>*$active*kfalse</kbd></li>
+</ol>
+
+<h3 id="jumptosuperclassmethod" name="jumptosuperclassmethod">Jump to Superclass Method</h3>
+<p>If are in the method editor of a sublcass and want to look at the code in the superclass here are a few tricks for getting to the superclass method.</p>
+<ol>
+ <li>If the subclass method is not yet overridden, simple double-click anywhere in code list of the method editor. Omnis Studio will open a new method editor window with the superclass method selected. After viewing or editing the superclass method, you can simply close the method editor window to return to the subclass method.</li>
+ <li>If the subclass method is overridden and you have a <code>Do inherited</code> Omnis command anywhere in the subclass method, select the <code>Do inherited</code> line in the code list and press <kbd>F8</kbd>. Omnis Studio will open a new method editor window with the superclass method selected. After viewing or editing the superclass method, you can simply close the method editor window to return to the subclass method.<br>
+<br>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>If I don't have a <code>Do inherited</code> in the overridden method code, I will often add one at the end of the method <strong>after</strong> a <code>Quit method</code> command.<br>
+<br>
+<code><br>
+; Subclass method code of an overridden superclass method.<br>
+Do iList.$definefromsqlclass('SomeTableClass')<br>
+<br>
+Quit method kTrue<br>
+<br>
+; Include this line AFTER the Quit method.<br>
+Do inherited <br>
+; Select the above line and press F8 to jump to superclass method.<br>
+</code></p>
+</aside></li>
+</ol>
+
+<h3 id="menusonthefly" name="menusonthefly">Menus on-the-fly</h3>
+Instead of creating a menu class and manually adding menu lines for each and every menu in your application, create all your menus on-the-fly! See the <strong>Menus</strong> section in the <strong>StudioTips - GUI</strong> group.
+
+<h3 id="movingfieldstoadifferentt" name="movingfieldstoadifferentt">Moving Fields to a Different Tab</h3>
+<p>If you want to move some of the field from one tab to another tab of a tab pane object.</p>
+<ol>
+ <li>Select the fields you want to move.</li>
+ <li>Drag the fields so that the mouse pointer is over the tab you want to move the fields to.</li>
+ <li>Press the Ctrl/Cmnd key and Omnis Studio will switch the tab pane to that tab without deselecting your fields.</li>
+ <li>Continue dragging the fields to the location you want them on the now current tab and then release the mouse button.</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>If you hold down the Ctrl/Opt key while dragging the fields, they will be <strong>copied</strong> to the other tab.</p>
+</aside>
+
+<h3 id="notationerrorsandcando" name="notationerrorsandcando">Notation Errors and $cando</h3>
+<p>If you want to catch errors in your notation be sure to set the library preference <code>$reportnotationerrors</code> to <code>kTrue</code> for <strong>every</strong> one of your libraries.</p>
+<p>If you have calls to custom methods which may or may not exist, use <code>$cando</code> to test for the existence of the method before calling it. This will avoid hitting a notation error for those optional custom method calls.</p>
+<pre class="code-block"><code>; Optional call to a custom method which might not exist.
+
+If $cinst.$OptionalCustomMethod.$cando
+
+   Do $cinst.$OptionalCustomMethod() Returns FlagOK
+
+End If</code></pre>
+
+<h3 id="notationhelper" name="notationhelper">Notation Helper</h3>
+<p>Set the notation helper to respond really, really, fast so that you don't have to pause for it to help you when writing your code.</p>
+<ol>
+ <li>Open Omnis Studio <strong>Preferences</strong></li>
+ <li>Select the <strong>General</strong> tab.</li>
+ <li>Set <code>$notationhelptimer</code> to <kbd>50</kbd></li>
+</ol>This tip speeds up my coding, reduces typos, and saves me a <strong>lot</strong> of keystrokes!
+
+<h3 id="notationinspector" name="notationinspector">Notation Inspector</h3>
+<p>If you aren't using the <strong>F4 Notation Inspector</strong>, then you are missing one of the more powerful tools in Omnis Studio which can assist you in writing your code. Coupled with the <strong>F6 Property Manager</strong> they a great team. The Notation Inspector lets you brower everything in your Omnis Studio application and the <strong>F6 Property Manange</strong>r tells you all the methods and properties for anything you select in the <strong>Notation Inspector</strong>.</p>
+<p>You can drag properties or methods from the <strong>Property Manager</strong> directly into your methods.</p>
+To learn more, go throught the StudioTips <strong>Tutorials</strong>. The time you take to go through the tutorials will pay back in the time you save over the next month of writing your own code.
+
+<h3 id="pingmethod" name="pingmethod">Ping Method</h3>
+<p>I like to include the following <code>$ping</code> method in the class methods of all my object, window, and table classes.</p>
+<pre class="code-block"><code>; Return true. Open OK message if not(pbSilent).
+
+If not(pbSilent)
+
+   OK message Ping (Icon) {$ping message received by... ////$lib: [$cclass.$lib().$name] ////$cclass: [$cclass().$name] ////$cinst: [$cinst().$name] ////$container: [$cinst.$container().$name]}
+
+End If
+
+Quit method kTrue</code></pre>
+<p>If you are debugging and want to test sending a message to a class instance the <code>$ping</code> method is a handy way to jump into the class instance's class methods.</p>
+<pre class="code-block"><code>Do $clib.$windows.wWinClassName.$openonce() Returns rWin
+
+If rWin
+
+   
+
+   ; Test sending a ping message to the window.
+
+   Do rWin.$ping() Returns FlagOK
+
+   
+
+End If</code></pre>
+<p>I sometimes use the <code>$ping</code> method with the <code>pbSilent</code> parameter set to <code>kTrue</code> in order to test for a valid instance in my runtime code as follows:</p>
+<pre class="code-block"><code>; Dynamically point a variable to an object class instance.
+
+Do $clib.$objects.oObjectName.$new() Returns oObjInst
+
+
+
+; Test for a valid instance using the $ping method.
+
+Do oObjInst.$ping(kTrue) Returns FlagOK
+
+If not(FlagOK)
+
+   OK message Error (Icon) {Unable to $ping the object instance.}
+
+Else
+
+   ; Continue
+
+End If
+
+Quit method Flag</code></pre>
+
+<h3 id="programmertests" name="programmertests">Programmer Tests</h3>
+<p>The StudioTips <strong>Tips</strong> menu has some handy menu lines which you can use for testing code.</p>
+<ol>
+ <li><strong>Programmer Test Method</strong> - selecting this menu line takes you too a <code>Breakpoint</code> in the menu's <code>$event</code> method. Write any test code you below the <code>Breakpoint</code> and the run the code.</li>
+ <li><strong>Programmer Test Window</strong> - selecting this menu line opens the <code>wProgrammerTests</code> window class where you can drag fields from the <strong>Component Store</strong> and test various window related objects and methods.</li>
+</ol>Consider both of these programmer test menu lines as your code testing scratch pad. Alway nearby and ready to use!
+
+<h3 id="pushbuttonshiftclickbreak" name="pushbuttonshiftclickbreak">Pushbutton Shift+Click Breakpoint</h3>
+<p>This trick is great a great help for developer testing and debugging! I put the following code in the <code>$event</code> method of all my pushbuttons.</p>
+<pre class="code-block"><code>On evClick
+
+If #SHIFT
+
+   Breakpoint
+
+End If</code></pre>
+<p>This allows me to hold the shift key down when I click on any pushbutton or toolbar button and very easily break in and start stepping through the code.</p>
+<p>To save having to copy and paste the code into each pushbutton, you can add the code to the pushbutton in your <strong>Component Store</strong> as follows:</p>
+<ol>
+ <li>Select and double-click any window class in the <strong>F2 Browser</strong>.</li>
+ <li>Press <kbd>F3</kbd> to open the <strong>Component Store</strong>.</li>
+ <li>Right-click anywhere on the <strong>Component Store</strong> window &gt; select <strong>Show Component Library in Browser</strong>.</li>
+ <li>F2 Browser &gt; select ComponentStore library &gt; double-click the <code>_FieldComponents</code> window class.</li>
+ <li>Double-click the <strong>Push button</strong> field to get to the field methods.</li>
+ <li>Enter the following code in the <code>$event</code> method of the <strong>Push button</strong> field.<br>
+<br>
+<pre class="code-block"><code>On evClick
+
+If #SHIFT
+
+   Breakpoint
+
+End If</code></pre>
+</li>
+ <li>Close the <strong>Method Editor</strong>. </li>
+ <li>Close the <code>_FieldComponents</code> window class.</li>
+ <li>Click the <strong>Hide Component Store</strong> button in the <strong>F2 Browser</strong>.</li>
+</ol>
+<p>The next pushbutton you drag out of the <strong>Component Store</strong> will include the code you just added to the <code>$event</code> method.</p>
+<p>I also include the <code>If #SHIFT Breakpoint End if</code> code in the <code>$event</code> method of my tab pane objects, just after <code>On evTabSelected</code>. This allows me to break into my code by shift+clicking on a tab.</p>
+<p>An extension of this trick is to include on all your window classes a tiny <strong>Programmer Test</strong> pushbutton which is only visible to developers. You add a <code>$construct</code> method to the pushbutton and put the following code in the button to hide it from non-developers.</p>
+<pre class="code-block"><code>; $construct method of Programmer Test pushbutton
+
+; Hide the pushbutton from non-developers.
+
+If sys(2)&lt;&gt;1
+
+   Do $cfield.$visible.$assign(kFalse)
+
+End If</code></pre>
+
+<h3 id="selectingfieldsinacontain" name="selectingfieldsinacontain">Selecting Fields in a Container</h3>
+<p>Trying to select a group of fields which are inside a container field (Paged Pane, Tab Pane, Group Box, Scrollbox) can be a real pain. If you try to drag a rectangle marque around the fields, the container field gets selected and you never get a chance to draw the marque rectangle around the fields inside the container.</p>
+Hold down the Ctrl/Cmnd key and you will be able to drag a marque around the field inside the container field without selecting the container field.
+
+<h3 id="topwindowmethods" name="topwindowmethods">Top Window Methods</h3>
+<p>Do you ever want to get to the methods of a window instance without breaking the instance?</p>
+<p>The StudioTips <strong>Top Window Methods</strong> menu line in the <strong>Tips</strong> menu does this for you.</p>
+<p>If you are reading this tip in the <strong>StudioTips Browser</strong>, press <kbd>Ctrl/Cmnd+Shift+T</kbd> right now. This is the shortcut key combination for the <strong>Top Window Methods</strong> menu line. (Think of it as an alternate to Ctrl/Cmnd+T)</p>
+Once you are <em>behind</em> the window instance, you can select a method, set a red breakpoint, then close the method editor and run the method from the instance. When code execution reaches the red breakpoint the method editor will open at that point and you can continue stepping through the code.
+
+<h2 id="books" name="books">Books</h2>
+<p>Someone once told me, if you read books and information about your area of work for 30 minutes a day, you can become an expert in your field within 2 years. At the rate of change in the computer industry I'm not sure we can ever catch up, but the suggestion makes a lot of sense.</p>
+<p>Why bother figuring out things the hard way, when there is so much good information out there to help you learn so much quicker?</p>
+<p>This books section lists books which I've read and recommend for Omnis Studio developers.</p>
+If you have a book which you recommend as good reading for Omnis Studio programmers, please send me an email along with your review comments.
+
+<h3 id="codecomplete" name="codecomplete">Code Complete</h3>
+* <strong>Code Complete</strong> written by Steve McConnell is <em>required reading</em> for any programmer. This book is filled with nuggets of excellent suggestions from a developer who has been around a long time and studied the code. The good, the bad, and the ugly. The information in this book is not specific to any language, so it can easily be be applied to the code we write in Omnis Studio. The naming conventions and coding style which I use have been heavily influenced by Steve McConnell. This is a book I've read more than once.
+
+<h3 id="databasedesignformeremort" name="databasedesignformeremort">Database Design for Mere Mortals</h3>
+* <strong>Database Design for Mere Mortals (A Hands on Guide to Relational Database Design)</strong> by Michael J. Hernandez is great for developers who don't have formal database design training. If you are new to SQL, read this book before reading any books on SQL! I sure wish I'd read this book before I wrote my first Omnis Studio application. Michael's step by step approach forces you to take extra time with designing the database. That extra time at the front end more than paid for itself when you write the application. The books is not specific to any database which is good for Omnis Studio developers.
+
+<h3 id="masteringsql" name="masteringsql">Mastering SQL</h3>
+SQL was something I had to learn when moving from Omnis Classic to Omnis Studio. After reading a number of books on SQL I purchased <strong>Mastering SQL</strong> by Martin Gruber. This is the reference book which I turn to when I need to figure out a SQL script. <strong>Mastering SQL</strong> has depth, but doesn't assume too much knowledge on the part of the reader. A nice balance for programmers who are new to SQL.
+
+<h3 id="theobjectprimer" name="theobjectprimer">The Object Primer</h3>
+<p>To use Omnis Studio you need to get your head into object-oriented programming. When I started using Studio I had <strong>no</strong> idea what object-oriented programming was. I flogged around on my own spending a lot of time writing the same type of code as I wrote in Omnis Classic. After my first Omnis conference I decided to learn more about object-oriented programming and picked up some books.</p>
+<p>The switch to object-oriented programming is a paradigm shift of the brain! Object-oriented programming takes discipline. If you don't follow the object-oriented programming principles you will end up with a bunch of messy objects oozing with methods and parameters. Take the time to read and re-read object-oriented programming books until you understand it before you write a lot of code. Experiment and play around with objects, public methods, private methods. Take some training courses and talk to people who know object-oriented programming. The StudioWorks framework gives hundreds of Omnis Studio classes which are written using object-oriented programming principles.</p>
+<p>In trying to learn object-oriented programming I purchased and read quite a number of books. Trying to find an object-oriented programming book that doesn't immediately focus on C++ or some other specific language is not easy.</p>
+<p>The book I recommend is <strong>The Object Primer</strong> by Scott Amber. This book takes you through object-oriented programming terminology and designing an object-oriented programming application. A lot of time is spent on design using CRC cards. (Class-Responsibility-Collaborator) I use the CRC cards and find they work well for planning application design and for discussion the structure with clients.</p>
+<p>There is a sequel to this book, also written by Scott Ambler, <strong>Building Object Applications That Work</strong>. If you find the first book helpful, read this one next. A lot of the fuzzy object-oriented understanding gained clarity as I read the second book.</p>
+If you get through those two object-oriented programming books and are up for a real challenge try reading <strong>Design Patterns, Elements of Reusable Object-Oriented Software</strong> by Gamma, Helm, Johnson, Vlissides. This book is a tough read. The first time I tried to read the book, I gave up half way through. The second attempt, a couple years later, more of the book was understandable for me. You need to have a decent amount of object-oriented programming experience and understanding before you tackle the <strong>Design Patterns</strong> book.
+
+<h2 id="omnisorganizations" name="omnisorganizations">Omnis Organizations</h2>
+<p>This section provides information on the various Omnis related organizations and resources that are helpful to Omnis developers around the world.</p>
+If you know of an Omnis organization or resource that should be added to this section, email it to me.
+
+<h3 id="euromnis" name="euromnis">EurOmnis</h3>
+EurOmnis hosts the annual European Omnis developers conference. What an incredible conference! It is well worth the time and registration fee! I would encourage anyone to attend EurOmnis if you can.
+
+<h3 id="omnisdeveloperslist" name="omnisdeveloperslist">Omnis Developers List</h3>
+<p>The Omnis Developers List is a great place to learn about developing with Omnis Studio. I could not have learned Omnis Studio to the level I'm at today without the Omnis Developer list. The list is an invaluable resource to the Omnis Studio developer... and its free!</p>
+<p>To subsrcibe to the list go to <a href="http://www.omniscentral.com/">http://www.omniscentral.com</a></p>
+<p>When making a new posting to the Omnis Developers list you will be appreciated by others if you classify your email by prefixing the subject of your message with one of the following prefixes:</p>
+<ul>
+ <li><code>O7:</code> Omnis 7 (Omnis Classic)</li>
+ <li><code>O$:</code> Omnis Studio</li>
+ <li><code>W$:</code> Omnis Studio web</li>
+ <li><code>OT:</code> Off topic</li>
+ <li><code>JOB:</code> Employment opportunities</li>
+ <li><code>ADV:</code> Product Advertising (if you must)</li>
+</ul>
+<p>Example subject: <code>O$: Trapping NULLS</code></p>
+<p>Using prefixes allows your fellow Omnis developers to quickly sift through their email. Many developers set up 'Filters or Rules' in their email program will automatically delete the subjects they don't want to read, and move others into the appropriate folders/mailboxes.</p>
+<p>Please be sure to type the letter 'Oh', not the number 'zer0' in the prefixes. They might look the same, but filters consider them different - we're programmers, we should know that, eh!</p>
+<p>The Omnis Developers list volume can be a high volume list - up to 100 messages per day. The following is a list of guidelines that will make every list member's life a little easier and more productive.</p>
+<ol>
+ <li>Rember to include the subject and use the correct subject prefix.</li>
+ <li>Limit messages to one subject. If you have more than one question post them one per message. You stand a better chance of getting answers to all of your questions.</li>
+ <li>Be sure to include the version of Omnis you are using if you are on an older version. Stating the hardware platform and OS is a good practice as that might be relevant to the problem or solution.</li>
+ <li>When the subject of a thread changes, change the subject line. <br>
+e.g. <kbd>OT: Apple's Resurgence (was Mac OS X Released)</kbd></li>
+ <li>When you reply to a posting edit the amount of material you quote to the amount needed to understand your reply. Remove extra text and other signature info that isn't needed.</li>
+ <li>Never, ever, attach a file to an email message going to the list.</li>
+ <li>When someone posts an offer (e.g some code, a library, a utility) your reply asking for a copy should go directly to the person not the list.</li>
+ <li>Personal banter is fine. Just remember to change the subject line. Consider private mail.</li>
+ <li>To save yourself embarrassment remember replies always go back to the list. If you meant for the reply to be private you need to copy the address from the original message, paste it into the <strong>To:</strong> field and delete the mail list address.</li>
+ <li>If you see list messages bouncing don't worry about it. The list mom will see them too and delete the bad address from the list. There is no need to send a message to the list mom or to the list.</li>
+ <li>Don't swear or use coarse language on the list. </li>
+ <li>Don't make statements that make others feel stupid. We're all learning. Let's keep it positive.</li>
+</ol>
+<p>The first list server I used was the Omnis Developer list. From time to time I was puzzled by the acronyms, but too shy to ask. If you want to know the meaning of an acronymn visit <a href="http://www.acronymfinder.com/">www.acronymfinder.com</a>. You simply type in the acronym, click search and in seconds are presented with a list of possible meanings.</p>
+<p>The following are some of the common acronyms used on the Omnis Developer list.</p>
+<ul>
+ <li>BTW (By the way)</li>
+ <li>FYI (For you information)</li>
+ <li>HTH (Hope this helps)</li>
+ <li>FWIW (For what it's worth)</li>
+ <li>IMHO (In my humble opinion)</li>
+ <li>OTOH (On the other hand)</li>
+</ul>A word of caution, there are numerous developers on the list for whom English is a second language. Reading the postings is hard enough without the acronyms. It's probably best to keep the use acronyms to a minimum.
+
+<h3 id="omnistechnicalnewsletter" name="omnistechnicalnewsletter">Omnis Technical Newsletter</h3>
+The Omnis Studio Technical Newsletter contains news, information, technical tips, and trivia about Omnis Studio and other Omnis products. To sign-up for the newsletter go to the <a href="http://www.omnis.net/">Omnis website</a> and search for <strong>Technical Newsletter</strong>.
+
+<h2 id="versions" name="versions">Versions</h2>
+This section describes the changes, fixes, and enhancements that are include with each new release of StudioTips and the StudioTips.
+
+<h3 id="version20080319" name="version20080319">Version 2008-03-19</h3>
+<p>The following is a summary of the key updates included with this version of StudioTips.</p>
+<ol>
+ <li><strong>Search StudioTips</strong> - The search function in StudioTips has been overhauled and enhanced. Enhancements include:</li><ul>
+ <li>StudioTips now <strong>searches all groups</strong>, not just the currently selected group. </li>
+ <li><strong>Fast Searches!</strong> The first time you run a search the StudioTips contents are cached. Subsequent searches are lightning fast.</li>
+ <li><strong>Case-insensitive searches</strong> are now standard.</li>
+ <li><strong>Multiple word or phrase searches</strong> are supported by separating words or phrases with the &amp; character.</li>
+</ul>	<li><strong>Unicode Version of OMST</strong> - StudioTips has been updated to work with the unicode version of Omnis Studio. A separate unicode ready release is now available for download. The only difference in the unicode version is that the libraries have been opened with the unicode version of Omnis Studio and converted to unicode. If you are switching back and forth between unicode and non-unicode you will want to have separate unicode and non-unicode versions of StudioTips on your computer.</li>
+ <li><strong>Unicode Tips</strong> - A section on unicode has been added. All the gotchas that I ran into when debugging StudioTips for the unicode version of Omnis Studio are listed in this new section.</li>
+ <li><strong>Screen Coordinates</strong> - A screen coordinates demo and a set of classes are included with this release. This was a lot of work! If you need to position a window over a field in another window, or if you need to know the screen size including extra monitors on the Mac platform, this information and these new classes are worth twice the price of StudioTips!</li>
+ <li><strong>Platform Folder Paths</strong> - A new object, <code>oPaths_PlatformFolder</code>, is included with this release of StudioTips. You can find it in the <code>tipsBase</code> library. The object returns the path to various standard folders on the current platform. e.g. <span>Desktop</span>, <span>My Documents</span> or <span>Documents</span>, <span>Program Files</span> or <span>Applications</span>, <span>Temp</span> files, User <span>Preferences</span>, etc. The object handles <code>Register DLL</code> differences between the unicode and non-unicode versions of Omnis Studio. Feel free to copy this object to your own applications.</li>
+ <li><strong>FTP</strong> - A section on the Omnis FTP commands has been added. It includes sample code, a demo, and explanation of the new <code>oFTP</code> object class which is available for free to StudioTips members.</li>
+ <li><strong>TCP</strong> - A section on the Omnis TCP commands has been added. Tips, sample code, and demos are include for: <code>TCPName2Addr</code>, <code>TCPPing</code>, and getting <code>whois</code> domain name information. (code snip thanks to Rainer Greim)</li>
+</ol>
+
+<h3 id="version20080319details" name="version20080319details">Version 2008-03-19 Details</h3>
+<p></p><h4 id="tipsbase-modifications">tipsBase - Modifications</h4><p></p>
+<p><code>oFTP/$#About</code> <span>(2008-03-19 Doug K.)</span><br>
+Review all methods and use the local 'logError' method for reporting errors to remove 'errhndlr' dependency. Review all methods and remove early exits.</p>
+<p><code>oFTP/$:FilesList_longformat</code> <span>(2008-03-19 Doug K.)</span><br>
+Removed early exits. Use local 'logError' method for reporting errors to remove 'errhndlr' dependency.</p>
+<p><code>oFTP/$:FilesList_shortformat</code> <span>(2008-03-19 Doug K.)</span><br>
+Removed early exits. Use local 'logError' method for reporting errors.</p>
+<p><code>oFTP/$:PingTimeout</code> <span>(2008-02-06 Doug K.)</span><br>
+Added ping timeout property which can be assigned. Default 15 seconds. If set to zero the pinging the server will be skipped.</p>
+<p><code>oFTP/$:PingTimeout.$assign</code> <span>(2008-02-05 Doug K.)</span><br>
+Added method to allow developers to assign the $:PingTimeout value. If timeout is set to zero then this object skips pinging the server.</p>
+<p><code>oFTP/$connect</code> <span>(2008-03-19 Doug K.)</span><br>
+Use local 'logError' method for reporting errors to remove 'errhndlr' dependency.</p>
+<p><code>oFTP/$initialize</code> <span>(2008-02-06 Doug K.)</span><br>
+Corrected the method description. Remove the sentence that said this method opens a connection with the FTP server as that is no longer true.</p>
+<p><code>oFTP/$initialize</code> <span>(2008-02-06 Doug K.)</span><br>
+Added parameter pPingTimeoutSeconds_opt which can be used to set this object's $:PingTimeout property via the $initialize method.</p>
+<p><code>oFTP/$initialize</code> <span>(2008-03-19 Doug K.)</span><br>
+Added ivar ibInitOK and set it at the end of the initialize method.</p>
+<p><code>oFTP/$pingServer</code> <span>(2008-02-06 Doug K.)</span><br>
+Use the $:PingTimeout value to ping the server. If timeout is zero ping is skipped and zero returned.</p>
+<p><code>oFTP/logError</code> <span>(2008-03-19 Doug K.)</span><br>
+Added local 'logError' and $:ErrorText error handling methods so that this object can be shared independent of tvar 'errhndlr'.</p>
+<p><code>oObjectClassErrorHandlerMethods/$#About</code> <span>(2008-03-19 Doug K.)</span><br>
+Added an error handler template methods object class. The methods can be copied to objects which can operate independent of oErrorHandler and 'errhndlr'.</p>
+<p><code>oPaths_PlatformFolders/$:OmnisStudioFolder</code> <span>(2008-01-02 Doug K.)</span><br>
+Use sys(215), if available, rather than sys(115) to indicate the Omnis Studio executable directory. This ensures that on Vista that we will be in the real 'Program Files' directory for the Omnis Studio executable parent folder.</p>
+<p><code>oPaths_studiotips/$:LogFilesFolderPath</code> <span>(2008-03-05 Doug K.)</span><br>
+Call the new $:PathUserAppPreferenceFolder method. Put the log folder inside that folder.</p>
+<p><code>oPaths_studiotips/$:PathApplicationsFolder</code> <span>(2008-01-02 Doug K.)</span><br>
+Added method which returns the path to the 'Program Files' or 'Applications' directory, based on the operating system.</p>
+<p><code>oPaths_studiotips/$:PathApplicationsFolder</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathOmnisStudioFolder</code> <span>(2008-01-02 Doug K.)</span><br>
+Use sys(215), if available, rather than sys(115) to indicate the Omnis Studio executable directory. This ensures that on Vista that we will be in the real 'Program Files' directory for the Omnis Studio executable parent folder.</p>
+<p><code>oPaths_studiotips/$:PathOmnisStudioFolder</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathProgramFilesFolder</code> <span>(2008-01-02 Doug K.)</span><br>
+Added method which returns the path to the 'Program Files' or 'Applications' directory, based on the operating system.</p>
+<p><code>oPaths_studiotips/$:PathProgramFilesFolder</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathTempFilesFolder</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathUserAppPreferencesFolder</code> <span>(2008-01-10 Doug K.)</span><br>
+Added $:UserAppPreferencesFolder method which returns the path to an 'AppName' folder located inside the $:UserOmnisPreferences folder.</p>
+<p><code>oPaths_studiotips/$:PathUserDesktop</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathUserDocuments</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathUserHome</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/$:PathUserOmnisPreferencesFolder</code> <span>(2008-01-10 Doug K.)</span><br>
+Added $:UserOmnisPreferencesFolder method which returns the path to an 'Omnis' folder located inside the user preferences folder.</p>
+<p><code>oPaths_studiotips/$:PathUserPreferencesFolder</code> <span>(2008-01-10 Doug K.)</span><br>
+Added $:UserAppPreferencesFolder method which replaces this method. Redefined this method to return the path to the base user preferences folder.</p>
+<p><code>oPaths_studiotips/$:PathUserPreferencesFolder</code> <span>(2008-03-12 Doug K.)</span><br>
+Redirect the call to the oPaths_PlatformFolder object class.</p>
+<p><code>oPaths_studiotips/retEnclosedFolderPath</code> <span>(2008-03-17 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oSearchTips/$#About</code> <span>(2008-03-19 Doug K.)</span><br>
+Created an object that specializes in searching StudioTips. Enhancement is to search ALL of the groups, not just the current group.</p>
+<p><code>oSearchTips/$searchTips</code> <span>(2008-03-19 Doug K.)</span><br>
+Modified the search method to copy the groups list and all methods list to class variables and compare them the each time this method is called. Speeds second and more searches.</p>
+<p><code>oStartupTaskVarsTool/$_pingVar</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initializeOnStartup</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_app_prefs</code> <span>(2008-03-05 Doug K.)</span><br>
+Call the new $:PathUserAppPreferencesFolder oPaths method. Removed early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_app_prefs</code> <span>(2008-03-05 Doug K.)</span><br>
+Add exception for unicode. Unicode must have a different df1 data file.</p>
+<p><code>oStartupTaskVarsTool/$initialize_cn</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_codedoctools</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_errlog</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_fn</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_icns</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_local_prefs</code> <span>(2008-03-05 Doug K.)</span><br>
+Call the new $:PathUserAppPreferencesFolder oPaths method. Removed early exits.</p>
+<p><code>oStartupTaskVarsTool/$initialize_local_prefs</code> <span>(2008-03-05 Doug K.)</span><br>
+Add exception for unicode. Unicode must have a different df1 data file.</p>
+<p><code>oStartupTaskVarsTool/$initialize_pths</code> <span>(2008-03-06 Doug K.)</span><br>
+Removed the early exits.</p>
+<p></p><h4 id="studiotips-crossplatform-modifications">StudioTips - Crossplatform - Modifications</h4><p></p>
+<p><code>@00 About ;; Crossplatform/@50 Carriage Returns and Line Feeds</code> <span>(2007-12-18 Doug K.)</span><br>
+Added crossplatform tips on carriage returns and line feeds.</p>
+<p><code>@00 About ;; Crossplatform/@50 Carriage Returns and Line Feeds</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and sample code for using replaceall() to convert all text files to just kCr new line for consistent processing.</p>
+<p></p><h4 id="studiotips-modifications">StudioTips - Modifications</h4><p></p>
+<p><code>@00 Internet/@50 TCPName2Addr</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the TCPName2Addr Omnis command.</p>
+<p><code>@00 Internet/@50 TCPPing</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the TCPPing Omnis command.</p>
+<p><code>@00 Internet/@50 Whois</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the getting whois domain name information using the Omnis TCP commands. Thanks goes to Rainer Greim for the code snip used in this tip.</p>
+<p><code>@00 Reports ;; About/@50 Send to screen - Title</code> <span>(2007-12-03 Doug K)</span><br>
+Added tip for setting the send to screen window title using Omnis command or notation.</p>
+<p><code>@10 Unicode/@00 About</code> <span>(2008-03-12 Doug K.)</span><br>
+Added a new section for Unicode.</p>
+<p><code>@10 Unicode/@05 isunicode() Function</code> <span>(2008-03-12 Doug K.)</span><br>
+Added tip for isunicode() function.</p>
+<p><code>@10 Unicode/@50 Register DLL - Unicode Folder Paths</code> <span>(2008-03-12 Doug K.)</span><br>
+Added tip for Register DLL file paths gotcha with unicode version.</p>
+<p><code>@10 Unicode/@50 sys(2) and Unicode</code> <span>(2008-03-12 Doug K.)</span><br>
+Added tip for sys(2) gotcha with unicode version.</p>
+<p><code>@50 FTP/@00 About</code> <span>(2008-0-19 Doug K.)</span><br>
+Added tip and documentation on FTP commands an the oFTP object class avaiable to StudioTips members.</p>
+<p><code>@50 Sys Functions - Hardware/@50 sys(215) Omnis Executable pathname</code> <span>(2008-01-02 Doug K.)</span><br>
+Added tip and demo for this sys() function added in Omnis Studio 4.3.</p>
+<p><code>@50 TCP/@50 TCPName2Addr</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the TCPName2Addr Omnis command.</p>
+<p><code>@50 TCP/@50 TCPPing</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the TCPPing Omnis command.</p>
+<p><code>@50 TCP/@50 Whois</code> <span>(2008-03-19 Doug K.)</span><br>
+Added tip and demo on the getting whois domain name information using the Omnis TCP commands. Thanks goes to Rainer Greim for the code snip used in this tip.</p>
+<p></p><h4 id="studiotips-gui-modifications">StudioTips - GUI - Modifications</h4><p></p>
+<p><code>@00 Windows ;; About/@60 $framehwnd and $hwnd</code> <span>(2008-03-07 Doug K.)</span><br>
+Added documentation and demo for understanding $framehwnd &amp;amp; $hwnd for windows and objects.</p>
+<p><code>@10 Complex Grids/@50 Complex Grid Field $height</code> <span>(2008-03-07 Doug K.)</span><br>
+Added tip that you can't change the $height property of a field in a complex grid.</p>
+<p><code>@10 Complex Grids/@50 Complex Grid Field $width</code> <span>(2008-03-07 Doug K.)</span><br>
+Added tip that you can't change the $width property of a field in a complex grid.</p>
+<p></p><h4 id="studiotips-sql-modifications">StudioTips - SQL - Modifications</h4><p></p>
+<p><code>@10 MySQL/@50 Create Database</code> <span>(2008-01-22 Doug K.)</span><br>
+Added tip for creating and dropping a database in MySQL.</p>
+<p><code>@11 Installing PostgreSQL on Mac OS X/@15 Install PostgreSQL and pgAdmin</code> <span>(2007-12-11 Doug K per Josh L.)</span><br>
+Correction to the postgres URL. Should be 'postgresqlformac.com'</p>
+<code>@50 phpMyAdmin/@11 Installing PHP on Mac OS X</code> <span>(2008-03-15 Doug K.)</span><br>
+Updated instruction for enabling PHP on Mac OS X to include Mac OS X 10.5
+
+<h3 id="version20071130" name="version20071130">Version 2007-11-30</h3>
+<p>The following is a summary of the key updates included with this version of StudioTips.</p>
+<ol>
+ <li><strong>MySQL</strong> - Added MySQL tips in the <strong>StudioTips - SQL</strong> group. Complete instructions for installing and configuring MySQL on MacOSX.</li>
+ <li><strong>MYSQLDAM Binary Columns Error</strong> - Added MySQL tip in the <strong>StudioTips - SQL</strong> group for solving an error when fetching binary data columns.</li>
+ <li><strong>PostgreSQL</strong> - Added PostgreSQL tips in the <strong>StudioTips - SQL</strong> group. Complete instructions for installing and configuring PostgreSQL on MacOSX. (Thanks to Arts Management)</li>
+ <li><strong>User Preferences</strong> - Changed the preferences path so user preferences are stored in the platform based user preferences folder rather than a<br>
+<span>Preferences</span> folder inside the Omnis folder. Updates were made to the <code>oPaths</code> object.</li>
+ <li><strong>Treelist Methods</strong> - Added <code>$movenode</code> tip for 4.3 release. Replaced $mutlipleselect workaround tip with the new $selected method tip for getting selected nodes.</li>
+ <li><strong>Working Messages</strong> - Added tip and demo on performance problem with redraw working message in loops.</li>
+ <li><strong>Resizeable Windows</strong> - Added <code>kEFposnMenuBar</code> and <code>kEFposnStatusBar</code> to the Resizable Windows demo.</li>
+ <li><strong>Horz and Vert Scroll</strong> - Added tip on converting the <code>$hscroll</code> or <code>$vscroll</code> property to pixels.</li>
+</ol>
+
+<h3 id="version20071130details" name="version20071130details">Version 2007-11-30 Details</h3>
+<p></p><h4 id="tipsbase-modifications-2">tipsBase - Modifications</h4><p></p>
+<p><code>oPaths/$:LogFilesFolderPath</code> <span>(2007-09-04 Doug K.)</span><br>
+Chnaged method so that the 'logs' folder is put in the platform dependent user preferences folder.</p>
+<p><code>oPaths/$:PathUserDesktop</code> <span>(2007-07-04 Doug K.)</span><br>
+Revised to use private methods copied from the StudioTips 'FolderPaths' library.</p>
+<p><code>oPaths/$:PathUserDocuments</code> <span>(2007-07-04 Doug K.)</span><br>
+Revised to use private methods copied from the StudioTips 'FolderPaths' library.</p>
+<p><code>oPaths/$:PathUserHome</code> <span>(2007-07-04 Doug K.)</span><br>
+Revised to use private methods copied from the StudioTips 'FolderPaths' library.</p>
+<p><code>oPaths/$:PathUserPreferencesFolder</code> <span>(2007-07-04 Doug K.)</span><br>
+Added method '$:PathUserPreferencesFolder' which supercedes the poorly named '$:PathPreferencesFolder_user'. The new method uses the platform dependent location for the user preferences folder, not the Omnis Studio folder. By default an /Omnis/[$ctask().$name]/ folder is created inside the platform's 'user preferences' folder. You can override this method in your main library oPaths object to use your own app name for the subfolder(s).</p>
+<p><code>oPaths/$:PathUserPreferencesFolder</code> <span>(2007-07-17 Doug K per request by Mike Matthews)</span><br>
+Use the $:PreferencesParentFolderName method value as the parent folder name, allowing developers to set this in the startupsettings.txt file.</p>
+<p><code>oPaths/$:PathUserPreferencesFolder</code> <span>(2007-07-17 Doug K)</span><br>
+Check for an $:AppName property method in the startup task. If it exists, use the return value as the name for the actual preferences folder.</p>
+<p><code>oPaths/$:PreferencesParentFolderName</code> <span>(2007-07-17 Doug K per request by Mike Matthews.)</span><br>
+Added assignable property method to allow developers to change the 'Omnis' preferences folder name to their own brand name using the startupsettings.txt file or the Startup_Task.</p>
+<p><code>oPaths/$:PreferencesParentFolderName.$assign</code> <span>(2007-07-17 Doug K per request by Mike Matthews.)</span><br>
+Added assignable property method to allow developers to change the 'Omnis' preferences folder name to their own brand name using the startupsettings.txt file or the Startup_Task.</p>
+<p><code>oPaths/trimPath</code> <span>(2007-07-05 Doug K.)</span><br>
+Added new method which trims double quotes off file paths (from Applescript) and trims trailing path delimiters.</p>
+<p></p><h4 id="studiotips-gui-modifications-2">StudioTips - GUI - Modifications</h4><p></p>
+<p><code>@00 Windows ;; About/@50 Resizable Windows</code> <span>(2007-09-12 Doug K.)</span><br>
+Added kEFposnMenuBar and kEFposnStatusBar to the Resizable Windows demo.</p>
+<p><code>@05 Treelist Methods &amp; Properties/@50 $movenode</code> <span>(2007-09-12 Doug K.)</span><br>
+Updated the $movenode tip for v4.3 which uses kMoveNodexxx constants.</p>
+<p><code>@05 Treelist Methods &amp; Properties/@50 $multipleselect</code> <span>(2007-09-12 Doug K.)</span><br>
+Update the tip to include the $selected node property which was introduced in v4.x of Omnis Studio.</p>
+<p><code>@10 Misc/@50 $hscroll &amp; $vscroll</code> <span>(2007-10-22 Doug K.)</span><br>
+Added tip on converting the $hscroll or $vscroll property to pixels.</p>
+<p><code>@11 Tree Node Methods &amp; Properties/@50 $selected</code> <span>(2007-09-12 Doug K.)</span><br>
+Changed the old undocumented $mutlipleselect node property tip to use the proper $selected node property that was introduced in v4.x of Omnis Studio.</p>
+<p><code>@50 Working Messages/@00 About</code> <span>(2007-10-18 Doug K.)</span><br>
+Added tip on working messages.</p>
+<p><code>@50 Working Messages/@50 Speed Tests</code> <span>(2007-10-18 Doug K.)</span><br>
+Added performance tip and demo on working messages.</p>
+<p></p><h4 id="studiotips-sql-modifications-2">StudioTips - SQL - Modifications</h4><p></p>
+<p><code>@10 MySQL/@50 Create my.cnf File</code> <span>(2007-09-12 Doug K.)</span><br>
+Added to for creating a my.cnf file on the Mac OS X platform.</p>
+<p><code>@10 MySQL/@50 Lower Case Table Names</code> <span>(2007-11-28 Doug K.)</span><br>
+Added MySQL tip on setting lower_case_table_name in my.cnf file to avoid export/import headaches.</p>
+<p><code>@10 MySQL/@50 Problems with Blobs</code> <span>(2007-11-30 Doug K.)</span><br>
+Added tip about problems with binary data and the MySQLDAM and the solution.</p>
+<p><code>@10 MySQL/@50 Stop/Start MySQL server</code> <span>(2007-11-28 Doug K.)</span><br>
+Added MySQL tip on for starting and stopping the server from the terminal.</p>
+<p><code>@10 MySQL/@50 Transactions Settings</code> <span>(2007-11-28 Doug K.)</span><br>
+Added MySQL tip on transaction settings in the my.cnf file.</p>
+<p><code>@10 MySQL/@50 Wait Timeout</code> <span>(2007-09-12 Doug K.)</span><br>
+Added tip about MySQL server wait_timeout and setting it in the my.cfg file.</p>
+<p><code>@10 MySQL/@50 mysqldump --no-create-info</code> <span>(2007-11-28 Doug K.)</span><br>
+Added tip on mysqldump without create table info. Handy if you want to import the data to an empty prepared database without constraints.</p>
+<p><code>@10 PostrgeSQL/@00 About</code> <span>(2007-10-19 Doug K per Dave McKeone)</span><br>
+Added new topic for PostgreSQL.</p>
+<p><code>@11 Installing PostgreSQL on Mac OS X/@00 About</code> <span>(2007-11-14 Doug K per Dave McKeone)</span><br>
+Added instructions for installing PostgreSQL on Mac OS X.</p>
+<code>@12 Installing PostgreSQL on Windows/@00 About</code> <span>(2007-10-19 Doug K)</span><br>
+Added new topic for PostgreSQL.
+
+<h3 id="version20070630" name="version20070630">Version 2007-06-30</h3>
+<p>The following is a summary of the key updates included with this version of StudioTips.</p>
+<ol>
+ <li><strong>StudioTips - Crossplatform</strong> - Added a new tips group for crossplatform topics and platform specific items.</li>
+ <li><strong>Bug Fix</strong> Fixed a display text bug related to <code>$separators</code> which affected German and other localized versions of Omnis Studio that use something other than the comma character separator in functions.</li>
+</ol>
+
+<h3 id="version20070630details" name="version20070630details">Version 2007-06-30 Details</h3>
+<h4 id="tipsbase-modifications-3">tipsBase - Modifications</h4>
+<code>Startup_Task/retTipsLibsList</code> <span>(2007-06-13 Doug K per Matthias Henze)</span>
+Added check for the 'tips' prefix on the file name before adding the library to the tips libraries list.
+<code>oCodeDocDisplayMethodDesc/_convertDeepest_</code><ol><ul> <span>(2007-06-11 Doug K. bug reported by Mats Olsson)</span>
+Modified eval string code to be $separators sensitive.
+<code>oCodeDocDisplayMethodDesc/_convertDeepest_</code><ol><ul> <span>(2007-06-12 Doug K.)</span>
+Trim any leading and trailing spaces which may be mixed in with leading and trailing carriage returns.
+<h4 id="version20070630details-2" name="version20070630details">StudioTips - Crossplatform - Modifications</h4>
+<code>@00 About ;; Crossplatform/@00 About</code> <span>(2007-06-06 Doug K.)</span>
+Created a new 'group' in StudioTips dedicated to 'crossplatform' issues and code. Moved 'crossplatform' tips and sample code to the new group.
+<code>@00 About ;; Crossplatform/@50 Call DLL Error Codes</code> <span>(2007-06-06 Doug K per Matthias Henze)</span>
+Added sample code that returns text for various DLL error codes
+<code>@00 About ;; Linux/@50 Preferences Folder - Linux</code> <span>(2007-06-06 Doug K. per Matthias Henze)</span>
+Added tip for getting the path to the preferences folder on the Linux platform as per Matthias Henze.
+<h4 id="studiotips-sql-modifications-3">StudioTips - SQL - Modifications</h4>
+<code>@50 Views/@00 About</code> <span>(2007-06-13 Doug K with information provided by David Weiland.)</span>
+Added exception information for using views to insert, update, delete records.
+
+<h3 id="version20070605" name="version20070605">Version 2007-06-05</h3>
+<p>The following is a summary of the key updates included with this version of StudioTips.</p>
+<ol>
+ <li><strong>Studio JS 202 Tutorial</strong> - A second tutorial has been written for the new web app series tutorials. The tutorial takes you step-by-step through monitoring and recording web app usage. The web monitor created by the Omnis Studio wizard is a visual monitor. If you close the window the web app stats are lost. In the <strong>Studio JS 202</strong> tutorial you will build a non-visual web monitor which writes the web stats to a database and emails a daily, weekly, monthly, yearly summary report to the administrator using a timer object. The <strong>Studio JS 202 Tutorial</strong> is only available to StudioTips members.</li>
+ <li><strong>Multiple Monitors</strong> - Added a tip and sample code that checks for multiple monitors on the Mac platform and reopens the window in the correct position on the external monitor if it was last closed there. The same code is used for positioning the <strong>StudioTips Browser</strong> window.</li>
+ <li><strong>Omnis Startup Folder</strong> - Added documentation on the new <span>goto_Omnis_Startup.lbs</span> utility which lets you create an <span>Omnis Startup</span> folder inside the <span>Applications</span> or <span>Program Files</span> folder. The <span>Omnis Startup</span> folder mimics the behavior of the <span>startup</span> folder located deep inside the Omnis executable's folder and adds some extra features. See <strong>StudioTips - Tutorials &gt; Utilities &gt; Omnis Startup Folder</strong>.</li>
+ <li><strong>Convert Number to Text</strong> - The free utility has been refactored to make it easy to add more languages. The German language has been added to the converter thanks to Rudolf Bargholz. You can download the latest converter from the downloads page at <a href="http://www.studiotips.net/">studiotips.net</a>.</li>
+</ol>
+
+<h3 id="version20070605details" name="version20070605details">Version 2007-06-05 Details</h3>
+<h4 id="tipsbase-modifications-4">tipsBase - Modifications</h4>
+<code>oCodeDocDisplayMethodDesc/$retMethodDescDisplayText</code> <span>(2007-06-05 Doug K.)</span>
+Call the new combined 'convertHTML_&lt;ol&gt;&lt;ul&gt;' method rather than the separate methods. This fixes the problem with converting nested lists to display text.
+<code>oCodeDocDisplayMethodDesc/_convertDeepest_</code><ol><ul> <span>(2007-06-05 Doug K.)</span>
+Added method to drill down to the deepest &lt;ol&gt; or &lt;ul&gt; list group in a string and convert the it to the appropriate list.
+<code>oCodeDocDisplayMethodDesc/convertHTML_</code><ol><ul> <span>(2007-06-05 Doug K.)</span>
+Added method to process both &lt;ol&gt; or &lt;ul&gt; list groups, rather than processing them separately.
+<code>oFTP/$:Connected</code> <span>(2007-05-28 Doug K.)</span>
+Don't do the 'FTPList' Omnis command if we the iFTPSocket has not been set.
+<h4 id="version20070605details-2" name="version20070605details">StudioTips - Modifications</h4>
+<code>@50 Omnis Startup Folder/@00 About</code> <span>(2007-05-17 Doug K.)</span>
+Added tips and documentation for the new 'goto_Omnis_Startup' utilty available as a free download.
+<h4 id="studiotips-gui-modifications-3">StudioTips - GUI - Modifications</h4>
+<code>@50 Multiple Monitors/@00 About</code> <span>(2007-04-09 Doug K.)</span>
+Added tip on positioning windows with multiple monitors.
+<h4 id="studiotips-sql-modifications-4">StudioTips - SQL - Modifications</h4>
+<code>@31 Statement Objects ;; SQL/@00 About</code> <span>(2007-04-05 Doug K.)</span>
+Added tip and sample code on getting a table class's $statementobject.
+<code>@31 Statement Objects ;; SQL/@50 $sqltext</code> <span>(2007-04-05 Doug K.)</span>
+Added tip on the statement object property - $sqltext.
+<h4 id="studiotips-tutorials-modifications">StudioTips - Tutorials - Modifications</h4>
+<code>@00 Introduction ;; Studio JS 202/@00 About</code> <span>(2007-05-15 Doug K.)</span>
+Wrote Studio JS 202 Tutorial - Monitoring and recording web app usage and emailing the stats summary to someone.
+<code>@10 Getting Started ;; Studio JS 201/@05 Create Ping Remote Task</code> <span>(2007-05-24 Doug K per Peter van Rooij)</span>
+Removed line of code which didn't belong in the 'retPingReplyHTMLContents' method.
+<code>@13 HTML Tools ;; Studio JS 201/@23 Add HTTP Content Header</code> <span>(2007-05-30 Doug K per Peter van Rooij)</span>
+Changed 'Add HTML Content Header' to 'Add HTTP Content Header' and the method name accordingly.
+<code>@27 Keeping the Search Form/@41 Submit Form 3 - URL with Parameters</code> <span>(2007-05-30 Doug K per Peter van Rooij)</span>
+Corrected the name of the search entry field in the JavaScript from "SearchEntryField" to "SearchValue".
+
+<h3 id="modificationtags" name="modificationtags">Modification Tags</h3>
+<p>Modifications and new methods which are added to StudioTips are noted at the end of each method using comment lines. The syntax for the modifications is as follows:</p>
+<pre class="code-block"><code>; @MOD:1 Added cached list to speed up building the treelists and searching. ;; 2006-02-28 Doug K.</code></pre>
+Using a standard format allows developers (including myself) to search for modifications made on a certain date, or between a set of dates. The <code>oVersions</code> objects are used to compile modifications in each library and generate the release modifications pages.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></ul></ol></ul></ol></ul></ol></ul></ol></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="../0_table_of_contents.html"><span>Previous</span><strong>Table of Contents</strong></a><a class="pager-next" href="1_about_studio_tips.html"><span>Next</span><strong>About StudioTips</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#aboutstudiotips">About StudioTips</a></li><li class="outline-level-3"><a href="#feedback">Feedback</a></li><li class="outline-level-3"><a href="#personalbiases">Personal Biases</a></li><li class="outline-level-3"><a href="#legalstuff">Legal Stuff</a></li><li class="outline-level-3"><a href="#theauthor">The Author</a></li><li class="outline-level-2"><a href="#studiotipslibraries">StudioTips Libraries</a></li><li class="outline-level-3"><a href="#installingstudiotips">Installing StudioTips</a></li><li class="outline-level-3"><a href="#studiotipsbrowser">StudioTips Browser</a></li><li class="outline-level-3"><a href="#showhidestudiotipslibrari">Show/Hide StudioTips Libraries</a></li><li class="outline-level-3"><a href="#readingstudiotips">Reading StudioTips</a></li><li class="outline-level-3"><a href="#searchingstudiotips">Searching StudioTips</a></li><li class="outline-level-3"><a href="#gotourlrundemosamplecode">Go to URL, Run Demo, Sample Code</a></li><li class="outline-level-3"><a href="#shortcutkeys">Shortcut Keys</a></li><li class="outline-level-3"><a href="#preferences">Preferences</a></li><li class="outline-level-3"><a href="#printingtips">Printing Tips</a></li><li class="outline-level-3"><a href="#technicalstuff">Technical Stuff</a></li><li class="outline-level-2"><a href="#learningomnisstudio">Learning Omnis Studio</a></li><li class="outline-level-3"><a href="#problemsolving">Problem Solving</a></li><li class="outline-level-3"><a href="#studioworks">StudioWorks</a></li><li class="outline-level-3"><a href="#conversionfromclassic">Conversion from Classic</a></li><li class="outline-level-2"><a href="#hottipsandtricks">Hot Tips and Tricks</a></li><li class="outline-level-3"><a href="#breakintookmessage">Break into OK Message</a></li><li class="outline-level-3"><a href="#changeomniscommand">Change Omnis Command</a></li><li class="outline-level-3"><a href="#changevariablescope">Change Variable Scope</a></li><li class="outline-level-3"><a href="#chromacoding">ChromaCoding</a></li><li class="outline-level-3"><a href="#copyfieldproperties">Copy Field Properties</a></li><li class="outline-level-3"><a href="#currentnotation">Current Notation</a></li><li class="outline-level-3"><a href="#cyclethroughwindows">Cycle Through Windows</a></li><li class="outline-level-3"><a href="#dragcopyfields">Drag Copy Fields</a></li><li class="outline-level-3"><a href="#editcodeastext">Edit Code as Text</a></li><li class="outline-level-3"><a href="#f9catalog">F9 Catalog</a></li><li class="outline-level-3"><a href="#findandreplaceselectedlin">Find and Replace Selected Lines</a></li><li class="outline-level-3"><a href="#incorrectvariablecase">Incorrect Variable Case</a></li><li class="outline-level-3"><a href="#interfacemanager">Interface Manager</a></li><li class="outline-level-3"><a href="#jumptoline">Jump to Line</a></li><li class="outline-level-3"><a href="#jumptosuperclassmethod">Jump to Superclass Method</a></li><li class="outline-level-3"><a href="#menusonthefly">Menus on-the-fly</a></li><li class="outline-level-3"><a href="#movingfieldstoadifferentt">Moving Fields to a Different Tab</a></li><li class="outline-level-3"><a href="#notationerrorsandcando">Notation Errors and $cando</a></li><li class="outline-level-3"><a href="#notationhelper">Notation Helper</a></li><li class="outline-level-3"><a href="#notationinspector">Notation Inspector</a></li><li class="outline-level-3"><a href="#pingmethod">Ping Method</a></li><li class="outline-level-3"><a href="#programmertests">Programmer Tests</a></li><li class="outline-level-3"><a href="#pushbuttonshiftclickbreak">Pushbutton Shift+Click Breakpoint</a></li><li class="outline-level-3"><a href="#selectingfieldsinacontain">Selecting Fields in a Container</a></li><li class="outline-level-3"><a href="#topwindowmethods">Top Window Methods</a></li><li class="outline-level-2"><a href="#books">Books</a></li><li class="outline-level-3"><a href="#codecomplete">Code Complete</a></li><li class="outline-level-3"><a href="#databasedesignformeremort">Database Design for Mere Mortals</a></li><li class="outline-level-3"><a href="#masteringsql">Mastering SQL</a></li><li class="outline-level-3"><a href="#theobjectprimer">The Object Primer</a></li><li class="outline-level-2"><a href="#omnisorganizations">Omnis Organizations</a></li><li class="outline-level-3"><a href="#euromnis">EurOmnis</a></li><li class="outline-level-3"><a href="#omnisdeveloperslist">Omnis Developers List</a></li><li class="outline-level-3"><a href="#omnistechnicalnewsletter">Omnis Technical Newsletter</a></li><li class="outline-level-2"><a href="#versions">Versions</a></li><li class="outline-level-3"><a href="#version20080319">Version 2008-03-19</a></li><li class="outline-level-3"><a href="#version20080319details">Version 2008-03-19 Details</a></li><li class="outline-level-3"><a href="#version20071130">Version 2007-11-30</a></li><li class="outline-level-3"><a href="#version20071130details">Version 2007-11-30 Details</a></li><li class="outline-level-3"><a href="#version20070630">Version 2007-06-30</a></li><li class="outline-level-3"><a href="#version20070630details">Version 2007-06-30 Details</a></li><li class="outline-level-3"><a href="#version20070605">Version 2007-06-05</a></li><li class="outline-level-3"><a href="#version20070605details">Version 2007-06-05 Details</a></li><li class="outline-level-3"><a href="#modificationtags">Modification Tags</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

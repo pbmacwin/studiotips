@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Lists Notation — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="1_lists.html">Lists</a></li><li><a href="2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="3_lists_notation.html" aria-current="page">Lists Notation</a></li><li><a href="4_lists_sendall.html">Lists Sendall</a></li><li><a href="5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Lists</span><span aria-hidden="true">/</span><span aria-current="page">Lists Notation</span></nav>
+    <p class="original-link"><a href="../../5_lists/3_lists_notation.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_lists_all_contents.html"> Lists </a>   &gt;   Lists Notation</p>
+
+<h2 id="listsnotation" name="listsnotation">Lists Notation</h2>
+<p>This section covers, in alphabetic order, notational commands which are related to lists.</p>
+SQL list functions (<code>$definefromsqlclass</code>, <code>$select</code>, <code>$fetch</code>,...) and <em>smartlist</em> functions (<code>$smartlist</code>, <code>$filter</code>, <code>$dowork</code>, ...) are not covered in this section. See the <strong>SQL</strong> &gt; section for information on SQL list functions and smartlists.
+
+<h3 id="addaddbeforeaddafter" name="addaddbeforeaddafter">$add,$addbefore,$addafter</h3>
+<p>The <code>$add</code> function is used all over the place in Studio. With respect to lists it is used to add rows or add columns. Also see <code>$remove</code> for various ways to delete line(s) or columns from a list.</p>
+<p>This section covers adding lines to a list. See <code>$cols.$add</code> for adding columns to lists or rows.</p>
+<p><code>Do List.$add([Col1Value,Col2Value,...]) Returns rLine</code></p>
+<p>Adds an empty row to the end of the list. If you include values, they will be added by column number.<br>
+<code>$add</code> does <strong>not</strong> change the current line in the list!</p>
+<p>You can use <code>rLine</code> in your calculations immediately following <code>$add</code><br>
+</p><pre class="code-block"><code>; You can use rLine in a calculation after after a line.
+
+Do List.$add() Returns rLine
+
+Calculate rLine.ColName as 'ABC'
+
+
+
+; You can use LineRef.$line to assign the current line immediately following $add
+
+Do List.$add() Returns rLine
+
+Do List.$line.$assign(LineRef.$line)
+
+Calculate List.ColName as 'ABC'
+
+
+
+; You can use $ref.$linecount to assign the current line immediately after $add.
+
+Do List.$add()
+
+Do List.$line.$assign($ref.$linecount)
+
+Calculate List.ColName as 'ABC'</code></pre>
+<p></p>
+<p><code>Do List.$addbefore(LineNum [,Col1Value,Col2Value,...]) Returns rLine</code></p>
+<p>Adds an empty row before <code>LineNum</code> in the list. If you include values, they will be added by column number. If <code>LineNum=0</code>, the <em>current</em> line will be used.</p>
+<p><code>$addbefore</code> does <em>not</em> change the current line in the list!</p>
+<p><code>Do List.$addafter(LineNum [,Col1Value,Col2Value,...]) Returns rLine</code></p>
+<p>Adds an empty row after <code>LineNum</code> in the list. If you include values, they will be added by column number. If <code>LineNum=0</code>, the <em>current</em> line will be used.</p>
+<code>$addafter</code> does <em>not</em> change the current line in the list!
+
+<h3 id="assigncols" name="assigncols">$assigncols</h3>
+<pre class="code-block"><code>Do List.$assigncols(VALUE1,VALUE2,...)</code></pre>
+Replace the current line column values with the specified values.
+
+<h3 id="assignrow" name="assignrow">$assignrow</h3>
+<p>Do List1.$assignrow(List2 [,bMatchColNames])</p>
+<p>Assigns the values in the current line of <code>List2</code> to the current line of <code>List1</code>.</p>
+<p>If you include the optional parameter <code>bMatchColNames</code> as <code>kTrue</code>, the column names will be matched, otherwise column number is used.</p>
+<pre class="code-block"><code>; Assign row values to current line in the list.
+
+Do List.$assignrow(Row,kTrue) ;; (Match column names)
+
+
+
+; Assign values from the current line in List2 to the current line in List1.
+
+Do List1.$assignrow(List2,kTrue) ;; (Match column names)
+
+
+
+; Adds a line to the list and immediately assign the values from the row to the added line.
+
+Do List.$add().$assignrow(Row)</code></pre>
+
+<h3 id="average" name="average">$average</h3>
+<p>Average values in the list for the specified column. Boolean parameter allows you to specified selected lines only. Default is <code>kFalse</code>.</p>
+<pre class="code-block"><code>; Average of the values in a column of the list.
+
+Calculate Average as List.$cols.ColName.$average()
+
+
+
+; You can add the parameter kTrue to include selected lines only.
+
+Calculate Average as List.$cols.ColName.$average(kTrue) ;; (Selected lines)</code></pre>
+
+<h3 id="clear" name="clear">$clear</h3>
+<pre class="code-block"><code>Do List.$clear()</code></pre>
+<p>Clears the list leaving the list definition in tact.</p>
+<p><code>Do List.[LineNum].$clear()</code></p>
+<p>Clears the column values in the <code>LineNum</code>. If <code>LineNum=0</code> the current line column values are cleared.<br>
+<code>Do Row.$clear()</code></p>
+<p>Clears the column values in the row.</p>
+<p><code>Do List.$cols.ColName.$clear()</code></p>
+Clears the values in the specified column for all the rows in the list.
+
+<h3 id="colcount" name="colcount">$colcount</h3>
+<p>The number of columns in a list or row</p>
+<code>Calculate %N as List.$colcount</code>
+
+<h3 id="colsaddaddbeforeaddafter" name="colsaddaddbeforeaddafter">$cols.$add,$addbefore,$addafter</h3>
+<pre class="code-block"><code>Do ListRow.$cols.$add(variable|'ColName' [,kDataType,kDataSubtype,iMaxLen]) Returns ColRef </code></pre>
+<p>It took me a while to catch on to this one, but now I use it all the time. You can start with an undefined list or row variable and use <code>$cols.$add</code> to completely define the list.</p>
+<p>I used to think figuring out the extra <code>kConstants</code> was too much of a hassle, but now that I found the <strong>F9 Catalog</strong> &gt; <strong>Constants</strong> tab &gt; <strong>Data type</strong> and <strong>Data subtypes</strong>, it's much quicker and easier to use.</p>
+<p>Example: Define a 3 column list.</p>
+<pre class="code-block"><code>Do List.$cols.$add('name',kCharacter,kSimplechar,200) 
+
+Do List.$cols.$add('total',kInteger,kLongint)
+
+Do List.$cols.$add('Active',kBoolean)</code></pre>
+<p>You can also use a variable which you've already defined. The column name becomes the variable name.</p>
+<pre class="code-block"><code>Do List.$cols.$add(VarName)</code></pre>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>If you use a local variable, the column name is lost when you leave the scope of the class instance. Because of this, and the fact that I first have to declare the variable, I rarely use a variable with <code>$cols.$add()</code></p>
+</aside><p>You can also use <code>$addbefore</code>, <code>$addafter</code> on <code>$cols</code>.</p>
+<pre class="code-block"><code>Do List.$cols.$addbefore(1,'Test',kBoolean) 
+
+Do List.$cols.$addafter(2,'Test2',kBoolean) </code></pre>
+<p>You can move a column to a new position using the <code>$ident</code><br>
+<code>Do List.$cols.1.$ident.$assign(3)</code></p>
+<p>You can also use <code>$cols.$remove(rCol)</code>.<br>
+<code>Do List.$cols.$remove(rCol)</code></p>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>Omnis Studio will not let you affect the original columns of a list or row defined using <code>$definefromsqlclass</code>. Omnis Studio will ignore <code>$addbefore</code>, <code>$addafter</code>, <code>$ident.$assign</code>, <code>$name.$assign</code>, or <code>$remove</code> if it affects the original columns of a list or row that has been defined using <code>$definefromsqlclass</code>. The reason for this is that SQL statements generated for you by Omnis Studio depend on the original set of columns that are mapped to the schema or query class.</p>
+</aside>
+
+<h3 id="colsremove" name="colsremove">$cols.$remove</h3>
+<p>You can use <code>$cols.$remove(rCol)</code>, except on the original columns of lists or rows defined using <code>$definefromsqlclass</code>.</p>
+<pre class="code-block"><code>; Remove column 2.
+
+Do List.$cols.$remove($ref.$cols.2)</code></pre>
+
+<h3 id="count" name="count">$count</h3>
+<p>Count the number of non-null values in the list for the specified column. Boolean parameter allows you to specified selected lines only. Default is <code>kFalse</code>.</p>
+<pre class="code-block"><code>; Count the number of non-null values in a column of the list.
+
+Calculate Count as List.$cols.ColName.$count()
+
+
+
+; You can add the parameter kTrue to include selected lines only.
+
+
+
+; Count the number of non-null values in a column of the list, selected lines only.
+
+Calculate Count as List.$cols.ColName.$count(kTrue) ;; (Selected lines)</code></pre>
+
+<h3 id="define" name="define">$define</h3>
+<pre class="code-block"><code>Do List.$define()</code></pre>
+<p>If a list is already defined, this removes all the columns. Handy to use if you want to make sure a list has no columns before you issue the first <code>Do List.$cols.$add(...</code></p>
+<p>You can define a list using actual varaiables.</p>
+<p><code>Do List.$define(Variable1,Variable2,Variable3)</code></p>
+<p>One problem I've had with this format of the <code>List.$define</code> command, is if you use local variables for defining the list, the column names are lost when you leave the scope of the class instance. The data remains in tact, but the column names are gone.</p>
+<p>I rarely use this format because I don't like having to first define a bunch of variables and then define the list. I like being able to define a list and store data in it without having the column names exist as variables anywhere.</p>
+See <code>$cols.$add</code> for the preferred method of defining non-SQL lists.
+
+<h3 id="definefromsqlclass" name="definefromsqlclass">$definefromsqlclass</h3>
+<ul>
+ <li><code>Do List.$definefromsqlclass("[LibName.] SchemaTableOrQueryClassName")</code></li>
+ <li><code>Do List.$definefromsqlclass(SchemaTableOrQueryClassRef)</code></li>
+</ul><code>$definefromsqlclass</code> is my favorite ways to define lists. Check the <strong>SQL</strong> section for more details.
+
+<h3 id="firstnext" name="firstnext">$first &amp; $next</h3>
+<pre class="code-block"><code>$first</code></pre>
+<p>and <code>$next</code> are useful for looping through selected lines in a list.</p>
+<p><code>Do List.$first([bOnlySelectedNY,bBackwardsNY])</code></p>
+<p><code>Do List.$next(LineNum,[bOnlySelectedNY,bBackwardsNY])</code></p>
+<pre class="code-block"><code>; Selected lines loop.
+
+Do List.$first(kTrue) ;; Selected Lines
+
+While List.$line
+
+   ; The current line is automatically set by $first, then $next
+
+   Do List.$next(0,kTrue) ;; 0=Starting with the current line, kTrue=Next selected line
+
+End While</code></pre>
+Do not use this for looping through the selected lines in a list. See <strong>Lists</strong> &gt; <strong>Looping through a list</strong>.
+
+<h3 id="line" name="line">$line</h3>
+<pre class="code-block"><code>$line</code></pre>
+<p>tells you the current line number in the list. Using <code>$assign</code> you can set the current line.</p>
+<pre class="code-block"><code>; Set %L to equal the current line in the list.
+
+Calculate %L as List.$line
+
+; or
+
+Do List.$line Returns %L
+
+
+
+; Set the current line to line 3.
+
+Calculate LineNum as 3
+
+Do List.$line.$assign(LineNum)
+
+
+
+; Set the current line to zero. No current line.
+
+Do List.$line.$assign(0)
+
+
+
+; Set the current line to the last line in the list.
+
+Do List.$line.$assign($ref.$linecount)</code></pre>
+Remember that the <em>selected</em> line and the <em>current</em> line are <strong>not</strong> the same thing, they can be different. You can have 50 lines selected in a list and no current line. You can have a current line and no lines selected.
+
+<h3 id="linecount" name="linecount">$linecount</h3>
+<p>Either of the following will tell you the total number of lines in a list.</p>
+<pre class="code-block"><code>Calculate %LN as List.$linecount
+
+Do List.$linecount Returns %LN</code></pre>
+
+<h3 id="linemax" name="linemax">$linemax</h3>
+<pre class="code-block"><code>Do List.$linemax.$assign(100)</code></pre>
+Set the maximum number of lines in the list.
+
+<h3 id="loadcols" name="loadcols">$loadcols</h3>
+<pre class="code-block"><code>Do List.$loadcols(VARIABLE1,VARIABLE2,...)</code></pre>
+Load the columns into the specfied variables.
+
+<h3 id="maximum" name="maximum">$maximum</h3>
+<p>Maximum value in the list for the specified column. Boolean parameter allows you to specified selected lines only. Default is <code>kFalse</code>.</p>
+<pre class="code-block"><code>; The maximum value in the specified column in the list.
+
+Calculate Maximum as List.$cols.ColName.$maximum()
+
+
+
+; You can add the parameter kTrue to include selected lines only.
+
+Calculate Maximum as List.$cols.ColName.$maximum(kTrue) ;; (Selected lines)</code></pre>
+
+<h3 id="merge" name="merge">$merge</h3>
+<pre class="code-block"><code>Do List1.$merge(List2 [,bMatchColNamesNY,bOnlySelectedNY][,bClearDestList=kFalse])</code></pre>
+<p>Merges the data from <code>List2</code> into <code>List1</code>. <code>List2</code> must be defined before the <code>$merge</code> is executed. Omnis Studio won't define the list for you.</p>
+<p>Match by column number. Merge all lines.<br>
+<code>Do List1.$merge(List2)</code></p>
+<p>Match by column name. Merge all lines.<br>
+<code>Do List1.$merge(List2,kTrue)</code></p>
+<p>Match by column name. Merge selected lines only.<br>
+<code>Do List1.$merge(List2,kTrue,kTrue)</code></p>
+<p>Match by column name. Merge all lines only. First clear the list<br>
+<code>Do List1.$merge(List2,kTrue,kFalse,kTrue)</code></p>
+<p>You can merge a Row into a List.<br>
+<code>Do List1.$merge(Row)</code></p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>To make your code more readable for yourself and other developers, it is a good habit to comment the true/false parameters, or declare local variable with their initial value value set to the boolean value you want to use.<br>
+<br>
+<code><br>
+; Merge list. Match by column name. Merge selected lines. First Clear the list.<br>
+<br>
+; Code without parameter comments.<br>
+Do List1.$merge(List2,kFalse,kTrue,kTrue)<br>
+<br>
+; Code with parameter comments.<br>
+Do List1.$merge(List2,kTrue,kTrue,kTrue) ;; (Match column names, Selected lines, Clear list)<br>
+<br>
+; Code with local variable parameters preset using Init. Value/Calc.<br>
+Do List1.$merge(List2,bMatchColumnNames,bSelectedLines,bClearList)<br>
+</code></p>
+</aside>
+
+<h3 id="minimum" name="minimum">$minimum</h3>
+<p>Minimum value in the list for the specified column. Boolean parameter allows you to specified selected lines only. Default is <code>kFalse</code>.</p>
+<pre class="code-block"><code>; The minimum value in the specified column in the list.
+
+Calculate Minimum as List.$cols.ColName.$minimum()
+
+
+
+; You can add the parameter kTrue to include selected lines only.
+
+Calculate Minimum as List.$cols.ColName.$minimum(kTrue) ;; (Selected lines)</code></pre>
+
+<h3 id="nextfirst" name="nextfirst">$next &amp; $first</h3>
+See $first and $next
+
+<h3 id="remove" name="remove">$remove</h3>
+<p>Once you search and select lines in a list you often will either want to remove the lines or merge them. If you want to remove lines, then <code>$remove</code> is the ticket.</p>
+<pre class="code-block"><code>; Remove the current line.
+
+Do List.$remove(0)
+
+
+
+; Remove a specific line.
+
+Calculate LineNum as 5
+
+Do List.$remove(LineNum)
+
+
+
+; Keep the selected lines, remove the rest.
+
+Do List.$remove(kListKeepSelected)
+
+
+
+; Delete the selected lines, leave the rest.
+
+Do List.$remove(kListDeleteSelected)</code></pre>
+
+<h3 id="removeduplicates" name="removeduplicates">$removeduplicates</h3>
+<pre class="code-block"><code>Do List.$cols.ColName.$removeduplicates(bSortNY,bIgnoreCaseNY)</code></pre>
+Checks for duplicate values in the specified column and removes duplicate rows. If you leave bSortNY to kFalse the list will not be sorted and only the duplicate rows that are contiguous will be removed.
+
+<h3 id="search" name="search">$search</h3>
+<p>Searching, selecting lines and deselecting lines in list is something I do a lot. When I started using Omnis Studio, I worked with smartlist filters, but later found <code>$search</code> with <code>$remove</code> to be much much faster.</p>
+<pre class="code-block"><code>Do List.$search(SearchCriteria [,kFromStartYN,kOnlySelectedNY,kSelectMatchesYN,kDeselectNonMatchesYN])
+
+Do List.$search($ref.ColumnName=Value)</code></pre>
+<p>Do <strong>not</strong> use <code>$ref</code> in the <code>Value</code>, the search will fail if you try. If you want <code>Value</code> to be another column in the list on the same line use <code>List.OtherColumnName</code> in place of <code>Value</code>. The Value can be a calculation such as <code>pos('doug',low(List.FirstName))&gt;0</code>.</p>
+<p>If parameters 3 &amp; 4 are set to <code>kFalse</code>, <code>$search</code> will set current line in the list to the first matched line, otherwise <code>$search</code> does <strong>not</strong> change the current line.</p>
+<p><code>$search</code> returns the line number of the first match found, or zero if no matches found</p>
+<p>To select or deselect all lines in a list:</p>
+<pre class="code-block"><code>Do List.$search(kTrue) ;; Select all lines
+
+Do List.$search(kFalse) ;; Deselect all lines</code></pre>
+<p>To search all the lines in the list for the first matching value and set that line to the current line:</p>
+<p><code>Do List.$search($ref.ColName=Value,1,0,0,0) Returns %L</code></p>
+<p>By setting parameters 3 &amp; 4 to <code>kFalse</code> (meaning don't select matches and don't deselect non-matches) the <code>$search</code> will change the current line to the first line which is found. If no matching line is found, <code>%L</code> will be zero.</p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>You can use <code>$search</code> in an <code>If</code> statement to test whether or not a matching record was found in a list.<br>
+<br>
+<code><br>
+; Search syntax.<br>
+; Do List.$search(SearchCriteria [,kFromStartYN,kOnlySelectedNY,kSelectMatchesYN,kDeselectNonMatchesYN])<br>
+<br>
+If List.$search(pos('doug',low($ref.FirstName))&gt;0)<br>
+ OK message (Icon) {'Doug' was found in the list.}<br>
+Else<br>
+ OK message (Icon) {'Doug' was NOT found in the list.}<br>
+End If<br>
+<br>
+; Search with special arguments.<br>
+If List.$search(low($ref.FirstName)='john'&amp;low($ref.LastName)='smith')<br>
+ OK message (Icon) {'John Smith' was found in the list.}<br>
+Else<br>
+ OK message (Icon) {'John Smith' was NOT found in the list.}<br>
+End If<br>
+</code></p>
+</aside><p>You can get quite creative with the search criteria!</p>
+<p>You can use arguments like:</p>
+<ul>
+ <li><code>pos('abc',low($ref.ColName))&gt;0</code></li>
+ <li><code>len($ref.ColName)&gt;5</code></li>
+</ul>
+<p>Do <strong>not</strong> use <code>$ref</code> in the <code>Value</code>. The search will fail if you try.</p>
+<pre class="code-block"><code>; This does NOT work.
+
+Do List.$search($ref.ColumnName=$ref.OtherColumnName)
+
+
+
+; This does work.
+
+Do List.$search($ref.ColumnName=List.OtherColumnName)</code></pre>
+<p>You can invert the selection for all lines in a list using <code>$sendall</code>.</p>
+<code>Do List.$sendall($ref.$selected.$assign(not($ref.$selected())))</code>
+
+<h3 id="selected" name="selected">$selected</h3>
+<pre class="code-block"><code>$selected</code></pre>
+<p>tells you whether or not a line is currently selected. Using <code>$assign</code> you can select or deselect the line.</p>
+<pre class="code-block"><code>; Is the current line selected?
+
+Calculate bSelected as List.0.$selected
+
+
+
+; Replace zero with a specific line number to find the selection state any line in the list.
+
+
+
+; Set the current line to selected.
+
+Do List.0.$selected.$assign(kTrue)
+
+; Replace zero with a specific line number to set any line in the list.
+
+
+
+; Select all the lines in the list.
+
+Do List.$search(kTrue)
+
+
+
+; Deselect all the lines in the list.
+
+Do List.$search(kFalse)
+
+
+
+; You can invert selection for all lines in a list using $sendall.
+
+Do List.$sendall($ref.$selected.$assign(not($ref.$selected())))
+
+
+
+; Total selected lines in the list.
+
+Calculate %N as List.$totc(#LSEL)</code></pre>
+See <strong>$search</strong> for some powerful ways to select or deselect list lines.
+
+<h3 id="sendall" name="sendall">$sendall</h3>
+<pre class="code-block"><code>$sendall</code></pre>
+<p>is a powerful function with many different uses in Omnis Studio.</p>
+See <strong>Lists Sendall</strong> for information and demos on using <code>$sendall</code> with lists and rows.
+
+<h3 id="sort" name="sort">$sort</h3>
+<pre class="code-block"><code>Do List.$sort($ref.ColName|$ref.C# [,bDescendingNY,$ref.ColName,bDescendingNY,...])</code></pre>
+<p>You can have up to 9 columns in the <code>$sort</code>.</p>
+<pre class="code-block"><code>; Sort the list by the "LastName" column, ascending.
+
+Do List.$sort($ref.LastName)
+
+
+
+; Sort the list by the "DateOrdered" column, descending.
+
+Do List.$sort($ref.DateOrdered,kTrue)
+
+
+
+; Sort the list by the "LastName/FirstName" ascending.
+
+Do List.$sort($ref.FirstName,kFalse,$ref.LastName,kFalse)
+
+
+
+; Sort the list on column number 3 without having to specify the column name.
+
+Do List.$sort($ref.C3)
+
+
+
+; Sort the list on the uppercase values of the "LastName" column, ascending.
+
+Do List.$sort(upp($ref.LastName),kFalse)</code></pre>
+
+<h3 id="total" name="total">$total</h3>
+<p>Total sum value of the specified column in the list. Boolean parameter allows you to specified selected lines only. Default is <code>kFalse</code>.</p>
+<pre class="code-block"><code>; Total of the values in a column of the list.
+
+Calculate Total as List.$cols.ColName.$total()
+
+
+
+; You can add the parameter kTrue to include selected lines only.
+
+
+
+; Total value of the values in a column of the list, selected lines only.
+
+Calculate Total as List.$cols.ColName.$total(kTrue) ;; (Selected lines)</code></pre>
+<p>Use <code>$totc</code> to find the total number of selected lines in list.</p>
+<pre class="code-block"><code>; Number of selected lines in a list.
+
+Calculate %N as List.$totc(#LSEL)</code></pre>
+
+<h3 id="totc" name="totc">$totc</h3>
+<pre class="code-block"><code>$totc(expression)</code></pre>
+ returns the total of the expression evaluated for all lines in the list.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="2_lists_miscellaneous.html"><span>Previous</span><strong>Lists Miscellaneous</strong></a><a class="pager-next" href="4_lists_sendall.html"><span>Next</span><strong>Lists Sendall</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#listsnotation">Lists Notation</a></li><li class="outline-level-3"><a href="#addaddbeforeaddafter">$add,$addbefore,$addafter</a></li><li class="outline-level-3"><a href="#assigncols">$assigncols</a></li><li class="outline-level-3"><a href="#assignrow">$assignrow</a></li><li class="outline-level-3"><a href="#average">$average</a></li><li class="outline-level-3"><a href="#clear">$clear</a></li><li class="outline-level-3"><a href="#colcount">$colcount</a></li><li class="outline-level-3"><a href="#colsaddaddbeforeaddafter">$cols.$add,$addbefore,$addafter</a></li><li class="outline-level-3"><a href="#colsremove">$cols.$remove</a></li><li class="outline-level-3"><a href="#count">$count</a></li><li class="outline-level-3"><a href="#define">$define</a></li><li class="outline-level-3"><a href="#definefromsqlclass">$definefromsqlclass</a></li><li class="outline-level-3"><a href="#firstnext">$first &amp; $next</a></li><li class="outline-level-3"><a href="#line">$line</a></li><li class="outline-level-3"><a href="#linecount">$linecount</a></li><li class="outline-level-3"><a href="#linemax">$linemax</a></li><li class="outline-level-3"><a href="#loadcols">$loadcols</a></li><li class="outline-level-3"><a href="#maximum">$maximum</a></li><li class="outline-level-3"><a href="#merge">$merge</a></li><li class="outline-level-3"><a href="#minimum">$minimum</a></li><li class="outline-level-3"><a href="#nextfirst">$next &amp; $first</a></li><li class="outline-level-3"><a href="#remove">$remove</a></li><li class="outline-level-3"><a href="#removeduplicates">$removeduplicates</a></li><li class="outline-level-3"><a href="#search">$search</a></li><li class="outline-level-3"><a href="#selected">$selected</a></li><li class="outline-level-3"><a href="#sendall">$sendall</a></li><li class="outline-level-3"><a href="#sort">$sort</a></li><li class="outline-level-3"><a href="#total">$total</a></li><li class="outline-level-3"><a href="#totc">$totc</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

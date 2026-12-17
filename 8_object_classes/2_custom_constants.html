@@ -1,0 +1,159 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en style><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/objectclasses/customconstants.html 
+ saved date: Thu Dec 17 2026 14:02:01 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Custom Constants</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}li{padding-bottom:10px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.omcomment{color:red}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}ul{list-style-type:square}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/objectclasses/customconstants.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/objectclasses/index.html> Objectclasses </a> &nbsp; &gt; &nbsp; Custom Constants</p>
+<a name=customconstants>
+<h2>Custom Constants</h2>
+<p>There are many differing opinions on the best place to store your own <em>global</em> variables. I have tried a few different things. I don't have the perfect solution, but I'm pretty happy with it.</p>
+<p>I regard constants as <em>memory-only</em> type data which gets set up on opening the library, or at the moment a method requests the value of the constant. Therefore, I don't want to store my constants in the 'data file'.</p>
+<p>When I first started using Omnis Studio, I put my <em>constants</em> in the <span class=code>Startup_Task</span> task variables. This worked until my task variables pane started to get cluttered with all kinds of constants, many of which I only needed occassionally.</p>
+<p>I tried using a <span class=nav>File Class</span> as a memory only file mode. Using a file class works pretty nice with the <span class=nav>F9 Catalog</span>. You can view, and drag and drop the constants directly into your code. However, I use multiple libraries for my application and any constants in my sub-libraries would get scary to read when I closed the other library which had the memory-only file format. They change to the file format mapping number right before your eyes making the code a bit hard to read.</p>
+<p>I tried moving my constants from the <span class=code>Startup_Task</span> <em>task</em> variables to the <span class=code>Startup_Task</span> <em>instance</em> variables. This worked good for decluttering my task variables pane, but I could no longer view the constant variable names from other classes in my application. A spelling error meant the code would not work, and if I forgot the exact spelling, I'd have to go to the <span class=code>Startup_Task</span>, look inside, click the instance variables pane, then go back to my code. Not very convenient.</p>
+<p>The solution I finally settled on was to create an <span class=code>oConstants</span> object class which gets instantiated by the <span class=code>Startup_Task</span> task variable <span class=code>cn</span>.</p>
+<p>I then add a property method for each constant value which I need for my application.</p>
+<ul>
+ <li><span class=code>$:AppName</span> returns the name of the application.</li>
+ <li><span class=code>$:DeveloperName</span> returns the name of the developer.</li>
+ <li><span class=code>$:CompanyName</span> returns the name of the main company.</li>
+ <li><span class=code>$:CompanyLogo</span> returns the company logo.</li>
+</ul>
+<p>Each of these property methods returns the specified constants value.</p>
+<p>If I want to be able to set any of the properties I add a <span class=code>$:AppName.$assign(pValue)</span> setter method.</p>
+<p>I then add an object type task variable, <span class=code>cn</span>, to the <span class=code>Startup_Task</span> and point it to <span class=code>oConstants</span>.</p>
+<p>Now in the method editor from any one of my classes I can easily access any of my custom constants. The Omnis Studio notation helper assists me as I type the code.</p>
+<p><span class=code>Calculate AppName as cn.$:AppName</span></p>
+<p>or</p>
+<p><span class=code>Calculate Mssg as con("Please contact the developer, ",cn.$:DeveloperName,".")</span></p>
+Click the <span class=nav>View oConstants</span> button in the <span class=nav>StudioTips Browser</span> window to view a sample <span class=code>oConstants</span> object class.
+</a><a name=constantsobjectclass>
+<h3>Constants Object Class</h3>
+<p>Setting up an <span class=code>oConstants</span> object class for your application's custom constants if easy to do.</p>
+<ol>
+ <li>Create and object class and name it <span class=code>oConstants</span></li>
+ <li>Add a property method for each custom constant you wish to make available to your application. For example:</li><ul>
+ <li><span class=code>$:AppName</span> returns the name of the application.</li>
+ <li><span class=code>$:DeveloperName</span> returns the name of the developer.</li>
+ <li><span class=code>$:CompanyName</span> returns the name of the main company.</li>
+ <li><span class=code>$:CompanyLogo</span> returns the company logo.</li>
+</ul><br>
+<br>
+Each of these property methods returns the value you specify.<br>
+<br>
+<p class=code><span class=omcomment>; $:AppName (method)</span><br>
+<br>
+<span class=omcomment>; Hard coded application name.</span><br>
+Quit method 'StudioTips'</p>
+ <li>If you want to be able to assign any of these value during startup, you add the appropriate <span class=code>.$assign</span> suffixed method and use an instance variable for holding the value. e.g. <span class=code>$:AppName.$assign(pValue)</span><br>
+<br>
+<p class=code><span class=omcomment>; $:AppName.$assign (method)</span><br>
+<br>
+<span class=omcomment>; Copy the value to an ivar.</span><br>
+Calculate iAppName as pValue<br>
+Quit method kTrue<br>
+<br>
+<span class=omcomment>; $:AppName (modified method)</span><br>
+<br>
+<span class=omcomment>; Return the ivar value.</span><br>
+Quit method iAppName</p>
+</li>
+ <li>Add an <span class=nav>Object</span> type task variable, <span class=code>cn</span>, to your <span class=code>Startup_Task</span>, and point the variable to your <span class=code>oConstants</span> object class.</li>
+</ol>
+<p>Now in the method editor from any one of your classes you can easily access any of your custom constants. The Omnis Studio notation helper assists as you type the code. You can use your custom constants for in-line calculations.</p>
+<p class=code>Calculate Mssg as con("The application ",cn.$:AppName," has been updated.")</p>
+Click the <span class=nav>View oConstants</span> button in the <span class=nav>StudioTips Browser</span> window to view a sample <span class=code>oConstants</span> object class.
+</a><a name=storingconstants>
+<h3>Storing Constants</h3>
+<p>There are a number of techniques you can use to save and restore your custom constants. I like to use a row variable for all of the custom constants and then save the row in the database. That way, if I add a new custom constant I don't have to modify the table in the database.</p>
+<p>Here's the steps for implementing the technique which I use:</p>
+<ol>
+ <li>Create a schema class and name it <span class=code>sConstants_listdef</span>.</li>
+ <li>Leave the <span class=code>$servertablename</span> property empty.</li>
+ <li>Add a column to the schema class for each custom constant which you need. e.g. <span class=code>AppName</span>, <span class=code>DeveloperName</span>, etc.</li>
+ <li>Add an <span class=code>$initialize</span> method to <span class=code>oConstants</span> with the following code.<br>
+<br>
+<p class=code><span class=omcomment>; $initialize (method)</span><br>
+<br>
+<span class=omcomment>; Define the constants row variable used in this object.</span><br>
+Do iRow.$definefromsqlclass('sConstants_listdef')<br>
+If iRow.$colcount=0<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Log an error.</span><br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Enter code here to suit how you are handling errors.</span><br>
+&nbsp;&nbsp;&nbsp;Calculate FlagOK as kFalse<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Load the constants row from the database or some other source.</span><br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Enter code here to load iRow from where ever the data is stored.</span><br>
+&nbsp;&nbsp;&nbsp;Calculate FlagOK as kTrue<br>
+End If<br>
+<br>
+Quit method FlagOK</p>
+</li>
+</ol>Click the <span class=nav>View sConstants_listdef</span> button in the <span class=nav>StudioTips Browser</span> window to view a sample <span class=code>sConstants_listdef</span> object class.
+</a><a name=autoaddconstantspropertym>
+<h3>Auto-Add Constants Property Methods</h3>
+<p>You can automatically add property methods to your <span class=code>oConstants</span> object using notation.</p>
+<p>The technique I use is to loop through the columns of the row variable defined by <span class=code>sConstants_listdef</span> in the <span class=code>$initialize</span> method lof <span class=code>oConstants</span> and check for the appropriate getter property methods in the <span class=code>oConstants</span> object class. If a getter method is missing, I add the getter and setter methods using notation.</p>
+<p class=code><span class=omcomment>; $init_syncPropertyMethods (method called by $initialize)</span><br>
+<br>
+<span class=omcomment>; Preset the flag to true.</span><br>
+Calculate FlagOK as kTrue<br>
+<br>
+Set reference rClass to $cinst().$class<br>
+<br>
+<span class=omcomment>; Loop through the iRow columns and check for a setter property method for each column.</span><br>
+Do iRow.$cols.$first Returns rCol<br>
+While rCol<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Does a getter method exist.</span><br>
+&nbsp;&nbsp;&nbsp;Calculate MethodName as con('$:',rCol().$name)<br>
+&nbsp;&nbsp;&nbsp;If not($cinst.[MethodName].$cando)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class=omcomment>; The method does not exist. Add it.</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do rClass.$methods.$add(MethodName) Returns rMethod<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If rMethod<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class=omcomment>; Set the method text.</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate Text as con("Quit method iRow.",rCol().$name)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do rMethod.$methodtext.$assign(Text)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class=omcomment>; Does a setter method exist.</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate MethodName as con('$:',rCol().$name,'.$assign')<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If not($cinst.[MethodName].$cando)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class=omcomment>; The method does not exist. Add it.</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do rClass.$methods.$add(MethodName) Returns rMethod<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If rMethod<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class=omcomment>; Add a field reference parameter. (Last parameter 'bIsParameter')</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do rMethod.$lvardefs.$add('pfValue',kFieldreference,,,kTrue) Returns rVar<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If rVar<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class=omcomment>; Set the method text.</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate Text as con("Calculate iRow.",rCol().$name," as pfValue")<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate Text as con(Text,kCr,"Quit method kTrue")<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do rMethod.$methodtext.$assign(Text)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Next column</span><br>
+&nbsp;&nbsp;&nbsp;Do iRow.$cols.$next(rCol) Returns rCol<br>
+&nbsp;&nbsp;&nbsp;<br>
+End While<br>
+<br>
+Quit method FlagOK</p>
+With this code in place, you simply add a new column to the <span class=code>sConstants_listdef</span> schema class, and the next time you initialize the <span class=code>oConstants</span> object, the getter and setter methods are added for you.
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=autoaddconstantspropertym>
+</a>

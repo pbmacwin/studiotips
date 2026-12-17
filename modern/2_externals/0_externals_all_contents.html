@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Externals (All Contents) — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="0_externals_all_contents.html" aria-current="page">Externals (All Contents)</a></li><li><a href="1_external_components.html">External Components</a></li><li><a href="2_blowfish_object.html">Blowfish Object</a></li><li><a href="3_html_control.html">HTMLControl</a></li><li><a href="4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Externals</span><span aria-hidden="true">/</span><span aria-current="page">Externals (All Contents)</span></nav>
+    <p class="original-link"><a href="../../2_externals/0_externals_all_contents.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_externals_all_contents.html"> Externals </a>   &gt;   Externals (All Contents)</p>
+
+<h2 id="externalcomponents" name="externalcomponents">External Components</h2>
+<p>Trying to find documentation on the external components provided with Omnis Studio can sometimes be a challenge.</p>
+<p>This section is an attempt to document and demonstrate the external components provided by Omnis Studio.</p>
+If you have information or demos, please email them to <a href="mailto:doug@vencor.ca">doug@vencor.ca</a>
+
+<h3 id="instantiatinganexternalco" name="instantiatinganexternalco">Instantiating an External Component</h3>
+<p>To use an external component you need to instantiate it with a variable.</p>
+<ol>
+ <li>Create an object type variable.</li>
+ <li>Click the variable subtype and in the treelist select the <strong>External Objects</strong> node.</li>
+ <li>Open the node and select the external object of your choosing from the child nodes.</li>
+</ol>If the external object does not appear in the child nodes you may need to load the component.
+
+<h3 id="loadingexternalcomponents" name="loadingexternalcomponents">Loading External Components</h3>
+<p>If an external component is not in the <strong>External Objects</strong> node of the object variable subtype, you need to set Omnis Studio to pre-load it using the <strong>External Components</strong> window.</p>
+<ol>
+ <li><strong>F2 Browser</strong> &gt; select your library in the treelist &gt; click <strong>External Components</strong>. This opens the <strong>External Components</strong> window.</li>
+ <li>Open the <strong>External Components</strong> root node of the treelist.</li>
+ <li>Select the child node external component you are looking for. </li>
+ <li>In the <strong>Pre-Load Status</strong> group box, click either the <strong>Starting Omnis</strong> or <strong>Opening 'YourLibName'</strong> radio button.</li>
+ <li>Click the <strong>OK</strong> button when you are done.</li>
+ <li>Quit and reopen Omnis Studio. Omnis Studio will load the external component.</li>
+</ol>
+
+<h3 id="externalcomponentsbrowser" name="externalcomponentsbrowser">External Components Browser</h3>
+<p>The function <code>sys(4019)</code> opens an <strong>External Components Browser</strong> window.</p>
+<p>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> to open the <strong>External Components Browser</strong>.</p>
+Scroll through the list of external compenents. When you click on a component, the properties, events, and functions supported by the component are listed. When you click on a property, a description of the property is displayed in the bottom of the browser.
+
+<h2 id="blowfishobject" name="blowfishobject">Blowfish Object</h2>
+<p>The blowfish external can be use to encrypt/decrypt passwords.</p>
+<p>It is best to store all passwords in an encrypted form so that nobody, not even the system administrator, can see actual passwords. If a user forgets their password it is better practice to reset the password, than to view their existing password.</p>
+<p>To use the blowfish external you need to instantiate it with an object type variable.</p>
+<ol>
+ <li>Create an object type variable.</li>
+ <li>Set the variable subtype to point to <strong>External Objects</strong> &gt; <strong>Blowfish</strong>.</li>
+</ol>
+
+<h3 id="encryptastring" name="encryptastring">Encrypt a String</h3>
+<ol>
+ <li>Send the blowfish external an initial key using the <code>$initkey</code> method. You must remember this key in order to decrypt the message.</li>
+ <li>Ask the blowfish external to encrypt a string by sending it a <code>$encrypt(pStringValue)</code> message.</li>
+ <li>The blowfish external returns a binary value which is the encrypted string value.</li>
+ <li>You can then store the encrypted string in your database as a blob or in a file.</li>
+</ol><pre class="code-block"><code>Calculate cInitialKey as 'mykey'
+
+Do oBlowfish.$initkey(cInitialKey)
+
+
+
+Prompt for input Enter a password to encrypt Returns MyPassword
+
+Do oBlowfish.$encrypt(MyPassword) Returns cBinaryVariable
+
+OK message (Icon) {Your password has been encrypted to a binary value using the key '[cInitialKey]'////The 'Decrypt a String' demo will decrypt the string.}</code></pre>
+
+<h3 id="decryptastring" name="decryptastring">Decrypt a String</h3>
+<ol>
+ <li>Send the blowfish external an initial key using the <code>$initkey</code> method. It must be the key that was used to encrypt the message.</li>
+ <li>Ask the blowfish external to decrypt the binary value by sending it a <code>$encrypt(pBinaryValue)</code> message.</li>
+ <li>The blowfish external returns the decrypted string value.</li>
+</ol><pre class="code-block"><code>Do oBlowfish.$initkey(cInitialKey)
+
+Do oBlowfish.$decrypt(cBinaryVariable) Returns DecryptedString
+
+OK message (Icon) {The decrypted password is: '[DecryptedString]'}</code></pre>
+
+<h3 id="implementingblowfish" name="implementingblowfish">Implementing Blowfish</h3>
+<p>I am a newbie to encryption so the following comments are just some of my initial thoughts on implementing blowfish.</p>
+<p>Where do we store the key?</p>
+<ol>
+ <li>You could <em>hard code</em> the <code>$initkey</code> somewhere in the application. The risk is that any developer who views the code can see the initial key and then use the blowfish external to decrypt any encrypted text. That may or may not be a problem depending on the application.</li>
+ <li>For storing passwords you could use the user's password for the <code>$initkey</code>. I tested this and the only way to decrypt the binary variable was to use the correct password.<br>
+<br>
+Would using the password as the initial key for their password be a problem? I'm not sure. You wouldn't want to use the user password as the initial key to anything other than their own password!</li>
+</ol><pre class="code-block"><code>Calculate cInitialKey as 'mykey'
+
+Prompt for input Enter a password to encrypt Returns MyPassword
+
+Do oBlowfish.$initkey(MyPassword)
+
+
+
+Do oBlowfish.$encrypt(MyPassword) Returns cBinaryVariable
+
+OK message (Icon) {Your password has been encrypted to a binary value.}
+
+
+
+Prompt for input Enter your password Returns RenterPassword
+
+Do oBlowfish.$initkey(RenterPassword)
+
+Do oBlowfish.$decrypt(cBinaryVariable) Returns DecryptedString
+
+OK message (Icon) {The decrypted password is: '[DecryptedString]'}</code></pre>
+
+<h3 id="includeheader" name="includeheader">Include Header</h3>
+<p>The Omnis Studio <strong>F1 Help</strong> discusses an optional header parameter as follows:</p>
+<p>The <code>bIncludeHeader</code> parameter is a boolean to indicate whether or not a header should be appended to the data. The encrypted data is always the same length as the decrypted data except for an additional 8 byte header (if required).</p>
+I tested encrypting a message with <code>bIncludeHeader</code> set to true, and then decrypting with <code>bIncludeHeader</code> set to false. (Just to see what would happen.) This exercise succeeded in crashing Omnis Studio v4.0. Needless to say I didn't bother testing any further.
+
+<h2 id="htmlcontrol" name="htmlcontrol">HTMLControl</h2>
+<p>Documentation on the <strong>HTML Control</strong> is available in the <strong>F1 Help</strong> by searching for <strong>Document Viewer</strong>. (not HTML Control as I discovered.) Some of the information in this section is copied directly from the <strong>F1 Help</strong>.</p>
+<p>The <strong>Document Viewer</strong> is an external component for viewing HTML files in a window class. The <strong>Document Viewer</strong> is used extensively in Omnis, specifically in the <strong>Welcome</strong> application to display the Omnis help and tutorial HTML files.</p>
+<p>When placed on a window you can change the properties of the HTML component under the <strong>Custom</strong> tab in the <strong>Property Manager</strong>. The component does not have a <code>$dataname</code> property, instead you specify the path to an HTML text file in the <code>$filename</code> property. You can set the <code>$filename</code> in design mode or set it dynamically at runtime.</p>
+<p>The HTML control can display HTML files stored locally. Unfortunately, the HTML control can not display files or images on the internet.</p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Use the <code>openURL</code> object class available in the downloads section of the <a href="http://www.studiotips.net/">studiotips.net</a> to open the client's default web to a URL which you specify.</p>
+</aside><p>The section explains the special properties and methods for the HTML control.</p>
+<p>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> to test the various properties and methods of an <strong>HTML Control</strong> component.</p>
+The first time you run this demo, you must click the <strong>Set an HTML File</strong> button and point the control to a valid HTML file on your computer.
+
+<h3 id="event" name="event">$event</h3>
+<p>The HTML component reports many different events and you can write event handlers in the object's <code>$event</code> method to handle them. When you create the HTML component from the <strong>Component Store</strong> a template <code>$event</code> method is inserted to handle the basic events in the object at runtime. Note all the events for the HTML component return the <code>$ident</code> of the field as the first event parameter.</p>
+<p>The HTML component receives the following event messages:</p>
+<ul>
+ <li><code>evAnimateScrollEnd</code> - sent when the HTML component is finished scrolling; returns the parameters <code>pEventCode, pCtrlIdent</code></li>
+ <li><code>evEventTag</code> - sent when an embedded custom Html tag is read; returns the parameters <code>pEventCode, pCtrlIdent, pName, pValue</code></li>
+ <li><code>evExecTag</code> - sent when an embedded custom Html tag is executed; returns the parameters <code>pEventCode, pCtrlIdent, pTagName, pTagValues</code></li>
+ <li><code>evHyperlink</code> - sent when a hyperlink is clicked; returns the parameters <pre class="code-block"><code>pEventCode, pCtrlIdent, pHRef, pName, pTarget, pTitle</code></pre>
+</li>
+ <li><code>evImagePluginCreate</code> - sent when an embedded image plugin is invoked, such as an embedded JPEG object; returns the parameters <code>pEventCode, pCtrlIdent, pType, pProperties, pWindowRef, pWidthRef, pHeightRef</code></li>
+ <li><code>evPluginDestroy</code><br>
+sent when an embedded plugin is destroyed; returns the parameters <code>pEventCode, pCtrlIdent</code></li>
+ <li><code>evSetTitle</code><br>
+sent when the Html document is read; returns the parameters <pre class="code-block"><code>pEventCode, pCtrlIdent, pTitle</code></pre>
+</li>
+ <li><code>evXCompPluginCreate</code><br>
+sent when an embedded external component is invoked; returns the parameters <code>pEventCode, pCtrlIdent, pComponentLib, pComponentCtrl, pProperties, pWindowRef, pWidthRef, pHeightRef</code></li>
+</ul>
+<p>The sample code below was pasted from the <code>$event</code> method of the <strong>HTML Control</strong> in the <strong>Component Store</strong>.</p>
+<pre class="code-block"><code>On evAnimateScrollEnd
+
+; 
+
+
+
+On evSetTitle
+
+Calculate $cwind.$title as pTitle
+
+
+
+On evHyperlink
+
+If pos(".lbs",pHRef)
+
+   Calculate lOmnisLibPath as pHRef
+
+   Do $cobj.$pathtoapi(lOmnisLibPath)
+
+   Open library (Do not close others) {[lOmnisLibPath]}
+
+Else
+
+   Do method $setUrl (pHRef)
+
+End If
+
+
+
+On evEventTag
+
+; deal with custom html events
+
+
+
+On evExecTag
+
+; deal with the following html tags (pTagValues contains list of propertie names and values)
+
+; &lt;BGSOUND loop=value src=url&gt;
+
+
+
+On evImagePluginCreate
+
+Switch pType
+
+   Case 'JPEG'
+
+      Set reference lObjRef to $cinst.$objs.$add(kComponent,"JPEG Library","JPEG Control",-100,-100,10,10,kFalse,kFalse)
+
+   Case 'GIF'
+
+      Set reference lObjRef to $cinst.$objs.$add(kComponent,"Gif Library","Gif Control",-200,-200,10,10,kFalse,kFalse)
+
+   Case 'PCX'
+
+      Set reference lObjRef to $cinst.$objs.$add(kComponent,"PCX Library","PCX Control",-200,-200,10,10,kFalse,kFalse)
+
+End Switch
+
+Do lObjRef.$visible.$assign(kFalse)
+
+Do method AssignProperties (lObjRef,pProperties)
+
+Calculate as eval('pWindowRef.$assign(lObjRef.$framehwnd)')
+
+If not(pWidthRef)
+
+   Calculate as eval('pWidthRef.$assign(lObjRef.$imagewidth)')
+
+End If
+
+If not(pHeightRef)
+
+   Calculate as eval('pHeightRef.$assign(lObjRef.$imageheight)')
+
+End If
+
+Do __HtmlCtrlObjsList.$add(pCtrlIdent,lObjRef.$ident)
+
+
+
+On evXCompPluginCreate
+
+If pComponentLib="internal"
+
+   Set reference lObjRef to $cinst.$objs.$add(eval(pComponentCtrl),-pWidthRef,-pHeightRef,pWidthRef,pHeightRef,kFalse,kFalse)
+
+Else
+
+   Set reference lObjRef to $cinst.$objs.$add(kComponent,pComponentLib,pComponentCtrl,-pWidthRef,-pHeightRef,pWidthRef,pHeightRef,kFalse,kFalse)
+
+   If pComponentCtrl=$cobj.$componentctrl
+
+      Calculate lObjRef.$eventhwnd as $cobj.$framehwnd
+
+   End If
+
+End If
+
+Do method AssignProperties (lObjRef,pProperties)
+
+Calculate as eval('pWindowRef.$assign(lObjRef.$framehwnd)')
+
+Do __HtmlCtrlObjsList.$add(pCtrlIdent,lObjRef.$ident)
+
+
+
+On evPluginDestroy
+
+Do __HtmlCtrlObjsList.$search(__HtmlCtrlident=pCtrlIdent,kTrue,kFalse,kTrue,kTrue)
+
+Do __HtmlCtrlObjsList.$first(kTrue,kTrue) Returns lSearchRef
+
+While len(lSearchRef)
+
+   Do __HtmlCtrlObjsList.$loadcols()
+
+   Set reference lObjRef to $cinst.$objs.$findident(__HtmlCtrlObjIdent) ;; get reference to plugin object
+
+   Do $cinst.$objs.$remove(lObjRef) ;; remove plugin object from window
+
+   Do __HtmlCtrlObjsList.$remove(__HtmlCtrlObjsList) ;; remove object from list
+
+   Do __HtmlCtrlObjsList.$first(kTrue,kTrue) Returns lSearchRef
+
+End While</code></pre>
+
+<h3 id="filename" name="filename">$filename</h3>
+<p>The HTML control will display the HTML file specified in the <code>$filename</code> property.</p>
+<p>The file made be a valid HTML file on the local machine or local network.</p>
+<code>Do HTMLControlRef.$filename.$assign(FilePath)</code>
+
+<h3 id="fontsizeadj" name="fontsizeadj">$fontsizeadj</h3>
+<p>A numeric adjustment between -3 and 3 to apply to the font size</p>
+<pre class="code-block"><code>; Increase font size
+
+If HTMLControlRef.$fontsizeadj&lt;3
+
+   Do HTMLControlRef.$fontsizeadj.$assign(HTMLControlRef.$fontsizeadj+1)
+
+End If
+
+
+
+; Decrease font size
+
+If HTMLControlRef.$fontsizeadj&gt;-3
+
+   Do HTMLControlRef.$fontsizeadj.$assign(HTMLControlRef.$fontsizeadj-1)
+
+End If</code></pre>
+
+<h3 id="getselectedtext" name="getselectedtext">$getselectedtext</h3>
+<pre class="code-block"><code>Do HTMLControlRef.$getselectedtext(cText)</code></pre>
+<p>Sets <code>cText</code> to the text which is currently selected in the document.</p>
+Text that is selected by <code>$searchwords</code> is ignored by this method.
+
+<h3 id="pathtoapi" name="pathtoapi">$pathtoapi</h3>
+<p>Converts <code>cPath</code> from the HTML syntax to the syntax for the current platform, and sets <code>cPath</code> to the result.</p>
+<p><code>Do HTMLControlRef.$pathtoapi(cPath)</code></p>
+I haven't figured out where or how I would use this method.
+
+<h3 id="pathtohtml" name="pathtohtml">$pathtohtml</h3>
+<p>Converts <code>cPath</code> from the syntax for the current platform to the HTML syntax, and sets <code>cPath</code> to the result.</p>
+<p><code>Do HTMLControlRef.$pathtothml(cPath)</code></p>
+I haven't figured out where or how I would use this method.
+
+<h3 id="printdocument" name="printdocument">$printdocument</h3>
+<p>Prints the document</p>
+<code>Do HTMLControlRef.$printdocument()</code>
+
+<h3 id="searchwords" name="searchwords">$searchwords</h3>
+<p>A space separated list of up to five words which will be highlighted in the displayed document when the document is opened.</p>
+<p>The <code>$searchwords</code> property must be set before setting the <code>$filename</code> property, so after you set the <code>$seachwords</code> property you will need to reset the <code>$filename</code> property.</p>
+<pre class="code-block"><code>Do HTMLControlRef.$searchwords.$assign(cSearchString)
+
+Do HTMLControlRef.$filename.$assign(irHTMLCtrl.$filename)</code></pre>
+
+<h3 id="startanimatescroll" name="startanimatescroll">$startanimatescroll</h3>
+<p>Starts scrolling the document once every <code>iInterval</code> milliseconds by the specified units</p>
+<pre class="code-block"><code>Do HTMLControlRef.$startanimatescroll(iHorzScrollUnits,iVertScrollUnits,iInterval)
+
+
+
+Do HTMLControlRef.$startanimatescroll(0,1,100)</code></pre>
+
+<h3 id="stopanimatescroll" name="stopanimatescroll">$stopanimatescroll</h3>
+<p>Stops automatic scrolling of the document</p>
+<code>Do HTMLControlRef.$stopanimatescroll()</code>
+
+<h3 id="lininguphyperlinks" name="lininguphyperlinks">Lining up Hyperlinks</h3>
+<p>If you want to overlay a multi-line entry field with an hmtl view of the same thing with hyperlinks added you run into a problem with the margins shifting. While that xcomp doesn't have any margin control properties, you can compensate in the HTML itself, adding to the opening body tag:</p>
+<p><code>&lt;body topmargin=-10 leftmargin=-1&gt;</code></p>
+<p>You will need to adjust the values for the font and size you use in order to shift the text to align with the scrolling entry field behind the html overlay. Once added you can make the hyperlinks come and go without any shifty glitches.</p>
+<em>This tip has been provided by Kelly Burgess and Michael Monschau.</em>
+
+<h2 id="timerobject" name="timerobject">Timer Object</h2>
+<p>The first time I tried to use the timer object it took a while to find because it wasn't loaded. Review the topic on <strong>Loading External Components</strong> if the <strong>Timer</strong> object doesn't show up in your external components treelist.</p>
+<p>To use the timer object you first create an <em>object class</em> which has the timer object as its <em>superclass</em>.</p>
+<ol>
+ <li>Create a new object class. e.g. <kbd>oCustomTimer</kbd></li>
+ <li>With the object class selected, press <kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Click the <code>$superclass</code> property droplist button.</li>
+ <li>Scroll down the treelist to the <strong>External Objects</strong> node and select the <strong>Timer</strong> child node.</li>
+</ol>
+<p>Once the timer <em>object class</em> is created, you can instantiate it using an object data type <em>variable</em>. Depending on the purpose you can use a task variable, class variable, or instance variable to instantiate your object class which has the timer object as its superclass.</p>
+<ol>
+ <li>Go to the variables pane in the method editor of the class where you wish to instantiate the timer object subclass.</li>
+ <li>Add a new variable. eg. instance variable <kbd>ioTimerObj</kbd></li>
+ <li>Set the <strong>Type</strong> to <kbd>Object</kbd>.</li>
+ <li>Click the droplist of the variable's <strong>Subtype</strong>.</li>
+ <li>Navigate to the timer object class which you created in your library.</li>
+</ol>
+<p>Your <strong>Timer</strong> object class will have several properties and methods which are reviewed below.</p>
+Click the <strong>Run Demo</strong> button to open a window which demonstrates an <code>oTimerDemo</code> object class and a technique for adding an <em>observer</em> to a timer object. The observer is notified each time a <code>$timer</code> message is received by the timer object.
+
+<h3 id="autoreset" name="autoreset">$autoreset</h3>
+<p>The timer object <code>$autoreset</code> property can be set to <code>kTrue</code> or <code>kFalse</code>.</p>
+If set to <code>kFalse</code> the timer object will send a <code>$timer</code> message once and then stop. If set to <code>kTrue</code> the timer object will continue to send <code>$timer</code> messages at the interval specified by the <code>$timervalue</code> and <code>$useseconds</code> properties until it is sent a <code>$stoptimer</code> message.
+
+<h3 id="reentrant" name="reentrant">$reentrant</h3>
+<p>The timer object <code>$reentrant</code> property can be set to <code>kTrue</code> or <code>kFalse</code>.</p>
+<p>If set to <code>kTrue</code> the timer sends a <code>$timer</code> message and immediately restarts the timer without waiting for the <code>$timer</code> method to execute.</p>
+If set to <code>kFalse</code> the timer sends a <code>$timer</code> message and waits for the <code>$timer</code> method to complete before restarting the timer.
+
+<h3 id="resettimer" name="resettimer">$resettimer</h3>
+Sending a <code>$resettimer</code> message to the timer object stops and then restarts the timer using the current value of <code>$timervalue</code>.
+
+<h3 id="starttimer" name="starttimer">$starttimer</h3>
+Sending a <code>$starttimer</code> message to the timer object starts the timer using the current value of <code>$timervalue</code>.
+
+<h3 id="stoptimer" name="stoptimer">$stoptimer</h3>
+Sending a <code>$starttimer</code> message to the timer object stops the timer.
+
+<h3 id="timer" name="timer">$timer</h3>
+When the timer counts down to zero a <code>$timer</code> message to the timer object. The <code>pEventCode</code> is <code>evTimer</code>. You override the <code>$timer</code> method of your timer object subclass and enter the code you want executed when the timer counts down to zero.
+
+<h3 id="timervalue" name="timervalue">$timervalue</h3>
+The timer object <code>$timervalue</code> property can be set to any integer value. The unit of measure will either be seconds or milliseconds depending on the <code>$useseconds</code> property setting.
+
+<h3 id="useseconds" name="useseconds">$useseconds</h3>
+<p>The timer object <code>$useseconds</code> property can be set to <code>kTrue</code> or <code>kFalse</code>.</p>
+If set to <code>kTrue</code> the unit of measure for <code>$timervalue</code> will be <em>seconds</em>. If set to <code>kFalse</code> the unit of measure will be <em>milliseconds</em>.
+
+<h3 id="timercrashesomnis" name="timercrashesomnis">Timer Crashes Omnis</h3>
+<p>Some Omnis developers have reported that a timer object initiated method will crash Omnis Studio if the timer object initiated method kicks in when another Omnis Studio method is executing.</p>
+<p>To prevent this from happening you can use the <code>sys(90)</code> function to check the number of methods in the method stack and abort running the timer object method if other methods are running at the same time.</p>
+<p>Place the following code at the start of your <code>$timer</code> method:</p>
+<pre class="code-block"><code>; Check the number of methods currently in the method stack.
+
+Calculate MethodStackLineCount as sys(90)
+
+If MethodStackLineCount&lt;&gt;1
+
+   
+
+   ; A method other than this one is currently running.
+
+   ; Restart the timer object if it is not $reentrant.
+
+   If $cinst.$reentrant=kFalse
+
+      Do $cinst.$starttimer()
+
+   End If
+
+   Calculate FlagOK as kTrue
+
+   
+
+Else
+
+   
+
+   ; No other methods are in the method stack.
+
+   ; Run the timer object method initiated code.
+
+   Breakpoint
+
+   
+
+End If
+
+Quit method FlagOK</code></pre>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>The <code>sys(9)</code> function does not work for web client requests running in a thread of the multi-threaded server.</p>
+</aside>
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="../1_about/7_versions.html"><span>Previous</span><strong>Versions</strong></a><a class="pager-next" href="1_external_components.html"><span>Next</span><strong>External Components</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#externalcomponents">External Components</a></li><li class="outline-level-3"><a href="#instantiatinganexternalco">Instantiating an External Component</a></li><li class="outline-level-3"><a href="#loadingexternalcomponents">Loading External Components</a></li><li class="outline-level-3"><a href="#externalcomponentsbrowser">External Components Browser</a></li><li class="outline-level-2"><a href="#blowfishobject">Blowfish Object</a></li><li class="outline-level-3"><a href="#encryptastring">Encrypt a String</a></li><li class="outline-level-3"><a href="#decryptastring">Decrypt a String</a></li><li class="outline-level-3"><a href="#implementingblowfish">Implementing Blowfish</a></li><li class="outline-level-3"><a href="#includeheader">Include Header</a></li><li class="outline-level-2"><a href="#htmlcontrol">HTMLControl</a></li><li class="outline-level-3"><a href="#event">$event</a></li><li class="outline-level-3"><a href="#filename">$filename</a></li><li class="outline-level-3"><a href="#fontsizeadj">$fontsizeadj</a></li><li class="outline-level-3"><a href="#getselectedtext">$getselectedtext</a></li><li class="outline-level-3"><a href="#pathtoapi">$pathtoapi</a></li><li class="outline-level-3"><a href="#pathtohtml">$pathtohtml</a></li><li class="outline-level-3"><a href="#printdocument">$printdocument</a></li><li class="outline-level-3"><a href="#searchwords">$searchwords</a></li><li class="outline-level-3"><a href="#startanimatescroll">$startanimatescroll</a></li><li class="outline-level-3"><a href="#stopanimatescroll">$stopanimatescroll</a></li><li class="outline-level-3"><a href="#lininguphyperlinks">Lining up Hyperlinks</a></li><li class="outline-level-2"><a href="#timerobject">Timer Object</a></li><li class="outline-level-3"><a href="#autoreset">$autoreset</a></li><li class="outline-level-3"><a href="#reentrant">$reentrant</a></li><li class="outline-level-3"><a href="#resettimer">$resettimer</a></li><li class="outline-level-3"><a href="#starttimer">$starttimer</a></li><li class="outline-level-3"><a href="#stoptimer">$stoptimer</a></li><li class="outline-level-3"><a href="#timer">$timer</a></li><li class="outline-level-3"><a href="#timervalue">$timervalue</a></li><li class="outline-level-3"><a href="#useseconds">$useseconds</a></li><li class="outline-level-3"><a href="#timercrashesomnis">Timer Crashes Omnis</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

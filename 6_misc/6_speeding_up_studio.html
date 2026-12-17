@@ -1,0 +1,64 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/misc/speedingupstudio.html 
+ saved date: Thu Dec 17 2026 13:59:07 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Speeding up Studio</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.omcomment{color:red}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/misc/speedingupstudio.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/misc/index.html> Misc </a> &nbsp; &gt; &nbsp; Speeding up Studio</p>
+<a name=speedingupstudio>
+<h2>Speeding up Studio</h2>
+<p>If you are converting an existing Omnis Classic application to Omnis Studio you might be in for a surprise... your application will likely run slower in Omnis Studio than it did in Omnis Classic.</p>
+<p>Studio gives you lots of neat new objects and features and it gives you an object-oriented programming development tool, but there is a price to pay.</p>
+<p>This section provide information on things you can do in Omnis Studio to help your application run quicker.</p>
+<p>If you know of additional things or have additional information please email me.</p>
+<p>COMMENTS BY REG PALING (a snip from the List Server)</p>
+<p>Occasionally in the past we've had a lister getting into a panic about performance of their new Studio app because they made a few design decisions which didn't work well on the first attempt, and with help from the list they've made a few adjustments and it has all been sweet.</p>
+<p>So, with Studio you do have to design carefully to avoid creating structures that get bogged down in too many levels of processing. If you really need to create complexity, then don't be shy about demanding the fastest possible hardware to run it on. It's your choice as a designer: create simple structures and they will run fine on six-year-old hardware, or create complex structures which require a newer-generation machine.</p>
+<p>For those who have simple applications, the conversion from O7 to Studio can be fairly easy. For those with complex applications in O7, think about how much time and effort you applied to fine-tuning your application, but then don't expect that same fine-tuning is going to work well in Omnis Studio - maybe the opposite, and you'll have to put in double effort to dismantle all that work and then re-do it.</p>
+All in all, it's worth the move, and we just need to unlearn some habits and learn a few new ones. Cheers, Reg.
+</a><a name=complexgrids>
+<h3>Complex Grids</h3>
+<p>There have been complaints about the <em>wave effect</em> redraw of complex grids. You can do almost anything with a complex grid, but as the name states, they are complex. Each line of a complex grid is in effect a separate <em>instance</em>. A 100 line complex grid has 100 line <em>instances</em>. Each instance can have exceptions for each field inside of it.</p>
+<p>I use complex grids whenever I want the user to be able to edit data directly in a list. (Purchase Order items, AR and AP Invoice items, etc.) Fortunately, the complex grids in my application are generally under 10-40 lines so I haven't hit the <em>slow redraw wave effect</em> that others complain about.</p>
+If you are using 100+ line complex grids with lots of exceptions and <span class=code>$event</span> methods you might get frustrated with complex grids.
+</a><a name=maxcachedclasses>
+<h3>Max Cached Classes</h3>
+<p>In the Omnis Studio <span class=nav>Preferences</span> , there is a property <span class=code>$maxcachedclasses</span>. I believe Omnis defaults it to 100. Bump it up to 200 or higher. You can experiment with different settings.</p>
+<p>Before Omnis added this property my application would run slower and slower the longer I used it until finally I'd have to quit and restart Omnis Studio. If you find your application running slower the longer you run it ... there's a good chance you need to bump <span class=nav>$maxcachedclasses</span> up. To set this for runtime users I set it using notation in the main library's <span class=code>Startup_Task</span>.</p>
+<p>There is no clear answer on the best setting for this property. The default is <span class=code>100</span>. At the time of writing this tip I have set to <span class=code>200</span> in the <span class=code>Startup_Task</span> of my main library to make sure runtime users of my application are automatically set to <span class=code>200</span>.</p>
+<p><span class=code>Do $prefs.$maxcachedclasses.$assign(200)</span></p>
+<p>Setting <span class=code>$maxcachedclasses</span> to some wildly high number is not advisable as it could start to hamper performance.</p>
+<p><strong>Advice from Tech Support</strong></p>
+<p>Some developers have noticed that issuing <span class=code>$definefromsqlclass</span> causes a sizeable performance hit.</p>
+<p>At present we are unable to fully explain exactly what is happening here. Our thought is that this may be connected to class caching. In that the SQL classes are not in the cache and must be read from disk. This may mean that you need to adjust <span class=code>$prefs.$maxcachedclasses</span> to remove this problem. We have not seen the problem and therefore this may not be the case.</p>
+<p>I include the details on the sys functions that may be used to analyse the caching performance.</p>
+<p><span class=code>sys(190)</span> returns the number of times Omnis has loaded a class from disk and added it to the memory class cache.</p>
+<p><span class=code>sys(191)</span> returns the number of times Omnis deleted a memory class cache entry, when it added a<br>
+class to the cache, meaning that the class deleted from the cache may need to be reloaded.</p>
+<span class=code>sys(190)</span> and <span class=code>sys(191)</span> provide information you can use to monitor the impact of changing the <span class=code>$maxcachedclasses</span> preference. Too low a value for this preference may result in a performance hit, due to too many classes being repeatedly loaded from disk.
+</a><a name=omnissql>
+<h3>OmnisSQL</h3>
+<p>The Omnis data file is a helpful SQL learning tool, it's free, and it works good, but don't expect it to work like Oracle, MySQL, or FrontBase.</p>
+<p>OMNISSQL will bog down if you include too many arguments in your SQL select, include an <span class=code>ORDER BY</span>, or try join too many tables.</p>
+If you are running into speed issues with the Omnis data file switch to using a real RDBMS. At the time of writing this FrontBase is free so why not download and install it and enjoy all the benefits of a real RDBMS. (primary and foreign key integrity, commit and rollback, etc.) It might take a few days to adapt to a real RDBMS but the benefits are tremendous.
+</a><a name=subwindows>
+<h3>Subwindows</h3>
+<p>If you load up a window with 100+ fields using tab panes and/or page panes opening the window will seem to take forever. The reason is that the Omnis Studio supports multiple window instances, superclass/subclass structure, a <span class=code>$construct</span> for every field in the window, etc. All that neat object-oriented programming stuff comes at a price.</p>
+<p>The solution I found is to use tab panes and page panes. Each layer of the tab/page pane has an empty subwindow field set to kEFposClient and the <span class=code>$classname</span> left blank. Opening a window like this is very fast. :-)</p>
+<p>Using notation you <span class=code>$assign</span> the <span class=code>$classname</span> for the tab/page panes only as the user requests to do so. So in reality tab/page pane 1 will have its <span class=code>$classname</span> set when you open the window. When the user clicks on a different tab you intercept the click and set the <span class=code>$classname</span>.</p>
+<p class=code><span class=omcomment>; $event method of tab pane with empty subwindows on each pane.</span><br>
+On evTabClicked<br>
+Switch pTabNumber<br>
+&nbsp;&nbsp;&nbsp;Case 2<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do $cinst.$objs.TabPane.$objs.SubWin2.$classname.$assign('wSubwindowNameB')<br>
+&nbsp;&nbsp;&nbsp;Case 3<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do $cinst.$objs.TabPane.$objs.SubWin2.$classname.$assign('wSubwindowNameC')<br>
+End Switch</p>
+This stratgy keeps your window classes light and <em>flat</em>. Using subwindows also allows you to reuse the same window in many places. I have a single headed list subwindow that is instantiated for virtually every headed list in my application ... it's properties are assigned notationally on the fly.
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=subwindows>
+</a>

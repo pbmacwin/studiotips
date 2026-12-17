@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Web Server — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="1_internet.html">Internet</a></li><li><a href="2_ftp.html">FTP</a></li><li><a href="3_fcp.html">TCP</a></li><li><a href="4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="5_web_client.html">Web Client</a></li><li><a href="6_web_server.html" aria-current="page">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Internet</span><span aria-hidden="true">/</span><span aria-current="page">Web Server</span></nav>
+    <p class="original-link"><a href="../../4_internet/6_web_server.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_internet_all_contents.html"> Internet </a>   &gt;   Web Server</p>
+
+<h2 id="webserver" name="webserver">Web Server</h2>
+The <strong>Omnis Web App Server</strong> process is activated by a CGI installed on the web server. The CGI listens for requests on the <code>$serverport</code> specified in your Omnis Studio preferences (default 5912). When an HTTP POST or HTTP GET is received on the specified port the CGI forwards the request to the Omnis library and remote task class specified in the HTTP request. (<code>OmnisLibrary, OmnisClass</code>) The Omnis Web App Server process instantiates the remote task passing along the HTTP POST or HTTP GET parameters to the <code>$construct</code> method of the remote task.
+
+<h3 id="webserversetuplinux" name="webserversetuplinux">Web Server Setup - Linux</h3>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>The following information is outdated. You will need to interpolate the information and use at your own discretion.</p>
+</aside><p>I ran into some problems installing and setting up the Omnis Server on the Linux box which I use for serving the Vencor web site. The problems were inflicted because I downloaded the RPM from omnis.net rather than installing from the CD supplied by Omnis Studio. The downloaded RPM didn't automatically copy the <span>.so</span> files from the <span>rainingdata</span> folder to <code>/usr/lib</code> folder.</p>
+<p>Here are the steps I followed for installing the Omnis Web Server onto my Linux box.</p>
+<ol>
+ <li>Using a Linux web browser download the <span>omnisserver.rpm</span> file from Omnis Softwre.</li>
+ <li>Save the rpm file to the home directory.</li>
+ <li>Go to terminal mode.</li>
+ <li>Go to the home directory.</li>
+ <li>Switch to super user. Enter: <kbd>su</kbd></li>
+ <li>Install the packger. Enter: <kbd>rpm-i omnisserver.rpm</kbd> <br>
+<br>
+This creates the necessary directories and puts the files in <span>/usr/local/rainingdata/os321web</span>. (321represents the Omnis version. This will vary depending on the version you are using.)</li>
+ <li>Copy the <span>nhp-omniscgi</span> file to the <span>cgi-bin</span> directory.</li>
+ <li>Go to the <span>cgi-bin</span> directory to make sure it exists. Enter: <kbd>cd /var/www/cgi-bin</kbd></li>
+ <li>Make sure the <span>nhp</span> file exists. Enter: <kbd>ls /usr/local/rainingdata/os321web/webserver</kbd></li>
+ <li>Copy the file to the cgi-bin directory.<br>
+Enter: <kbd>cp /usr/local/rainingdata/os321web/webserver/nhp-omniscgi nhp-omniscgi</kbd></li>
+ <li>Copy the <span>.so</span> files to the <span>/usr/lib directory</span></li>
+ <li>Go to the <span>os321web</span> directory. Enter: <kbd>cd /usr/local/rainingdata/os321web</kbd></li>
+ <li>List the <code>.so</code> files. Enter: <kbd>ls *.so</kbd></li>
+ <li>Copy the <code>.so</code> files to <span>usr/lib</span>. Enter: <kbd>cp *.so /usr/lib</kbd></li>
+</ol>
+<p>All going well you should be able to startup the Omnis Studio server as follows:</p>
+<p>Enter: <kbd>/user/local/rainingdata/o321web/omnis &amp;</kbd></p>
+<p>The '&amp;' ampersand spawns the task in the background.</p>
+<p>The first time you run Omnis Studio you will need to serialize it.</p>
+<p>In the Omnis Studio <strong>File</strong> menu &gt; select <strong>Server Configuration</strong>... and set <strong>Server Port</strong> to <kbd>5912</kbd> (or whatever port you choose to have the Omnis Server listen on.)</p>
+<p><strong>Auto Restart Omnis Server and Open Omnis Libraries</strong></p>
+<p>You will likely want Omnis Studio to automatically startup and open your web server application so that if the web server computer is restarted, the Omnis server and your libraries will automatically be reopened.</p>
+<p>One of the option for doing this is to add this to the <span>rc.local</span> file. Steps are as follows:</p>
+<ol>
+ <li>Go to the <code>rc.d</code> directory. Enter: <kbd>cd /etc/rc.d</kbd></li>
+ <li>Edit the <span>rc.local</span> file. Enter: <kbd>pico rc.local</kbd></li>
+ <li>Go to the end of the file and add the following text:<br>
+<kbd>/usr/local/rainingdata/os321web/omnis &amp;</kbd></li>
+ <li>Exit the file and save changes. Enter: <kbd>Ctrl+X</kbd></li>
+</ol>After Linux reboots, the <span>rc.local</span> file will now automatically restart Omnis Studio. In order to get your Omnis web application libraries automatically opened, you simply need to store the libraries in the <span>/os321/startup</span> folder.
+
+<h3 id="webserversetupmacosx" name="webserversetupmacosx">Web Server Setup - Mac OS X</h3>
+<p>Setting up personal web serving on Mac OS X is simple. The steps are as folllows:</p>
+<ol>
+ <li>Select <strong>System Preferences</strong> &gt; click <strong>Sharing</strong>.</li>
+ <li><strong>Services</strong> tab &gt; check <strong>Personal Web Sharing</strong>. <br>
+<br>
+Your computer is now a web server. (Easy eh!?) The URL address for your computer's web sites are specified below the <strong>Services</strong> tab checklist.</li>
+ <li><strong>Finder</strong> &gt; <span>Applications</span> &gt; <span>Omnis Studio</span> application folder &gt; <span>webclient</span> folder &gt; <span>server</span> folder.</li>
+ <li>Right-click on the <span>nph-omniscgi</span> file and select <strong>Copy</strong>.</li>
+ <li><strong>Finder</strong> &gt; <span>Library/WebServer/CGI-Executables</span> folder.</li>
+ <li>Right-click and select <strong>Paste</strong> to copy the <span>nph-omniscgi</span> file into the <span>CGI-Executables</span> folder.</li>
+</ol>That's it, your Mac OS X computer is ready for full testing as an Omnis web app server for both the web client and ultra-thin client.
+
+<h3 id="webserversetupwinxp" name="webserversetupwinxp">Web Server Setup - WinXP</h3>
+<p>I installed IIS (Internet Information Services) on WinXP Pro from the Microsoft CD, however, the version which I got was IIS 5.1, which does not have the <strong>Web Service Extension</strong> option. It turns out I need IIS 6.0 or higher to get that option.</p>
+<p>I tried to upgrade to IIS 6.0 but that failed. I decided to change course and install Apache for WinXP instead.</p>
+<p>First I had to remove IIS 5 &amp; 6<br>
+</p><ol>
+ <li>Start menu &gt; Control Panel</li>
+ <li>Add or Remove Programs &gt; Add/Remove Windows Components</li>
+ <li>Select Internet Information Services and follow the process.</li>
+ <li>WinXP crashed part way through the remove. I had to restart.</li>
+ <li>Running through the process a second time worked fine.</li>
+</ol><p></p>
+<p>Next I went to <a href="http://httpd.apache.org/">http://httpd.apache.org</a> and worked my way to the download for the latest stable version of Apache - Win32 Binary (MSI Installer). The installer did all the work for me.</p>
+<p>There were a few fields I have to fill in:</p>
+<ol>
+ <li>Network Domain: <kbd>127.0.0.1</kbd></li>
+ <li>Server Name: <kbd>localhost</kbd></li>
+ <li>Administrator's Email Address: <kbd>doug@vencor.ca</kbd> (Fill in your own email address)</li>
+ <li>Installation type: Typical Install</li>
+</ol>
+<p>After the installer had done its work I restarted WinXP. Using my web browser enter localhost as the URL and a simple page came up with the text <strong>It works!</strong>. That was good news.</p>
+<p>The Apache folder where <span>http://localhost</span> points to located at: <span>C:\Program Files\Apache Software Foundation\Apache 2.2\htdocs\</span></p>
+<p><span>Apache 2.2</span> in the preceding file path would be replaced with the version of Apache which you downloaded.</p>
+<p>The next step was to install the CGI.</p>
+<ol>
+ <li>Go to the <span>clientserver</span> folder inside the Omnis executable folder. The folder path would be something like:<br>
+<br>
+<span>C:\Program Files\Raining Data\OS42\clientserver</span></li>
+ <li>Look for the nph-omniscgi.exe file. The path from the clientserver folder should be:<br>
+<br>
+<span>\clientserver\server\cgi\nph-omniscgi.exe</span></li>
+ <li>Copy the <span>nph-omniscgi.exe</span> to the cgi-bin folder inside the Apache folder. The path will be something like:<br>
+<br>
+<span>C:\Program Files\Apache Software Foundation\Apache 2.2\cgi-bin\</span></li>
+</ol>That's it! You are ready to test your WinXP localhost Apache web server.
+
+<h3 id="webservertesting" name="webservertesting">Web Server Testing</h3>
+<p>Sometimes I have trouble figuring out what is going wrong with my Omnis Web App and want to do a simple check to see if the Omnis Web App Server is up and running and listening on the specified port.</p>
+<p>I created a tiny library called <span>pingWebApp.lbs</span> and a simple HTML page called <span>pingwebapp.html</span> which I use for testing communication between the web page, the web server, the Omnis Web App Server, and my Omnis Studio library. The files are available to Omnis Studio developers for free.</p>
+<p>Here's the steps I recommend you follow for testing Omnis Web App Server communication.</p>
+<ol>
+ <li>Make sure your web server is running. This could be a web server running as localhost on your computer or a web server a remote computer. Test the web server by opening its home page over your web browser. e.g. <span>http://localhost/index.html</span></li>
+ <li>Download the <strong>pingWebApp</strong> zip file from <a href="http://www.studiotips.nets/downloads">www.studiotips.nets/downloads</a> and unzip the files.</li>
+ <li>Open the <span>pingwebapp.lbs</span> library with a developer version of Omnis Studio on your web server.</li>
+ <li>Check to make sure the <code>$serverport</code> property has been set. You will find it under the <strong>General</strong> tab of Omnis Studio <strong>Preferences</strong>. If the <code>$serverport</code> property is empty, set it to <kbd>5912</kbd> or another port, and then quit and reopen the <span>pingwebapp.lbs</span> library with your developer version of Omnis Studio.<br>
+<br>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>You can not have more than one instance of Omnis Studio running on the same web server with the same port number. Each instance must use a different port number.</p>
+</aside></li>
+ <li>Open the <span>pingwebapp.html</span> file with your browser. (FireFox is recommended for testing.)</li>
+ <li>Read the instruction on the page and set the values in the fields as per the instructions.</li>
+ <li>Click the <strong>Ping Omnis Web App</strong> button. All going well you should receive a reply from the <code>rtPing</code> remote task in the <code>pingWebApp</code> library.</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Copy the <code>rtPing</code> task to all of your OM web apps. You can then <em>ping</em> any of your open Omnis Studio web apps at any time to test communication.</p>
+</aside>
+
+<h3 id="webserverserialize" name="webserverserialize">Web Server Serialize</h3>
+<p>While testing the Omnis server you can use your single user web developer license serial number. Once you are ready to go live, you will need to purchase sufficient web client run-time license(s). If you are using the ultra-thin client you will be able to go a long way on a single Omnis Web App Server license. If f you are using remote forms you will need one license for each simulateous user.</p>
+<p>After you receive the new serial number you will need to reserialize the Omnis server software. The simplest way to do this is to delete the <span>omnis.cfg</span> file located in the <span>studio</span> folder of your Omnis application.</p>
+You will be prompted to enter the new serial number when you reopen Omnis Studio.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="5_web_client.html"><span>Previous</span><strong>Web Client</strong></a><a class="pager-next" href="../5_lists/0_lists_all_contents.html"><span>Next</span><strong>Lists (All Contents)</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#webserver">Web Server</a></li><li class="outline-level-3"><a href="#webserversetuplinux">Web Server Setup - Linux</a></li><li class="outline-level-3"><a href="#webserversetupmacosx">Web Server Setup - Mac OS X</a></li><li class="outline-level-3"><a href="#webserversetupwinxp">Web Server Setup - WinXP</a></li><li class="outline-level-3"><a href="#webservertesting">Web Server Testing</a></li><li class="outline-level-3"><a href="#webserverserialize">Web Server Serialize</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

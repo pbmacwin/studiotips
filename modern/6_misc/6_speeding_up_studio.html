@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Speeding up Studio — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="1_misc.html">Misc</a></li><li><a href="2_component_store.html">Component Store</a></li><li><a href="3_data_importexport.html">Data Import/Export</a></li><li><a href="4_find_and_replace.html">Find And Replace</a></li><li><a href="5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="6_speeding_up_studio.html" aria-current="page">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Misc</span><span aria-hidden="true">/</span><span aria-current="page">Speeding up Studio</span></nav>
+    <p class="original-link"><a href="../../6_misc/6_speeding_up_studio.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_misc_all_contents.html"> Misc </a>   &gt;   Speeding up Studio</p>
+
+<h2 id="speedingupstudio" name="speedingupstudio">Speeding up Studio</h2>
+<p>If you are converting an existing Omnis Classic application to Omnis Studio you might be in for a surprise... your application will likely run slower in Omnis Studio than it did in Omnis Classic.</p>
+<p>Studio gives you lots of neat new objects and features and it gives you an object-oriented programming development tool, but there is a price to pay.</p>
+<p>This section provide information on things you can do in Omnis Studio to help your application run quicker.</p>
+<p>If you know of additional things or have additional information please email me.</p>
+<p>COMMENTS BY REG PALING (a snip from the List Server)</p>
+<p>Occasionally in the past we've had a lister getting into a panic about performance of their new Studio app because they made a few design decisions which didn't work well on the first attempt, and with help from the list they've made a few adjustments and it has all been sweet.</p>
+<p>So, with Studio you do have to design carefully to avoid creating structures that get bogged down in too many levels of processing. If you really need to create complexity, then don't be shy about demanding the fastest possible hardware to run it on. It's your choice as a designer: create simple structures and they will run fine on six-year-old hardware, or create complex structures which require a newer-generation machine.</p>
+<p>For those who have simple applications, the conversion from O7 to Studio can be fairly easy. For those with complex applications in O7, think about how much time and effort you applied to fine-tuning your application, but then don't expect that same fine-tuning is going to work well in Omnis Studio - maybe the opposite, and you'll have to put in double effort to dismantle all that work and then re-do it.</p>
+All in all, it's worth the move, and we just need to unlearn some habits and learn a few new ones. Cheers, Reg.
+
+<h3 id="complexgrids" name="complexgrids">Complex Grids</h3>
+<p>There have been complaints about the <em>wave effect</em> redraw of complex grids. You can do almost anything with a complex grid, but as the name states, they are complex. Each line of a complex grid is in effect a separate <em>instance</em>. A 100 line complex grid has 100 line <em>instances</em>. Each instance can have exceptions for each field inside of it.</p>
+<p>I use complex grids whenever I want the user to be able to edit data directly in a list. (Purchase Order items, AR and AP Invoice items, etc.) Fortunately, the complex grids in my application are generally under 10-40 lines so I haven't hit the <em>slow redraw wave effect</em> that others complain about.</p>
+If you are using 100+ line complex grids with lots of exceptions and <code>$event</code> methods you might get frustrated with complex grids.
+
+<h3 id="maxcachedclasses" name="maxcachedclasses">Max Cached Classes</h3>
+<p>In the Omnis Studio <strong>Preferences</strong> , there is a property <code>$maxcachedclasses</code>. I believe Omnis defaults it to 100. Bump it up to 200 or higher. You can experiment with different settings.</p>
+<p>Before Omnis added this property my application would run slower and slower the longer I used it until finally I'd have to quit and restart Omnis Studio. If you find your application running slower the longer you run it ... there's a good chance you need to bump <strong>$maxcachedclasses</strong> up. To set this for runtime users I set it using notation in the main library's <code>Startup_Task</code>.</p>
+<p>There is no clear answer on the best setting for this property. The default is <code>100</code>. At the time of writing this tip I have set to <code>200</code> in the <code>Startup_Task</code> of my main library to make sure runtime users of my application are automatically set to <code>200</code>.</p>
+<p><code>Do $prefs.$maxcachedclasses.$assign(200)</code></p>
+<p>Setting <code>$maxcachedclasses</code> to some wildly high number is not advisable as it could start to hamper performance.</p>
+<p><strong>Advice from Tech Support</strong></p>
+<p>Some developers have noticed that issuing <code>$definefromsqlclass</code> causes a sizeable performance hit.</p>
+<p>At present we are unable to fully explain exactly what is happening here. Our thought is that this may be connected to class caching. In that the SQL classes are not in the cache and must be read from disk. This may mean that you need to adjust <code>$prefs.$maxcachedclasses</code> to remove this problem. We have not seen the problem and therefore this may not be the case.</p>
+<p>I include the details on the sys functions that may be used to analyse the caching performance.</p>
+<p><code>sys(190)</code> returns the number of times Omnis has loaded a class from disk and added it to the memory class cache.</p>
+<p><code>sys(191)</code> returns the number of times Omnis deleted a memory class cache entry, when it added a<br>
+class to the cache, meaning that the class deleted from the cache may need to be reloaded.</p>
+<code>sys(190)</code> and <code>sys(191)</code> provide information you can use to monitor the impact of changing the <code>$maxcachedclasses</code> preference. Too low a value for this preference may result in a performance hit, due to too many classes being repeatedly loaded from disk.
+
+<h3 id="omnissql" name="omnissql">OmnisSQL</h3>
+<p>The Omnis data file is a helpful SQL learning tool, it's free, and it works good, but don't expect it to work like Oracle, MySQL, or FrontBase.</p>
+<p>OMNISSQL will bog down if you include too many arguments in your SQL select, include an <code>ORDER BY</code>, or try join too many tables.</p>
+If you are running into speed issues with the Omnis data file switch to using a real RDBMS. At the time of writing this FrontBase is free so why not download and install it and enjoy all the benefits of a real RDBMS. (primary and foreign key integrity, commit and rollback, etc.) It might take a few days to adapt to a real RDBMS but the benefits are tremendous.
+
+<h3 id="subwindows" name="subwindows">Subwindows</h3>
+<p>If you load up a window with 100+ fields using tab panes and/or page panes opening the window will seem to take forever. The reason is that the Omnis Studio supports multiple window instances, superclass/subclass structure, a <code>$construct</code> for every field in the window, etc. All that neat object-oriented programming stuff comes at a price.</p>
+<p>The solution I found is to use tab panes and page panes. Each layer of the tab/page pane has an empty subwindow field set to kEFposClient and the <code>$classname</code> left blank. Opening a window like this is very fast. :-)</p>
+<p>Using notation you <code>$assign</code> the <code>$classname</code> for the tab/page panes only as the user requests to do so. So in reality tab/page pane 1 will have its <code>$classname</code> set when you open the window. When the user clicks on a different tab you intercept the click and set the <code>$classname</code>.</p>
+<pre class="code-block"><code>; $event method of tab pane with empty subwindows on each pane.
+
+On evTabClicked
+
+Switch pTabNumber
+
+   Case 2
+
+      Do $cinst.$objs.TabPane.$objs.SubWin2.$classname.$assign('wSubwindowNameB')
+
+   Case 3
+
+      Do $cinst.$objs.TabPane.$objs.SubWin2.$classname.$assign('wSubwindowNameC')
+
+End Switch</code></pre>
+This stratgy keeps your window classes light and <em>flat</em>. Using subwindows also allows you to reuse the same window in many places. I have a single headed list subwindow that is instantiated for virtually every headed list in my application ... it's properties are assigned notationally on the fly.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="5_multiple_libraries.html"><span>Previous</span><strong>Multiple Libraries</strong></a><a class="pager-next" href="../7_notation/0_notation_all_contents.html"><span>Next</span><strong>Notation (All Contents)</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#speedingupstudio">Speeding up Studio</a></li><li class="outline-level-3"><a href="#complexgrids">Complex Grids</a></li><li class="outline-level-3"><a href="#maxcachedclasses">Max Cached Classes</a></li><li class="outline-level-3"><a href="#omnissql">OmnisSQL</a></li><li class="outline-level-3"><a href="#subwindows">Subwindows</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

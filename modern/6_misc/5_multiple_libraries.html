@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Multiple Libraries — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="1_misc.html">Misc</a></li><li><a href="2_component_store.html">Component Store</a></li><li><a href="3_data_importexport.html">Data Import/Export</a></li><li><a href="4_find_and_replace.html">Find And Replace</a></li><li><a href="5_multiple_libraries.html" aria-current="page">Multiple Libraries</a></li><li><a href="6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Misc</span><span aria-hidden="true">/</span><span aria-current="page">Multiple Libraries</span></nav>
+    <p class="original-link"><a href="../../6_misc/5_multiple_libraries.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_misc_all_contents.html"> Misc </a>   &gt;   Multiple Libraries</p>
+
+<h2 id="multiplelibraries" name="multiplelibraries">Multiple Libraries</h2>
+<p>I recommend that you build your application using multiple libraries. It makes your code a lot easier to view because the code is broken into logical groups (libraries). Instead of looking at a list of all the schemas, or all the file classes, or all the window classes, or all the report classes, in your entire application, using multiple libraries you just view the classes in, for example, the Accounts Payable library.</p>
+<p>There are just a few things to get used to/do differently with multiple libraries, but once you get those things set up, it's very easy to work with.</p>
+<p>You need a <em>main</em> library which the users double-click on to open your application. In the <code>$construct</code> of the <code>Startup_Task</code> of the main library, you call a method ie. <code>openLibraries</code>, which the automatically opens your sub-libraries.</p>
+<p>See the topic <strong>Directory Structure</strong> for a recommended way of organizing your sub-libaries in subfolders.</p>
+<p>In my app, the main library only contains <em>generic</em> code. Superclass tables, superclass windows, superclass objects are all stored in the main library. That way if there is a problem with a superclass, I go straight to the main library and can always find it there. Commonly used menus, toolbars, and objects are also stored in the main library.</p>
+<p>There's a couple things you have to watch with multiple libraries.</p>
+<ol>
+ <li>Set the <code>$defaultname</code> property of <strong>every</strong> library. If the <code>$defaultname</code> is not set, the library name will change if you or the user changes the file name. Changing the library name will break multi-library dependent code.</li>
+ <li>If you create a subclass in one library and then drag the class to another library, you must prefix the <code>$superclass</code> property of the class with the name of the library which contains the superclass. A better way to handle superclasses is to set the <code>$issupercomponent</code> property to <code>kTrue</code> and create the subclass through the <strong>Class Wizard</strong>. See the <strong>Super Components</strong> topic for more information.</li>
+ <li>Set the $designtaskname property in all your windows, reports, objects to the main library startup task. In my application, the main library default name is 'CSP', so all my Window, Report, Table, Schema, object classes have the $designtaskname property set to "CSP.Startup_Task".</li>
+ <li>If you need to access a window, report, or object class in a different library, the <code>$external</code> property of the class must be set to <code>kTrue</code>, otherwise it won't be visible in design mode and won't be accessible in runtime mode. Omnis Studio defaults new classes to <code>$external=kTrue</code>. You can set <code>$external</code> to <code>kFalse</code> if you don't want the class to be visible or accessible from outside of the library.</li>
+ <li>Be aware of the current task instance (<code>$ctask</code>). Unless you need multiple tasks, just run your application under the main library's <code>Startup_Task</code> task instance... the one that automatically opens when the main library is opened. </li>
+ <li>When you open sub-libraries from your main library check the <code>Do not close others</code> and <code>Do not open startup task</code> options. This will prevent the sub-libraries from having their own tasks. You can even go so far as to delete the <code>Startup_Task</code> class from your sub-libraries. To make my life easier for the developer I put a modified copy of the main library <code>Startup_Task</code> in each sub-library so that the main library <code>Startup_Task</code> task variables are <em>visible</em> to all the classes in each sub-library in design mode. In the sub-libraries I delete all of the <code>Startup_Task</code> methods and then add a $construct method with a single line of code which immediately closes the task instance. <code>Do $cinst.$close()</code></li>
+</ol>
+<p>Think of the task instance as a <em>container of instances</em>. When you open your main library it automatically opens up a task instance. When you install a menu from the task instance, the menu instance is <em>contained</em> in the task instance. When you use that menu to open a window (in the same library, or another library), that window instance is now also <em>contained</em> in the task instance. Being part of the task instance gives anything within the task access to the task variables. They are said to be in <em>scope</em> of the task.</p>
+<p>If you are working in development mode on a window in a sub library and you <kbd>Ctrl/Cmnd+T</kbd> to open the window instance, you will find if you step through code that is run by the window, the task variables in the main library's startup task instance are <em>out of scope</em>. You can't access them. That is because the window instance was not opened by something which was contained in to the main library startup task instance. When you did a Ctrl/Cmnd+T to open the window instance the window instance was probably opened in the default task. Runtime users don't get the chance to do this, it's more when you are developing that you run into this.</p>
+Multi-libraries, I strongly recommend them! There's lots of advantages, very few disadvantages. Easy to do. See the sample code and demo in this section for <strong>Open Sub-Libraries</strong>.
+
+<h3 id="directorystructure" name="directorystructure">Directory Structure</h3>
+<p>There are many ways to set up your directory structure for multiple libraries.</p>
+<p>Here is a sample multi-library file structure which I use for my applications.</p>
+<p>(<code>&gt;</code> character is used for indenting)</p>
+<p><br>
+MyApp (folder)<br>
+<br>
+&gt; open_MyApp.lbs<br>
+<br>
+&gt; libraries (folder)<br>
+<br>
+&gt; &gt; MainLibrary.lbs<br>
+<br>
+&gt; &gt; modules (folder)<br>
+<br>
+&gt; &gt; &gt; SubLibrary1.lbs<br>
+&gt; &gt; &gt; SubLibrary2.lbs<br>
+</p>
+<p>The user double-clicks <span>open_MyApp.lbs</span>, its <code>Startup_Task $construct</code> method looks for a <span>libraries</span> folder within the same parent folder and then opens any libraries <em>directly</em> contained in the <span>libraries</span> folder. In this case, there is only one library, <span>MainLibrary.lbs</span>. The <code>Startup_Task</code> of <code>MainLibrary</code> looks for a <span>modules</span> folder within the same parent folder and then opens any libraries directly contained in the <span>modules</span> folder.</p>
+<p>You could have other folders within the <span>libraries</span> folder that contain special utilities or demo libraries.</p>
+<p>When the main library is closed, the <code>$destruct</code> method of its <code>Startup_Task</code> closes any libraries who's <code>$pathname</code> is within the main library's parent folder.</p>
+<p>In the <span>studiotips/demos</span> folder there is a <span>multi_library</span> folder which gives you an idea of how you can set it up. Double-clicking on <span>open_MyApp.lbs</span> opens <span>/libraries/MainLib.lbs</span> which then opens a main window. The main window has an <strong>Open Sub-Libraries</strong> button which opens the modules and a window in each of the modules.</p>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to open the multi-library demo. Feel free to experiment with the multi-library demo.
+
+<h3 id="opensublibraries" name="opensublibraries">Open Sub-Libraries</h3>
+<p>This method is in the main library and is used to open all the sub-libraries. The sub-libraries are located in the <span>modules</span> folder which is located within the same parent folder as the main library.</p>
+Click the <strong>Run Demo</strong> method in the <strong>StudioTips Browser</strong> window and then look at the <code>oOpenLibraries</code> object class in the <code>MainLib</code>.
+
+<h3 id="autoupdater" name="autoupdater">AutoUpdater</h3>
+<p>Tired of manually uploading new versions of your software to the server, telling users to download the updates, and then having users mess up on the relatively simply job of dragging the updated version from the server to their computer?</p>
+<p>Here's a strategy that I use with my multi-library applications, that has relieved me of all of the above.</p>
+<p>Rather than having the users directly open the main library of your application have them double-click on an <strong>AutoUpdater</strong> library. Place your application's libraries in a <span>libraries</span> subfolder. See the <strong>Directory Structure</strong> topic for a suggested folder structure.</p>
+<p>When the user opens the <strong>AutoUpdater</strong> library on their local computer, it first checks a <em>files server</em> for any newer version libraries, downloads them to the local computer, and then proceeds with opening the main library. The main library's <code>Startup_Task</code> then automatically opens all the sub-libraries on the user's local computer.</p>
+<p>I developed a utility called <strong>AutoUpdater</strong> which does all of the above plus the following extra features:</p>
+<ol>
+ <li>Each time <strong>AutoUpdater</strong> is opened it compares the subfolder structure and files specified on the files server to its own subfolder structure and files and automatically creates any new subfolders and downloads any new files. Initially all you need on the user's computer is the <span>AutoUpdater.lbs</span> file in an empty folder. The first time <strong>AutoUpdater</strong> is opened it will automatically download all the subfolders and files from the files server.</li>
+ <li>Allows the developer to easily upload newer version libraries to the files server as stable or beta release libraries.</li>
+ <li>Allows the runtime user to switch from stable to beta release versions of the libraries.</li>
+ <li>Support using FTP or a database as the files server.</li>
+ <li>Users can be given a <strong>Check for Updates...</strong> menu option.</li>
+</ol>For more information visit <a href="http://www.studiotips.net/docs/autoupdater/autoupdater.html">http://www.studiotips.net/docs/autoupdater/autoupdater.html</a>
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="4_find_and_replace.html"><span>Previous</span><strong>Find And Replace</strong></a><a class="pager-next" href="6_speeding_up_studio.html"><span>Next</span><strong>Speeding up Studio</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#multiplelibraries">Multiple Libraries</a></li><li class="outline-level-3"><a href="#directorystructure">Directory Structure</a></li><li class="outline-level-3"><a href="#opensublibraries">Open Sub-Libraries</a></li><li class="outline-level-3"><a href="#autoupdater">AutoUpdater</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

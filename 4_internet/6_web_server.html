@@ -1,0 +1,127 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en style><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/internet/webserver.html 
+ saved date: Thu Dec 17 2026 12:58:04 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Web Server</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=");--sf-img-2: url("data:image/gif;base64,R0lGODlhIwAjANUAALTE1VN2mgdu1vPz8xGC9auxuA576zFvrwJZs9fX2At14bW7wQpy3BOF+Zqiquzs7MPFx1SMxgNixRlhqyd4zPr6+v39/XSPrANlyxWJ/g145uHh4m2bysLV6HKFmkF8uY6nwIW05Bt52tDS1IWctDBkmhNuyluJt//9+oyWosjM0Q997u/v8Gif2Q9lvgJgwg1oxg5rygNx4hB/8BGA8wVp0AZ36/X29nGp4wh46vPt5yNxwUOP3jSC0efo6P///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8ikcslsOpuDxAJELUA2z2SC9BGtCGCahnJaDLLDDYnSyLjfcMNnUclC2PB8XnNhNSsLFG8NbRmEbYeFNCdYSwsihomEKzk2BJJtBCcPSiqCmAQaPCE4IjOYGTMXN0gDH5iEOTysPwAKl5IZCgVIBRoNYMFgMiFCKCOmwsENH5xFLK/KwbI+OhsgCjTSYLtGCwwENOLj4jMKPRwRIgbk7QQBZ0MWFys0M/f4M5QyNRgYMivyCSSwYwSRAQEIrFjIcKGoFhBJaTDQsOEMBrzSHJhhoKPHjgpCxPvRwQTFjx5naCBhYciIHStQetRQo4cfFABMTJTZkU8d/yEvDWgYSnSoAQUwOvzAqVNoUaN8aP1IsMPp06EKYijFGUPBVaIKVgmxsOGA1atZtwLo+nUoAwc/f7AIoEGB3bt3GSRdCgAGA7x4NcQoEPdGCgGA8epV6zexXQ0HErQUUgHCBAUMMmvOLGAvThcCNov2wGLyDws+AjAQwLo16xoIlNZCgMF1awYuFkgVcmPBBNuvTURgheIGBxM1gAsIsME0ZR8eMNSYTv1Fiw0qAGgfweEF9ekCJpg5cmNEgOn+0ktAwL79i/T+arhw8MC5PBYQSsD3J6G///77veDBBnEZYcEDCwQgAQb/NdggBhOkkMBuR1TwgAoeTNDfCxx26FYhBi+U4MAGN9h3hAUsbFBAABO8sGGHEryAQAkeQOBDBSYiYYGFCRTgQQAlTCDkBCUEkMIVA+S4xI4pJgDBAgUUsMAIG/gwQIFojFXBDQN0ecMNODIRBAA7")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}kbd{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt;text-decoration:underline;color:black}li{padding-bottom:10px}div.image_sideline{min-height:45px;margin-top:5px;margin-bottom:5px;border-top:1px solid silver;border-bottom:1px solid silver}div.image_sideline img{float:left;padding-top:5px;padding-bottom:5px}div.image_sideline p{padding-left:50px;margin-top:5px;margin-bottom:5px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.file{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:blue}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/internet/webserver.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/internet/index.html> Internet </a> &nbsp; &gt; &nbsp; Web Server</p>
+<a name=webserver>
+<h2>Web Server</h2>
+The <span class=nav>Omnis Web App Server</span> process is activated by a CGI installed on the web server. The CGI listens for requests on the <span class=code>$serverport</span> specified in your Omnis Studio preferences (default 5912). When an HTTP POST or HTTP GET is received on the specified port the CGI forwards the request to the Omnis library and remote task class specified in the HTTP request. (<span class=code>OmnisLibrary, OmnisClass</span>) The Omnis Web App Server process instantiates the remote task passing along the HTTP POST or HTTP GET parameters to the <span class=code>$construct</span> method of the remote task.
+</a><a name=webserversetuplinux>
+<h3>Web Server Setup - Linux</h3>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Note style=content:var(--sf-img-2)!important><p>The following information is outdated. You will need to interpolate the information and use at your own discretion.</p>
+</div><p>I ran into some problems installing and setting up the Omnis Server on the Linux box which I use for serving the Vencor web site. The problems were inflicted because I downloaded the RPM from omnis.net rather than installing from the CD supplied by Omnis Studio. The downloaded RPM didn't automatically copy the <span class=file>.so</span> files from the <span class=file>rainingdata</span> folder to <span class=code>/usr/lib</span> folder.</p>
+<p>Here are the steps I followed for installing the Omnis Web Server onto my Linux box.</p>
+<ol>
+ <li>Using a Linux web browser download the <span class=file>omnisserver.rpm</span> file from Omnis Softwre.</li>
+ <li>Save the rpm file to the home directory.</li>
+ <li>Go to terminal mode.</li>
+ <li>Go to the home directory.</li>
+ <li>Switch to super user. Enter: <kbd>su</kbd></li>
+ <li>Install the packger. Enter: <kbd>rpm-i omnisserver.rpm</kbd> <br>
+<br>
+This creates the necessary directories and puts the files in <span class=file>/usr/local/rainingdata/os321web</span>. (321represents the Omnis version. This will vary depending on the version you are using.)</li>
+ <li>Copy the <span class=file>nhp-omniscgi</span> file to the <span class=file>cgi-bin</span> directory.</li>
+ <li>Go to the <span class=file>cgi-bin</span> directory to make sure it exists. Enter: <kbd>cd /var/www/cgi-bin</kbd></li>
+ <li>Make sure the <span class=file>nhp</span> file exists. Enter: <kbd>ls /usr/local/rainingdata/os321web/webserver</kbd></li>
+ <li>Copy the file to the cgi-bin directory.<br>
+Enter: <kbd>cp /usr/local/rainingdata/os321web/webserver/nhp-omniscgi nhp-omniscgi</kbd></li>
+ <li>Copy the <span class=file>.so</span> files to the <span class=file>/usr/lib directory</span></li>
+ <li>Go to the <span class=file>os321web</span> directory. Enter: <kbd>cd /usr/local/rainingdata/os321web</kbd></li>
+ <li>List the <span class=code>.so</span> files. Enter: <kbd>ls *.so</kbd></li>
+ <li>Copy the <span class=code>.so</span> files to <span class=file>usr/lib</span>. Enter: <kbd>cp *.so /usr/lib</kbd></li>
+</ol>
+<p>All going well you should be able to startup the Omnis Studio server as follows:</p>
+<p>Enter: <kbd>/user/local/rainingdata/o321web/omnis &amp;</kbd></p>
+<p>The '&amp;' ampersand spawns the task in the background.</p>
+<p>The first time you run Omnis Studio you will need to serialize it.</p>
+<p>In the Omnis Studio <span class=nav>File</span> menu &gt; select <span class=nav>Server Configuration</span>... and set <span class=nav>Server Port</span> to <kbd>5912</kbd> (or whatever port you choose to have the Omnis Server listen on.)</p>
+<p><strong>Auto Restart Omnis Server and Open Omnis Libraries</strong></p>
+<p>You will likely want Omnis Studio to automatically startup and open your web server application so that if the web server computer is restarted, the Omnis server and your libraries will automatically be reopened.</p>
+<p>One of the option for doing this is to add this to the <span class=file>rc.local</span> file. Steps are as follows:</p>
+<ol>
+ <li>Go to the <span class=code>rc.d</span> directory. Enter: <kbd>cd /etc/rc.d</kbd></li>
+ <li>Edit the <span class=file>rc.local</span> file. Enter: <kbd>pico rc.local</kbd></li>
+ <li>Go to the end of the file and add the following text:<br>
+<kbd>/usr/local/rainingdata/os321web/omnis &amp;</kbd></li>
+ <li>Exit the file and save changes. Enter: <kbd>Ctrl+X</kbd></li>
+</ol>After Linux reboots, the <span class=file>rc.local</span> file will now automatically restart Omnis Studio. In order to get your Omnis web application libraries automatically opened, you simply need to store the libraries in the <span class=file>/os321/startup</span> folder.
+</a><a name=webserversetupmacosx>
+<h3>Web Server Setup - Mac OS X</h3>
+<p>Setting up personal web serving on Mac OS X is simple. The steps are as folllows:</p>
+<ol>
+ <li>Select <span class=nav>System Preferences</span> &gt; click <span class=nav>Sharing</span>.</li>
+ <li><span class=nav>Services</span> tab &gt; check <span class=nav>Personal Web Sharing</span>. <br>
+<br>
+Your computer is now a web server. (Easy eh!?) The URL address for your computer's web sites are specified below the <span class=nav>Services</span> tab checklist.</li>
+ <li><span class=nav>Finder</span> &gt; <span class=file>Applications</span> &gt; <span class=file>Omnis Studio</span> application folder &gt; <span class=file>webclient</span> folder &gt; <span class=file>server</span> folder.</li>
+ <li>Right-click on the <span class=file>nph-omniscgi</span> file and select <span class=nav>Copy</span>.</li>
+ <li><span class=nav>Finder</span> &gt; <span class=file>Library/WebServer/CGI-Executables</span> folder.</li>
+ <li>Right-click and select <span class=nav>Paste</span> to copy the <span class=file>nph-omniscgi</span> file into the <span class=file>CGI-Executables</span> folder.</li>
+</ol>That's it, your Mac OS X computer is ready for full testing as an Omnis web app server for both the web client and ultra-thin client.
+</a><a name=webserversetupwinxp>
+<h3>Web Server Setup - WinXP</h3>
+<p>I installed IIS (Internet Information Services) on WinXP Pro from the Microsoft CD, however, the version which I got was IIS 5.1, which does not have the <span class=nav>Web Service Extension</span> option. It turns out I need IIS 6.0 or higher to get that option.</p>
+<p>I tried to upgrade to IIS 6.0 but that failed. I decided to change course and install Apache for WinXP instead.</p>
+<p>First I had to remove IIS 5 &amp; 6<br>
+<ol>
+ <li>Start menu &gt; Control Panel</li>
+ <li>Add or Remove Programs &gt; Add/Remove Windows Components</li>
+ <li>Select Internet Information Services and follow the process.</li>
+ <li>WinXP crashed part way through the remove. I had to restart.</li>
+ <li>Running through the process a second time worked fine.</li>
+</ol><p></p>
+</a><p><a name=webserversetupwinxp>Next I went to </a><a href=http://httpd.apache.org/>http://httpd.apache.org</a> and worked my way to the download for the latest stable version of Apache - Win32 Binary (MSI Installer). The installer did all the work for me.</p>
+<p>There were a few fields I have to fill in:</p>
+<ol>
+ <li>Network Domain: <kbd>127.0.0.1</kbd></li>
+ <li>Server Name: <kbd>localhost</kbd></li>
+ <li>Administrator's Email Address: <kbd>doug@vencor.ca</kbd> (Fill in your own email address)</li>
+ <li>Installation type: Typical Install</li>
+</ol>
+<p>After the installer had done its work I restarted WinXP. Using my web browser enter localhost as the URL and a simple page came up with the text <strong>It works!</strong>. That was good news.</p>
+<p>The Apache folder where <span class=file>http://localhost</span> points to located at: <span class=file>C:\Program Files\Apache Software Foundation\Apache 2.2\htdocs\</span></p>
+<p><span class=file>Apache 2.2</span> in the preceding file path would be replaced with the version of Apache which you downloaded.</p>
+<p>The next step was to install the CGI.</p>
+<ol>
+ <li>Go to the <span class=file>clientserver</span> folder inside the Omnis executable folder. The folder path would be something like:<br>
+<br>
+<span class=file>C:\Program Files\Raining Data\OS42\clientserver</span></li>
+ <li>Look for the nph-omniscgi.exe file. The path from the clientserver folder should be:<br>
+<br>
+<span class=file>\clientserver\server\cgi\nph-omniscgi.exe</span></li>
+ <li>Copy the <span class=file>nph-omniscgi.exe</span> to the cgi-bin folder inside the Apache folder. The path will be something like:<br>
+<br>
+<span class=file>C:\Program Files\Apache Software Foundation\Apache 2.2\cgi-bin\</span></li>
+</ol>That's it! You are ready to test your WinXP localhost Apache web server.
+<a name=webservertesting>
+<h3>Web Server Testing</h3>
+<p>Sometimes I have trouble figuring out what is going wrong with my Omnis Web App and want to do a simple check to see if the Omnis Web App Server is up and running and listening on the specified port.</p>
+<p>I created a tiny library called <span class=file>pingWebApp.lbs</span> and a simple HTML page called <span class=file>pingwebapp.html</span> which I use for testing communication between the web page, the web server, the Omnis Web App Server, and my Omnis Studio library. The files are available to Omnis Studio developers for free.</p>
+<p>Here's the steps I recommend you follow for testing Omnis Web App Server communication.</p>
+</a><ol><a name=webservertesting>
+ <li>Make sure your web server is running. This could be a web server running as localhost on your computer or a web server a remote computer. Test the web server by opening its home page over your web browser. e.g. <span class=file>http://localhost/index.html</span></li>
+ </a><li><a name=webservertesting>Download the <span class=nav>pingWebApp</span> zip file from </a><a href=http://www.studiotips.nets/downloads>www.studiotips.nets/downloads</a> and unzip the files.</li>
+ <li>Open the <span class=file>pingwebapp.lbs</span> library with a developer version of Omnis Studio on your web server.</li>
+ <li>Check to make sure the <span class=code>$serverport</span> property has been set. You will find it under the <span class=nav>General</span> tab of Omnis Studio <span class=nav>Preferences</span>. If the <span class=code>$serverport</span> property is empty, set it to <kbd>5912</kbd> or another port, and then quit and reopen the <span class=file>pingwebapp.lbs</span> library with your developer version of Omnis Studio.<br>
+<br>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Note style=content:var(--sf-img-2)!important><p>You can not have more than one instance of Omnis Studio running on the same web server with the same port number. Each instance must use a different port number.</p>
+</div></li>
+ <li>Open the <span class=file>pingwebapp.html</span> file with your browser. (FireFox is recommended for testing.)</li>
+ <li>Read the instruction on the page and set the values in the fields as per the instructions.</li>
+ <li>Click the <span class=nav>Ping Omnis Web App</span> button. All going well you should receive a reply from the <span class=code>rtPing</span> remote task in the <span class=code>pingWebApp</span> library.</li>
+</ol><div class=image_sideline><img src="data:image/gif;base64,R0lGODlhIwAjANUAAOTk5Ojo6KGhofPz89LS0r29vdfX16Wlpc7OzpGRkZ2dnbm5ueDg4K6urrS0tI2NjeLi4ubm5n5+foaGhtjY2JaWllxcXNzc3Kmpqdra2sbGxpmZmcLCwnFxccrKynl5eczMzNDQ0MTExNTU1MjIyGFhYWdnZ4qKioODg97e3mxsbHV1de/v7/Hx8e3t7ff39/r6+vX19fv7+/j4+P39/erq6v7+/vz8/Ovr6/T09O7u7vb29vDw8Pn5+ezs7P///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8ikcslsOpu9C6iwWHAIgSfSNhIkBA2ORlPAbBKOrFbo+Rp2NKPMx6kI1E3W5hAZ2miAgTZCMwgJBU0EDx43PzcykJGSMjdxPAcKO0oGJww/MjChoqM9jUIwNDcLFS9IOg8XNjOztLWzNy4eDiIvM6ENDUgbIjQvxsfILzs3EAkmJhowxjADCQRGFAk5MzHd3t8xLwMVJiUgP98yBgmmQjYKJD0D8/T18zIcHRYONDn1OTkSGCDSYkKNHC0SKlzYIoePBxYSiGPY4kUZIiMq8ODBoqPHjywsqjBxIQbIjjkIJOgxhIMCFjpcyJwZUyYLHwksCNgxs6cL/x4XUAwYUkCBCxw1kibVoaMjjhYeOpgwwEOp1RouUqBo4U5EhRoBwobFEULAAQMwBZRIwEOs27A+Rkzg+oMGhQkA3uIAIVUCAwYSSmjQ8dYtnQQx3LlAESIAgMePfRQoJ4CDiQ8AIkDe/DgAGJZCdhy4A6F0aQA41HZAUeIADtOwT1+QQEHGEBgUPhAA8Lc3gBQSnplAwLu3cQYADmxoMcgdDwywLkifDsByCRQMpmuXzkDDCgozisAAMEEAhQwG0hugwKCCBQwM1MuncMGDBAcDmhPZQUHCBgIGECAgARRo0IEIFAw44AgGcCABBjjYZoQNA3AiQQECIqAhAQsgEJOChhqGQAACB6zQQACgHdEPBCUmsAAIGsIIAgge1OiBBhhIgIIGOKSYxAw4ILDBCigo4AAHSIrhAQkgVNBBAym00M4SN+QQAAENnLDCCh98wOUBGoBwQgM+wLBGXS/oAMAFCHBAxQEfoLDAAxrEcaYfMMywQwwD1NCFBBNccKcSNuyAg3Q52DkoEjRQMuWikEaqRBAAOw==" alt=Tip><p>Copy the <span class=code>rtPing</span> task to all of your OM web apps. You can then <em>ping</em> any of your open Omnis Studio web apps at any time to test communication.</p>
+</div>
+<a name=webserverserialize>
+<h3>Web Server Serialize</h3>
+<p>While testing the Omnis server you can use your single user web developer license serial number. Once you are ready to go live, you will need to purchase sufficient web client run-time license(s). If you are using the ultra-thin client you will be able to go a long way on a single Omnis Web App Server license. If f you are using remote forms you will need one license for each simulateous user.</p>
+<p>After you receive the new serial number you will need to reserialize the Omnis server software. The simplest way to do this is to delete the <span class=file>omnis.cfg</span> file located in the <span class=file>studio</span> folder of your Omnis application.</p>
+You will be prompted to enter the new serial number when you reopen Omnis Studio.
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=webserverserialize>
+</a>

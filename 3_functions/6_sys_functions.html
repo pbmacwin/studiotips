@@ -1,0 +1,238 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en style><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/functions/sysfunctions.html 
+ saved date: Thu Dec 17 2026 12:54:54 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Sys Functions</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=");--sf-img-2: url("data:image/gif;base64,R0lGODlhIwAjANUAALTE1VN2mgdu1vPz8xGC9auxuA576zFvrwJZs9fX2At14bW7wQpy3BOF+Zqiquzs7MPFx1SMxgNixRlhqyd4zPr6+v39/XSPrANlyxWJ/g145uHh4m2bysLV6HKFmkF8uY6nwIW05Bt52tDS1IWctDBkmhNuyluJt//9+oyWosjM0Q997u/v8Gif2Q9lvgJgwg1oxg5rygNx4hB/8BGA8wVp0AZ36/X29nGp4wh46vPt5yNxwUOP3jSC0efo6P///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8ikcslsOpuDxAJELUA2z2SC9BGtCGCahnJaDLLDDYnSyLjfcMNnUclC2PB8XnNhNSsLFG8NbRmEbYeFNCdYSwsihomEKzk2BJJtBCcPSiqCmAQaPCE4IjOYGTMXN0gDH5iEOTysPwAKl5IZCgVIBRoNYMFgMiFCKCOmwsENH5xFLK/KwbI+OhsgCjTSYLtGCwwENOLj4jMKPRwRIgbk7QQBZ0MWFys0M/f4M5QyNRgYMivyCSSwYwSRAQEIrFjIcKGoFhBJaTDQsOEMBrzSHJhhoKPHjgpCxPvRwQTFjx5naCBhYciIHStQetRQo4cfFABMTJTZkU8d/yEvDWgYSnSoAQUwOvzAqVNoUaN8aP1IsMPp06EKYijFGUPBVaIKVgmxsOGA1atZtwLo+nUoAwc/f7AIoEGB3bt3GSRdCgAGA7x4NcQoEPdGCgGA8epV6zexXQ0HErQUUgHCBAUMMmvOLGAvThcCNov2wGLyDws+AjAQwLo16xoIlNZCgMF1awYuFkgVcmPBBNuvTURgheIGBxM1gAsIsME0ZR8eMNSYTv1Fiw0qAGgfweEF9ekCJpg5cmNEgOn+0ktAwL79i/T+arhw8MC5PBYQSsD3J6G///77veDBBnEZYcEDCwQgAQb/NdggBhOkkMBuR1TwgAoeTNDfCxx26FYhBi+U4MAGN9h3hAUsbFBAABO8sGGHEryAQAkeQOBDBSYiYYGFCRTgQQAlTCDkBCUEkMIVA+S4xI4pJgDBAgUUsMAIG/gwQIFojFXBDQN0ecMNODIRBAA7")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}li{padding-bottom:10px}div.image_sideline{min-height:45px;margin-top:5px;margin-bottom:5px;border-top:1px solid silver;border-bottom:1px solid silver}div.image_sideline img{float:left;padding-top:5px;padding-bottom:5px}div.image_sideline p{padding-left:50px;margin-top:5px;margin-bottom:5px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.file{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:blue}span.omcomment{color:red}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}ul{list-style-type:square}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/functions/sysfunctions.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/functions/index.html> Functions </a> &nbsp; &gt; &nbsp; Sys Functions</p>
+<a name=sysfunctions>
+<h2>Sys Functions</h2>
+<p>The <span class=code>sys()</span> functions are great, but getting at the list of them through <span class=nav>F1 Help</span> is a bit of a hassle.</p>
+<p>This section provides you with documentation, tips, and demos for each of the <span class=code>sys()</span> functions.</p>
+<p>Also included are some undocumented sys() functions. See the bottom of the list.</p>
+<p>Syntax: <span class=code>sys(number) </span></p>
+<p>Returns information about the current system depending on a number argument.</p>
+Using the sys() functions, you can obtain system information such as the current printer name, the pathname of the current library, the screen width or height in pixels, etc.
+</a><a name=sys1omnisversion>
+<h3>sys(1) Omnis version #</h3>
+Returns the Omnis version number.
+</a><a name=sys2omnisprogramtype>
+<h3>sys(2) Omnis program type</h3>
+<p>Returns the Omnis program type byte:</p>
+<ul>
+ <li>bit 0 = full program (value 1),</li>
+ <li>bit 1 = runtime (value 2),</li>
+ <li>bit 2 = evaluation (value 4),</li>
+ <li>bit 3 = integrated (value 8), bit 4 = unicode (value 16).</li>
+</ul>
+</a><a name=sys3companyname>
+<h3>sys(3) Company name</h3>
+The company name entered on installation.
+</a><a name=sys4yourname>
+<h3>sys(4) Your name</h3>
+Your name entered on installation.
+</a><a name=sys5omnisserial>
+<h3>sys(5) Omnis serial #</h3>
+The Omnis serial number entered on installation.
+</a><a name=sys9pathnameseparator>
+<h3>sys(9) Pathname separator</h3>
+<p>Returns the pathname separator for the current platform:</p>
+<ul>
+ <li><span class=code>\</span> (back slash) for Windows, </li>
+ <li><span class=code>:</span> (colon) for Macintosh, </li>
+ <li><span class=code>/</span> (forward slash) for Linux.</li>
+</ul>
+</a><a name=sys10libraryfilepathname>
+<h3>sys(10) Library file pathname</h3>
+<p>Returns the pathname of the current library file.</p>
+You can also use notation: <span class=code>$clib().$pathname</span>
+</a><a name=sys1120datafilepathnames>
+<h3>sys(11,..,20) Data file pathnames</h3>
+Returns the pathname(s) of the current open data file segment(s) (empty if none are open).
+</a><a name=sys21printfilename>
+<h3>sys(21) Print file name</h3>
+Returns the pathname of the current print file name (empty if not open).
+</a><a name=sys22importfilename>
+<h3>sys(22) Import file name</h3>
+Returns the pathname of the current import file name (empty if not open).
+</a><a name=sys23portname>
+<h3>sys(23) Port name</h3>
+Returns the current port name (empty if no port open).
+</a><a name=sys24reportdevice>
+<h3>sys(24) Report device</h3>
+Returns the current report device, for example, Printer, Screen, Preview, File (Screen is the default).
+</a><a name=sys3049menusinstalled>
+<h3>sys(30,..,49) Menus installed</h3>
+<p>Returns the name of the installed user-defined menu(s) starting from the left-most menu (empty if none are installed).</p>
+<p>You can also use notation to make a list of all the installed menus.</p>
+<p class=code><span class=omcomment>; Make a list of all the installed menus.</span><br>
+Do $imenus.$makelist($ref().$name) Returns List</p>
+</a><a name=sys5079windowsopen>
+<h3>sys(50,..,79) Windows open</h3>
+<p>Returns the name of the open user-defined window(s) starting with the top window (empty if none are open).</p>
+<p>You can use notation to make a list of all the open windows.</p>
+<p class=code><span class=omcomment>; Make a list of all the open windows.</span><br>
+Do $iwindows.$makelist($ref().$name,$ref.$title) Returns List</p>
+</a><a name=sys80reportname>
+<h3>sys(80) Report name</h3>
+Returns the current report name (empty if no report set).
+</a><a name=sys85currentmethod>
+<h3>sys(85) Current method</h3>
+<p>Returns the name of currently executing method in the form <span class=code>ClassName/MethodName</span>.</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Note style=content:var(--sf-img-2)!important><p>You can not pass <span class=code>sys(185)</span> as a square bracket parameter. It will continue to evaluate/change to the next currently executing method. You can't <em>freeze</em> <span class=code>sys(85)</span> and pass it.<br>
+<br>
+The solution I found was to pass <span class=code>$cmethod</span>, receive it as an item reference parameter, and then evaluate the reference. (e.g. <span class=code>prMethod.$class().$name</span>)</p>
+</div>
+</a><a name=sys86eventparameters>
+<h3>sys(86) Event parameters</h3>
+Returns a list of event parameters for the current event. The first parameter is always <span class=code>pEventCode</span><br>
+containing an event code representing the event, for example, <span class=code>evClick</span> for a click on a button: a<br>
+second or third event parameter may be supplied which tells you more about the event.
+</a><a name=sys90methodstack>
+<h3>sys(90) Method Stack</h3>
+<p>Returns the number of methods on the method stack. This does not work for client requests running in a thread of the Multi-threaded Server.</p>
+<p>You can use sys(90) at the beginning of a timer object method, to prevent it from interrupting other methods.</p>
+<p class=code><span class=omcomment>; Check if there are any other method running before running the timer method.</span><br>
+If sys(90)&gt;1<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Do nothing</span><br>
+Else<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Run the timer triggered method/code.</span><br>
+End If</p>
+</a><a name=sys91decimalseparator>
+<h3>sys(91) Decimal separator</h3>
+Returns the decimal separator.
+</a><a name=sys92thousandseparator>
+<h3>sys(92) Thousand separator</h3>
+Returns the thousand separator
+</a><a name=sys93parameterseparator>
+<h3>sys(93) Parameter separator</h3>
+Returns the parameter separator for calculations.
+</a><a name=sys94fieldnameseparator>
+<h3>sys(94) Field name separator</h3>
+Returns the file class field name separator.
+</a><a name=sys122webclientlistener>
+<h3>sys(122) Web client listener</h3>
+Returns true if the web client server communications listener started successfully; it returns false if listener startup failed, or has not yet occurred.
+</a><a name=sys185currentmethod>
+<h3>sys(185) Current method</h3>
+<p>Returns the name of currently executing method in the format:</p>
+<p><span class=code>Library name.class name/method name/Line number</span></p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Note style=content:var(--sf-img-2)!important><p>You can not pass <span class=code>sys(185)</span> as a square bracket parameter. It will continue to evaluate/change to the next currently executing method. You can't <em>freeze</em> <span class=code>sys(185)</span> and pass it.</p>
+</div>
+</a><a name=sys190classesloadedfromdi>
+<h3>sys(190) Classes loaded from disk</h3>
+Returns the number of times Omnis has loaded a class from disk and added it to the memory class cache. See comments below in sys(191).
+</a><a name=sys191classesdeletedfromm>
+<h3>sys(191) Classes deleted from memory</h3>
+<p>Returns the number of times Omnis deleted a memory class cache entry, when it added a class to the cache, meaning that the class deleted from the cache may need to be reloaded.</p>
+sys(190) and sys(191) provide information you can use to monitor the impact of changing the preference <span class=code>$root.$prefs.$maxcachedclasses</span>. Too low a value for this preference may result in a performance hit due to too many classes being repeatedly loaded from disk.
+</a><a name=sys192methodstack>
+<h3>sys(192) Method Stack</h3>
+<p>The <span class=code>sys(192)</span> function caters for both error handlers and other situations where information about the method stack might be useful. It returns a list representing the current method call stack (with a line for each line that would appear on the debugger stack menu). The first line in the list corresponds to the call to <span class=code>sys(192)</span>, and subsequent lines correspond to how the method running the previous line was called.</p>
+<p>The list has the following columns:</p>
+<ol>
+ <li><span class=code>classitem</span> - item reference to the class containing the method. </li>
+ <li><span class=code>object</span> - the name of the object containing the method in the class; empty if it is a class method. </li>
+ <li><span class=code>method</span> - the name of the method. </li>
+ <li><span class=code>line</span> - the line number in the method, of the method line resulting in the method on the previous line running. </li>
+ <li><span class=code>linetext</span> - the text for the method line. </li>
+ <li><span class=code>params</span> - the parameters passed to the method. This is a two-column list, with columns name and value. The value is the value that would be displayed as a variable tooltip for the parameter.</li>
+ <li><span class=code>methoditem</span> - item reference to the method.</li>
+</ol>
+</a><a name=sys193tracelogcontents>
+<h3>sys(193) Trace log contents</h3>
+<p>Returns the contents of the trace log to a list. Available in both runtime and design mode. Useful for debugging runtime problems.</p>
+<span class=code>Send to trace log</span> has an option, <span class=code>Diagnostic message</span>. When this option is checked, the message will only be logged if the trace log is set to <span class=code>Log diagnostic messages</span>. See <span class=nav>F1 Help</span> for more information.
+</a><a name=sys194openwindows>
+<h3>sys(194) Open Windows</h3>
+<p>Generates a list of open window in the IDE. The list has columns as follows:</p>
+<ul>
+ <li><span class=code>windowname</span>: name of the window as it appears in the Window menu</li>
+ <li><span class=code>classitem</span>: item reference to the class or method editor if applicable; otherwise null</li>
+ <li><span class=code>ismethodeditor</span>: true if the window is a method editor window</li>
+</ul>The current line is non-zero if and only if the window is the top design window, i.e. the top class editor or method editor window. When deciding the top design window, the catalog, component store, and property inspector are ignored.
+</a><a name=sys195selectedobjects>
+<h3>sys(195) Selected Objects</h3>
+<p>Returns the list of selected objects, if there is a top design window (as defined by sys(194) above), and if the top design window is a window, report, toolbar, menu, or remote form editor (NOT a method editor).</p>
+The list has one column: <span class=code>objectitem</span> - the item reference of the selected object
+</a><a name=sys196vcsbuildproperties>
+<h3>sys(196) VCS Build Properties</h3>
+<p>Returns the list of all open libraries (including private libraries) and their VCS build properties. The list has the following columns:</p>
+<ol>
+ <li><span class=code>name</span> - the internal name of the library </li>
+ <li><span class=code>pathname</span> - the pathname of the library file </li>
+ <li><span class=code>vcsbuildersname</span> - the <span class=code>$vcsbuildersname</span> property of the library </li>
+ <li><span class=code>vcsbuildnotes</span> - the <span class=code>$vcsbuildnotes</span> property of the library </li>
+ <li><span class=code>vcsbuilddate</span> - the <span class=code>$vcsbuilddate</span> property of the library</li>
+</ol>
+</a><a name=sys198bindwebclientport>
+<h3>sys(198) Bind Web Client Port</h3>
+Returns an integer which indicates the status of binding the web client server port number to the socket on which the server receives incoming connections.The value is -1 if bind has not been attempted yet, 0 if bind was successful, or a positive value (a socket layer error code) if the bind failed.
+</a><a name=sys199methodcommandslist>
+<h3>sys(199) Method Commands List</h3>
+<p>Returns a list with a row for each method command. The list has two columns:</p>
+<ol>
+ <li><span class=code>group</span> - the command group</li>
+ <li><span class=code>command</span> - the command name</li>
+</ol>These are all the Omnis commands. <span class=code>If, End if, Set report name,</span> etc.
+</a><a name=sys204notationmethods>
+<h3>sys(204) Notation Methods</h3>
+<p>Returns a list with a row for each function. The list has three columns:</p>
+<ol>
+ <li><span class=code>group</span> - the function group</li>
+ <li><span class=code>function</span> - the function name</li>
+ <li><span class=code>description</span> - the function description</li>
+</ol>These are all the functions listed in the <span class=nav>F9 Catalog</span> &gt; <span class=nav>Functions</span> tab.
+</a><a name=sys205byteordering>
+<h3>sys(205) Byte Ordering</h3>
+Returns the byte ordering of the hardware. True (1) for big-endian machines, false (0) for little-endian machines.
+</a><a name=sys210numberofprocessors>
+<h3>sys(210) Number of Processors</h3>
+Returns the number of processors for the current machine (depending on the information reported by the operating system, the value may not reflect logical processor cores).
+</a><a name=sys212sortfieldsexecuting>
+<h3>sys(212) Sort Fields Executing</h3>
+<p>Returns the list of sort fields for the executing method stack. The list has the following columns:</p>
+<ol>
+ <li><span class=code>name</span> - the name of the sort field</li>
+ <li><span class=code>descending</span> - boolean, true if this field is sorted in descending order</li>
+ <li><span class=code>upper</span> - boolean, true if this field is sorting of this field is case-insensitive</li>
+ <li><span class=code>subtotals</span> - boolean, true if subtotals are printed when the sort field changes</li>
+ <li><span class=code>upper</span> - boolean, true if a new page is started when the sort field changes</li>
+</ol>(I think this function applies to a report class instance when the report is being printed.)
+</a><a name=sys3000tracetofilestart>
+<h3>sys(3000) Trace to file start</h3>
+<p>The first time you issue a <span class=code>sys(3000)</span> during a session of Omnis Studio, Omnis creates a sequential log file that is named <span class=file>SEQLOG#.TXT</span>, where # is a number. The file is created in the sys(115) directory. Each time you quit and restart Omnis Studio, the next time you issue a <span class=code>sys(3000)</span> Omnis Studio will start a new trace log file. The file name will have the next sequential number appended to it. e.g. <span class=file>SEQLOGO.TXT, SEQLOGO1.TXT, SEQLOGO2.TXT</span></p>
+<p>Omnis Studio then writes the trace log messages to that file.</p>
+<p>The first time you issue a s<span class=code>ys(3001)</span> during a session of Omnis Studio, Omnis give you an OK message telling you the trace log file name. Subsquent uses of <span class=code>sys(3001)</span> during the same session of Omnis Studio do not trigger the OK message.</p>
+<p>The <span class=code>sys(3000)</span> function is very useful thing if you have a procedure that crashes Omnis Studio. By issuing <span class=code>sys(3000)</span> and then running the code which causes Omnis Studio to crash, you can then open the trace log file and get some hints as to when in your methods the crash is occurring.</p>
+<div class=image_sideline><img src=data:image/gif;base64,R0lGODlhIwAjANUAAK+cRunIGeHh4JWUif/WALCbPP/prf7UZP/TFbq3qevr6/7vzP/RAP/dAP7+/v/NAP/dDv/hC//hAP/omf/DAf/457mlTfT09LGtnNOsJPvVNv7gg+bEIfW+E//KJf3EDfr6+v/bWf3VI//ieM3Mxv/KA8yhGv/UQa6rl/zOR//LAP/RCf/HAMOcGv769vn+///IA+K9J+/u7rqyj//TAZmSZf/MB+fn5//LA/n6/vjFGv/8+v/aAOnp6f/ZAP///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8hkUZGYkRwOpfQos2hEscR0S8QEJI1I4cbd9goQnq8RQJWn3gZvLia/keeIfM52349eEj4EhDx1f0V5PggjEyE0Em2IXV8rC0MhBIeTeTwiO0MTkJKTgT4iLqE0YWNRbw49AHqLFUMbNDyRfneBcjSXQpk8rDeuW7CyDXIMBkIOGgTDurxfyjwMG0IVCD7DYQDFxzeyYL4hQgsra8q6xkoOvdYEJ1EGDN3K33ZS43r5PARE1Jpwz1uDaXA4lNtDwNKPEQXzNYAAjh8ACHvUDHrQ7FG3OXMkcNiFBINCkBoJYPuhgYaPj3wo7jMSK83Lm4QYHHCBgAaB6ps3G4xMYrIB0Jc5P5x44PMnUB4yj9QcRKgqDQY4UhzwwLSqV6Ekh5j0QaOsWQYMSmzI8aOCB7RmzRJAUJFIrJ5o8+b9sOBFlAMs9OolMLRLjKuCGTx4QKGvEMAPEqOlu08GAASKF2terIJFigUuDHwooWLzZgZZhgiwgOOBitewX5dgQaGDBwosWJCODftBBxSuFADQ8QCH8RLGcZQoAYN2bhjLkyufbiNDAlA/LiQo0MKE9+/gw4v/3qJADQEghICQQQLFgPfw48ufHz+BgAuuHIC4IENBj/8ABijggD0oIMMFILgzyRZBAAA7 alt=Warning><p>If you delete the file with Omnis Studio still open and try to issue a <span class=code>sys(3000)</span>, Omnis will inform you that it can't find the file. Only delete the file after you quit Omnis Studio. To clear the trace file, open the file, select and delete all text and then close the file.</p>
+</div><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Note style=content:var(--sf-img-2)!important><p>The <span class=code>Send to trace log</span> method does not work for sending text to the <span class=code>sys(3000)</span> file trace log.</p>
+</div>Click <span class=nav>Run Demo</span> in the <span class=nav>StudioTips Browser</span> to see how it works.
+</a><a name=sys3001tracetofilestop>
+<h3>sys(3001) Trace to file stop</h3>
+<p>Stop trace to file.</p>
+See <span class=nav>sys(3000)</span> for more information.
+</a><a name=sys4019externalsbrowser>
+<h3>sys(4019) Externals browser</h3>
+Opens the External components Browser
+</a><a name=sysloop>
+<h3>sys() Loop</h3>
+<p>Loop through the sys functions. It's interesting what you can find out when you put sys(#) in a loop. :-)</p>
+<p class=code><span class=omcomment>; Loop through all the sys() functions.</span><br>
+For Num from 1 to 5000 step 1<br>
+&nbsp;&nbsp;&nbsp;If len(sys(Num))&gt;0<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yes/No message Loop through sys() functions (Icon) {////sys([Num]) = [sys(Num)]////////Continue?}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If flag false<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Break to end of loop<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+End For<br>
+Quit method kTrue</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> if you want to loop through the all the sys functions. You can click <span class=nav>No</span> any time you want to stop the loop.
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=sysloop>
+</a>

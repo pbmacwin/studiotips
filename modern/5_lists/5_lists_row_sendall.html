@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Row Sendall — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="1_lists.html">Lists</a></li><li><a href="2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="3_lists_notation.html">Lists Notation</a></li><li><a href="4_lists_sendall.html">Lists Sendall</a></li><li><a href="5_lists_row_sendall.html" aria-current="page">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Lists</span><span aria-hidden="true">/</span><span aria-current="page">Row Sendall</span></nav>
+    <p class="original-link"><a href="../../5_lists/5_lists_row_sendall.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_lists_all_contents.html"> Lists </a>   &gt;   Row Sendall</p>
+
+<h2 id="rowsendall" name="rowsendall">Row Sendall</h2>
+<p>You can use <code>$sendall</code> for setting values in columns of a row variable.</p>
+<p>A row is composed of a group of columns (<code>$cols</code>), so <code>Row.$cols.$sendall()</code> allows you to loop through the columns in a row applying whatever tricks you can pack between the brackets of the <code>$sendall</code>.</p>
+<p><code>Do Row.$cols.$sendall(Row.[$ref.$ident].$assign(Value),[Criteria]) Returns Count</code></p>
+<p>Splitting the <code>$sendall</code> notation:</p>
+<ul>
+ <li><code>Row.$cols.$sendall </code> - This loops through the group of columns in the specified row variable. </li>
+ <li><code>Row.[$ref.$ident].$assign(Value)</code> - This is the calculation that is applied to each column.</li>
+ <li><code> [Criterial]</code> - This is optional criteria which can limit the columns to apply the calcuation to.</li>
+ <li><code>Count</code> - The number of rows the sendall was applied to.</li>
+</ul>
+
+<h3 id="setrowvalues" name="setrowvalues">Set Row Values</h3>
+@SAMPLECODE:1
+
+<h3 id="setrownullstoblank" name="setrownullstoblank">Set Row Nulls to blank</h3>
+@SAMPLECODE:1
+
+<h3 id="countrownulls" name="countrownulls">Count Row Nulls</h3>
+<pre class="code-block"><code>$sendall</code></pre>
+<p>returns the number of objects that the <code>$sendall</code> was applied to. We can use this to tell us the number of null values columns in a row.</p>
+<p>In this example we leave out the calculation portion of the <code>$sendall</code>, and only include the criteria portion.</p>
+<pre class="code-block"><code>; Count the number of nulls in the row.
+
+Do Row.$cols.$sendall(,isnull(Row.[$ref.$ident])) Returns NumNulls
+
+
+
+
+
+; To do the above in a For loop.
+
+Do Row.$cols.$first() Returns rCol
+
+While rCol
+
+   
+
+   If isnull(Row.[rCol.$ident])
+
+      Calculate NumNulls as NumNulls+1
+
+   End If
+
+   
+
+   Do Row.$cols.$next(rCol) Returns rCol
+
+   
+
+End While</code></pre>
+
+<h3 id="comparerowvalues" name="comparerowvalues">Compare Row Values</h3>
+<p>We can use <code>$sendall</code> to compare 2 rows and return the number of column values which are different. This might be useful for figuring out if the user has made changes to a new row compared to the old row.</p>
+<pre class="code-block"><code>; Compare the new row with the old row to see if there have been any changes.
+
+Do NewRow.$cols.$sendall(,NewRow.[$ref.$ident]&lt;&gt;OldRow.[$ref.$ident]) Returns NumDiff
+
+
+
+
+
+; To do the above in a For loop.
+
+Do NewRow.$cols.$first() Returns rCol
+
+While rCol
+
+   
+
+   If NewRow.[rCol.$ident]&lt;&gt;OldRow.[$ref.$ident]
+
+      Calculate NumDiff as NumDiff+1
+
+   End If
+
+   
+
+   Do NewRow.$cols.$next(rCol) Returns rCol
+
+   
+
+End While</code></pre>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>This method does <strong>not</strong> work for null value columns.</p>
+</aside>
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="4_lists_sendall.html"><span>Previous</span><strong>Lists Sendall</strong></a><a class="pager-next" href="../6_misc/0_misc_all_contents.html"><span>Next</span><strong>Misc (All Contents)</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#rowsendall">Row Sendall</a></li><li class="outline-level-3"><a href="#setrowvalues">Set Row Values</a></li><li class="outline-level-3"><a href="#setrownullstoblank">Set Row Nulls to blank</a></li><li class="outline-level-3"><a href="#countrownulls">Count Row Nulls</a></li><li class="outline-level-3"><a href="#comparerowvalues">Compare Row Values</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

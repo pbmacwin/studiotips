@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Data Objects — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="1_object_classes.html">Object Classes</a></li><li><a href="2_custom_constants.html">Custom Constants</a></li><li><a href="3_data_objects.html" aria-current="page">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Object Classes</span><span aria-hidden="true">/</span><span aria-current="page">Data Objects</span></nav>
+    <p class="original-link"><a href="../../8_object_classes/3_data_objects.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_object_classes_all_contents.html"> Objectclasses </a>   &gt;   Data Objects</p>
+
+<h2 id="dataobjects" name="dataobjects">Data Objects</h2>
+<p>When you get fairly deep into the object-oriented mindset, you start to see that everything in Omnis Studio is an <em>object</em>. Objects have <em>attributes</em>, also know as <em>properties</em>, plus <em>methods</em> that do things. Omnis Studio classes have built in properties and methods which you can view in the <strong>F6 Property Manager</strong> after you select the class in the <strong>F2 Browser</strong>.</p>
+<p>Let's say we create an object class called <code>oApplicationProperties</code>.</p>
+<p>Now we decide to add some <em>properities</em> to this object. A public method is added to <code>oApplicationProperties</code> for each property. e.g. </p><pre class="code-block"><code>$:AppName, $:DeveloperName, $:VersionNum/code&gt;)
+
+
+
+The code behind each of these property methods ends with Quit method RetValue</code></pre><code>
+.<p></p>
+<p>You can make a property <em>assignable</em>, by creating a <code>$assign</code> method for the property.</p>
+<p>e.g. <code>$:AppName.$assign(pAppName)</code></p>
+<p>The public method name actually includes the <code>.$assign</code> suffix in the method name!</p>
+<p>You can now instantiate <code>oApplicationProperties</code> using an instance variable in a window class, and then use the instance variable name followed by the public method name as the <code>$dataname</code> for the entry fields in the window class.</p>
+<p>e.g. Instead of <code>iList.ColName</code>, you would use <code>ioProperties.$:AppName</code></p>
+<p>If there is a <code>.$assign</code> suffixed method available for a property, Omnis Studio will automatically call the <code>$assign</code> method in the data object just prior to the <code>evAfter</code> event for the entry field.</p>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to open a Data Object demo window.
+</code><code>
+<h3 id="dataobjectadvantages" name="dataobjectadvantages">Data Object Advantages</h3>
+<p>There are several advantages for using data objects:</p>
+<ol>
+ <li>You can use data objects to create a <em>layer</em> between your interface classes (window and report classes) and your persistence classes (table classes/database). This layer can give you finer control and data validation between these classes and the flexibility to use different field names.</li>
+ <li>You can encapsulate all the functionality of a complex set of data into a single object with a clearly defined public interface.</li>
+ <li>The <code>$assign</code> suffixed method is called before <code>evAfter</code> allowing you to execute code prior to the evAfter event. There may be situations where this would be useful.</li>
+</ol>
+
+<h3 id="dataobjectproblems" name="dataobjectproblems">Data Object Problems</h3>
+<p>There are some drawbacks to using data objects.</p>
+<ol>
+ <li>A list property cannot be directly used in a window object <code>$dataname</code>.<br>
+<br>
+If I have a data object property which is a list, you can't put that property name directly into a window list object. The work around is to create a list variable in the window class and <code>Calculate iListVar as ioDataObject.$:TheList</code></li>
+ <li>Data objects can not be used in web client remote forms. To the best of my knowledge remote forms will only support row and list variables.</li>
+ <li>Creating the data objects can be time consuming. You have to create a public method for each property, and a <code>.$assign</code> suffix method for each assignable property.</li>
+</ol>
+
+<h3 id="dataobjectivars" name="dataobjectivars">Data Object ivars</h3>
+<p>You can directly access the ivars in your data object. This is demonstrated in the demo included in StudioTips with the tip.</p>
+<p>Instead of setting the <code>$dataname</code> property of a field to <code>ioDataObject.$PropertyMethodName</code>, you set it to <code>ioDataObject.iVarName</code>.</p>
+<p>The advantages of doing this are:</p>
+<ol>
+ <li>You don't need to create a property method and <code>$assign</code> method for each property.</li>
+ <li>You can display list and row variables directly in list field objects.</li>
+</ol>
+<p>The disadvantages of doing this are:</p>
+<ol>
+ <li>You can't intercept getting and setting the data object's properties.</li>
+ <li>Changing the name of an ivar in your data object will break any GUI objects that were using the ivar name.</li>
+</ol>Object-oriented purists would argue against directly accessing a data object's variables... and they do so for valid reasons, if you only access and manipulate an object's properties through its interface (public methods) your code will be stronger.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></code></div><code>
+</code></article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="2_custom_constants.html"><span>Previous</span><strong>Custom Constants</strong></a><a class="pager-next" href="../9_reports/0_reports_all_contents.html"><span>Next</span><strong>Reports (All Contents)</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#dataobjects">Data Objects</a></li><li class="outline-level-3"><a href="#dataobjectadvantages">Data Object Advantages</a></li><li class="outline-level-3"><a href="#dataobjectproblems">Data Object Problems</a></li><li class="outline-level-3"><a href="#dataobjectivars">Data Object ivars</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en style><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/functions/stringfunctions.html 
+ saved date: Thu Dec 17 2026 12:54:46 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - String Functions</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=");--sf-img-2: url("data:image/gif;base64,R0lGODlhIwAjANUAAOTk5Ojo6KGhofPz89LS0r29vdfX16Wlpc7OzpGRkZ2dnbm5ueDg4K6urrS0tI2NjeLi4ubm5n5+foaGhtjY2JaWllxcXNzc3Kmpqdra2sbGxpmZmcLCwnFxccrKynl5eczMzNDQ0MTExNTU1MjIyGFhYWdnZ4qKioODg97e3mxsbHV1de/v7/Hx8e3t7ff39/r6+vX19fv7+/j4+P39/erq6v7+/vz8/Ovr6/T09O7u7vb29vDw8Pn5+ezs7P///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8ikcslsOpu9C6iwWHAIgSfSNhIkBA2ORlPAbBKOrFbo+Rp2NKPMx6kI1E3W5hAZ2miAgTZCMwgJBU0EDx43PzcykJGSMjdxPAcKO0oGJww/MjChoqM9jUIwNDcLFS9IOg8XNjOztLWzNy4eDiIvM6ENDUgbIjQvxsfILzs3EAkmJhowxjADCQRGFAk5MzHd3t8xLwMVJiUgP98yBgmmQjYKJD0D8/T18zIcHRYONDn1OTkSGCDSYkKNHC0SKlzYIoePBxYSiGPY4kUZIiMq8ODBoqPHjywsqjBxIQbIjjkIJOgxhIMCFjpcyJwZUyYLHwksCNgxs6cL/x4XUAwYUkCBCxw1kibVoaMjjhYeOpgwwEOp1RouUqBo4U5EhRoBwobFEULAAQMwBZRIwEOs27A+Rkzg+oMGhQkA3uIAIVUCAwYSSmjQ8dYtnQQx3LlAESIAgMePfRQoJ4CDiQ8AIkDe/DgAGJZCdhy4A6F0aQA41HZAUeIADtOwT1+QQEHGEBgUPhAA8Lc3gBQSnplAwLu3cQYADmxoMcgdDwywLkifDsByCRQMpmuXzkDDCgozisAAMEEAhQwG0hugwKCCBQwM1MuncMGDBAcDmhPZQUHCBgIGECAgARRo0IEIFAw44AgGcCABBjjYZoQNA3AiQQECIqAhAQsgEJOChhqGQAACB6zQQACgHdEPBCUmsAAIGsIIAgge1OiBBhhIgIIGOKSYxAw4ILDBCigo4AAHSIrhAQkgVNBBAym00M4SN+QQAAENnLDCCh98wOUBGoBwQgM+wLBGXS/oAMAFCHBAxQEfoLDAAxrEcaYfMMywQwwD1NCFBBNccKcSNuyAg3Q52DkoEjRQMuWikEaqRBAAOw==")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}kbd{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt;text-decoration:underline;color:black}li{padding-bottom:10px}div.image_sideline{min-height:45px;margin-top:5px;margin-bottom:5px;border-top:1px solid silver;border-bottom:1px solid silver}div.image_sideline img{float:left;padding-top:5px;padding-bottom:5px}div.image_sideline p{padding-left:50px;margin-top:5px;margin-bottom:5px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.omcomment{color:red}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/functions/stringfunctions.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/functions/index.html> Functions </a> &nbsp; &gt; &nbsp; String Functions</p>
+<a name=stringfunctions>
+<h2>String Functions</h2>
+<p>This section provided explanations and demos of the various <em>string functions</em> in Omnis Studio.</p>
+<p>To view all of the string functions:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <span class=nav>Catalog</span>.</li>
+ <li>Click the <span class=code>Functions</span> tab.</li>
+ <li>Click <span class=nav>String</span> in column one. All of the string functions are displayed in column two. <br>
+<br>
+If you hover or one of the string functions a tooltip tip appears providing you with the syntax and a short description of the function.</li>
+</ol><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>You can drag and drop any of the functions into your code. Omnis Studio conveniently copies the function and parameter names into your code.</p>
+</div><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>If your are entering code in the code editor, you can drag and drop or double-click on any of the constants in the <span class=nav>F9 Catalog</span>. Omnis Studio will copy the constant to your code.</p>
+</div>
+</a><a name=ascascii>
+<h3>asc - ASCII</h3>
+<p class=code>asc(String,CharNum)</p>
+<p>Returns the ASCII value of a character in a string. The position of the character is specified by <span class=code>CharNum</span>. The value returned is between 0 and 255, or -1 if number is less than 1 or greater than the length of string.</p>
+<p class=code><span class=omcomment>; asc(string,number)</span><br>
+Calculate Ascii as asc('Quantity',1)</p>
+</a><a name=capcapitalize>
+<h3>cap - Capitalize</h3>
+<p class=code>cap(String)</p>
+<p>Returns the capitalized representation of a string. The first letter of each and every word in the string will capitalized, the rest of the letters of each work will be lower case.</p>
+<p class=code><span class=omcomment>; cap(String)</span><br>
+Calculate CapString as cap('gRaVeS, hutton, MONKS')</p>
+</a><a name=chkcheck>
+<h3>chk - Check</h3>
+<p class=code>chk(string1,string2,string3)</p>
+<p>Returns true or false depending on a character-by-character comparison of <span class=code>string1</span> with <span class=code>string2</span> and <span class=code>string3</span> using the ASCII value of each character for the basis of the comparison.</p>
+<p>Firstly, each character of <span class=code>string2</span> is compared with the corresponding character of <span class=code>string1</span> to ensure that, for each character, <span class=code>string2&lt;=string1</span>. A character is said to be less than or greater than another character if its ASCII code is less than or greater than the ASCII code of the corresponding character.</p>
+<p>Secondly and provided <span class=code>string2&lt;=string1</span>, each character of <span class=code>string1</span> is compared with the corresponding character of <span class=code>string3</span> to ensure that, for each character, <span class=code>string1&lt;=string3</span>.</p>
+<p>If both conditions are true, that is <span class=code>string2&lt;=string1</span> and <span class=code>string1&lt;=string3</span> are both satisfied, the function returns true, otherwise it returns false.</p>
+<p class=code><span class=omcomment>; Is 'b' &gt;= '' and &lt;= 'c'?</span><br>
+Do chk('b','','c') Returns FlagOK <span class=omcomment>;; Returns true.</span><br>
+<br>
+<span class=omcomment>; Is 'B' &gt;= 'B' and &lt;= 'C'?</span><br>
+Do chk('B','B','C') Returns FlagOK <span class=omcomment>;; Returns true.</span><br>
+<br>
+<span class=omcomment>; Is 'SD04' &gt;= 'AA00' and &lt;= 'ZZ99'?</span><br>
+Do chk('SD04','AA00','ZZ99') Returns FlagOK <span class=omcomment>;; Returns true.</span><br>
+<br>
+<span class=omcomment>; Is 'SDA4' &gt;= 'AA00' and &lt;= 'ZZ99'?</span><br>
+Do chk('SDA4','AA00','ZZ99') Returns FlagOK <span class=omcomment>;; Returns false.</span></p>
+</a><a name=chrcharacters>
+<h3>chr - Characters</h3>
+<p class=code>chr(CSVAsciiNumbers)</p>
+<p>Returns a string by converting ASCII codes to characters. Any argument with a value less than zero or greater than 255 is ignored.</p>
+<p>Only normal printable characters should be stored in Character or National fields. Also, since Omnis uses the character with ASCII value 0 as the end of string marker, this means that if you use this character in any other way, the part of the string following the 0 value is ignored.</p>
+<p>Control characters in the data file may also cause problems when trying to import or export data.</p>
+<p>Records with index fields which contain characters with ASCII value 255 may not have the correct index order. It is safe, however, to have unprintable characters in the text for the <span class=code>Transmit text</span> commands.</p>
+<div class=image_sideline><img src=data:image/gif;base64,R0lGODlhIwAjANUAALTE1VN2mgdu1vPz8xGC9auxuA576zFvrwJZs9fX2At14bW7wQpy3BOF+Zqiquzs7MPFx1SMxgNixRlhqyd4zPr6+v39/XSPrANlyxWJ/g145uHh4m2bysLV6HKFmkF8uY6nwIW05Bt52tDS1IWctDBkmhNuyluJt//9+oyWosjM0Q997u/v8Gif2Q9lvgJgwg1oxg5rygNx4hB/8BGA8wVp0AZ36/X29nGp4wh46vPt5yNxwUOP3jSC0efo6P///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8ikcslsOpuDxAJELUA2z2SC9BGtCGCahnJaDLLDDYnSyLjfcMNnUclC2PB8XnNhNSsLFG8NbRmEbYeFNCdYSwsihomEKzk2BJJtBCcPSiqCmAQaPCE4IjOYGTMXN0gDH5iEOTysPwAKl5IZCgVIBRoNYMFgMiFCKCOmwsENH5xFLK/KwbI+OhsgCjTSYLtGCwwENOLj4jMKPRwRIgbk7QQBZ0MWFys0M/f4M5QyNRgYMivyCSSwYwSRAQEIrFjIcKGoFhBJaTDQsOEMBrzSHJhhoKPHjgpCxPvRwQTFjx5naCBhYciIHStQetRQo4cfFABMTJTZkU8d/yEvDWgYSnSoAQUwOvzAqVNoUaN8aP1IsMPp06EKYijFGUPBVaIKVgmxsOGA1atZtwLo+nUoAwc/f7AIoEGB3bt3GSRdCgAGA7x4NcQoEPdGCgGA8epV6zexXQ0HErQUUgHCBAUMMmvOLGAvThcCNov2wGLyDws+AjAQwLo16xoIlNZCgMF1awYuFkgVcmPBBNuvTURgheIGBxM1gAsIsME0ZR8eMNSYTv1Fiw0qAGgfweEF9ekCJpg5cmNEgOn+0ktAwL79i/T+arhw8MC5PBYQSsD3J6G///77veDBBnEZYcEDCwQgAQb/NdggBhOkkMBuR1TwgAoeTNDfCxx26FYhBi+U4MAGN9h3hAUsbFBAABO8sGGHEryAQAkeQOBDBSYiYYGFCRTgQQAlTCDkBCUEkMIVA+S4xI4pJgDBAgUUsMAIG/gwQIFojFXBDQN0ecMNODIRBAA7 alt=Note><p>The lower ASCII values are non-visible characters. e.g. <span class=code>kCr=13, kTab=9, kLf=10</span></p>
+</div><p>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> window to view the ASCII characters from 1-255.</p>
+<p>The following sample code is used to build the list for the demo.</p>
+<p class=code><span class=omcomment>; Define the list.</span><br>
+Do List.$define()<br>
+Do List.$cols.$add('asciivalue',kInteger,kLongint)<br>
+Do List.$cols.$add('character',kCharacter,kSimplechar,10)<br>
+<br>
+<span class=omcomment>; Loop through the ascii characters from 1 to 255 building the list.</span><br>
+For Counter from 1 to 255 step 1<br>
+&nbsp;&nbsp;&nbsp;Do List.$add(Counter,chr(Counter))<br>
+End For<br>
+<br>
+<span class=omcomment>; The list can now be viewed in a string grid or data grid.</span></p>
+<br>
+</a><a name=conconcatenate>
+<h3>con - Concatenate</h3>
+<p class=code>con(string1,string2[,string3]...)</p>
+<p>Returns a string by concatenating two or more string values. <span class=code>con()</span> has a limit of 100 parameters.</p>
+<p class=code>Calculate FirstNameA as "Jack"<br>
+Calculate FirstNameB as "Jill"<br>
+Calculate LastName as "Hill"<br>
+Calculate FullName as con(FirstNameA," and ",FirstNameB," ",LastName)<br>
+<span class=omcomment>; Results in "Jack and Jill Hill"</span></p>
+<p>Note the use of spaces in the above example.</p>
+<p>The <span class=code>pick()</span> function can be useful in combination with <span class=code>con()</span> where you only want a character or string included if the value of another string is not empty.</p>
+<p class=code>Calculate FirstNameA as "Jack"<br>
+Calculate FirstNameB as ""<br>
+Calculate LastName as "Hill"<br>
+Calculate FullName as con(FirstNameA," and ",FirstNameB," ",LastName)<br>
+<span class=omcomment>; Results in "Jack and Hill"</span><br>
+<br>
+<span class=omcomment>; The pick() function can be used to decide whether or not to include ' and '.</span><br>
+Calculate FullName as con(FirstNameA,pick(FirstNameB&lt;&gt;"",""," and "),FirstNameB," ",LastName)<br>
+<span class=omcomment>; Results in "Jack Hill"</span></p>
+</a><a name=decstrdecodestring>
+<h3>decstr - Decode String</h3>
+<p class=code>decstr(String,Key)</p>
+<p>Decodes a string which was previously encoded using the <span class=code>encstr()</span> function. If the key is omitted, Omnis uses its default value for the key.</p>
+<p class=code><span class=omcomment>; Set the key.</span><br>
+Calculate Key as 'MySecretKey'<br>
+<br>
+<span class=omcomment>; Encode the string.</span><br>
+Calculate Encode as encstr('piano',Key)<br>
+<br>
+<span class=omcomment>; Decode the encoded string.</span><br>
+Calculate Decode as decstr(Encode,Key)</p>
+</a><a name=encstrencodestring>
+<h3>encstr - Encode String</h3>
+<p class=code>encstr(String,Key)</p>
+<p>Encodes the string using the key. If key is omitted, Omnis uses its default value. The return value of <span class=code>encstr()</span> is a string that is difficult to decode without knowing the key. To decode the string, and return the original value, use the <span class=code>decstr()</span> function.</p>
+<p class=code><span class=omcomment>; Set the key.</span><br>
+Calculate Key as 'MySecretKey'<br>
+<br>
+<span class=omcomment>; Encode the string.</span><br>
+Calculate Encode as encstr('piano',Key)<br>
+<br>
+<span class=omcomment>; Decode the encoded string.</span><br>
+Calculate Decode as decstr(Encode,Key)</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>For tougher encryption see the <span class=nav>Blowfish External</span> under the <span class=nav>Externals</span> subject.</p>
+</div>
+</a><a name=isnumberisnumber>
+<h3>isnumber - Is Number</h3>
+<p class=code>isnumber(String)</p>
+<p>Returns true if the specified string can be evaluated as a number, otherwise false is returned.</p>
+<p class=code><span class=omcomment>; isnumber(String)</span><br>
+Calculate bNumber as isnumber('5,678.45')<br>
+Calculate bNumber as isnumber('123QRJ')<br>
+Calculate bNumber as isnumber('123 45')</p>
+</a><a name=jstjustify>
+<h3>jst - Justify</h3>
+<p class=code>jst()</p>
+<p>is a function with <strong>many</strong> uses.</p>
+<p>Search the <span class=nav>F1 Help</span> for <span class=code>jst</span> to see all the different possibilities.</p>
+<p>Listed below are just a few examples of some of things you can do with the <span class=code>jst()</span> function.</p>
+<p class=code><span class=omcomment>; Today's date in the format: 'Saturday, 29th November 2010'</span><br>
+Calculate DateString as jst(#D,'D:w, d n y')<br>
+Calculate DateString as jst(#D,'D:y-M-D') <span class=omcomment>;; Return format YYYY-DD-MM</span><br>
+<br>
+<span class=omcomment>; Current time formated different ways.</span><br>
+Calculate TimeString as jst(#T,'T:h:N A') <span class=omcomment>;; Return format '2:07 PM'</span><br>
+<br>
+Calculate TimeString as jst(#T,'T:H-N') <span class=omcomment>;; Return format '14-07'</span><br>
+<br>
+<br>
+<span class=omcomment>; Pc�pads the part of the field not filled by the data to be filled by specified character.</span><br>
+Calculate LeftPadString as jst('abc','-5P*') <span class=omcomment>;; Returns '**abc'</span><br>
+Calculate RightPadString as jst('abc','10P~') <span class=omcomment>;; Returns '**abc'</span><br>
+<br>
+Calculate ValueString as jst(Value,'A') <span class=omcomment>;; Returns 'NULL' when Value is null </span><br>
+<br>
+<br>
+<br>
+Calculate TruncateString as jst('abcdef','4X') <span class=omcomment>;; Returns 'abcd' </span></p>
+</a><a name=leftleft>
+<h3>left - Left</h3>
+<p class=code>left(String,Length)</p>
+<p>The <span class=code>left()</span> function returns a substring of specified length, starting at the beginning of the specified string.</p>
+<p class=code>Calculate LeftString as left('The fox jumped',7)</p>
+</a><a name=lenlength>
+<h3>len - Length</h3>
+<p class=code>len(String)</p>
+<p>Returns the length of a string, that is, number of characters.</p>
+<p class=code>Calculate Length as len('Hello World!')</p>
+</a><a name=lowlowercase>
+<h3>low - Lowercase</h3>
+<p>code&gt;low(String)</p>
+<p>Returns the lower case representation of a string. Any non-alphabetic characters in the strings are unaffected by <span class=code>low()</span>.</p>
+<p class=code>Calculate String as low('Hello World!')</p>
+</a><a name=midmid>
+<h3>mid - Mid</h3>
+<p class=code>mid(String,Position,Length)</p>
+<p>Returns a substring of a specified length, starting at a specified position, from a larger string.</p>
+<p>If <span class=code>Position</span> is less than 1 it is taken as 1. If <span class=code>Position</span> is greater than the length of the string, an empty string is returned.</p>
+<p>If <span class=code>Length</span> is not included, or is greater than the maximum length of any substring of string starting at position, the returned substring will be the remainder of string starting at <span class=code>Position</span>.</p>
+mid('Information',6,3) ;; returns 'mat' int(mid(12.45,2,3)) ;; is the same as int('2.4'), returns 2<br>
+mid('interaction',6,24) ;; returns 'action'<br>
+mid('dog,cat,mouse',1,pos(",","dog,cat,mouse")-1) ;; returns 'dog'
+</a><a name=natcmpnationalsortcompare>
+<h3>natcmp - National Sort Compare</h3>
+<p class=code>natcmp(Value1,Value2)</p>
+<p>Returns the result of comparing two values using the national sort ordering. 0 if the strings are equal, 1 if <span class=code>Value1 &gt; Value2</span>, and -1 if <span class=code>Value 1 &lt; Value2</span>.</p>
+Both values are converted to strings before doing the comparison. Omnis uses the same rules for comparing the strings as it does for normal strings, except that it uses the national sort ordering.
+</a><a name=posposition>
+<h3>pos - Position</h3>
+<p class=code>pos(Substring,String)</p>
+<p>Returns the position of a substring within a larger string. The substring must be contained within string in its entirety for the returned value to be non-zero. Also, the comparison is case sensitive and only the first occurrence of substring is returned. Use the low() function for case-insenstitive comparisons.</p>
+<p class=code>Calculate Posn as pos('Mouse','Mickey Mouse') <span class=omcomment>;; Returns 8</span><br>
+Calculate Posn as pos('mouse','Mickey Mouse') <span class=omcomment>;; Returns 0 case sensitive.</span><br>
+Calculate Posn as pos('mouse',low('Mickey Mouse')) <span class=omcomment>;; Returns 8. Note use of low()</span></p>
+</a><a name=replacereplace>
+<h3>replace - Replace</h3>
+<p class=code>replace(source-string, target-string, replacement-string)</p>
+<p>Replaces the first occurrence of the <span class=code>target-string</span>, within the <span class=code>source-string</span>, with the <span class=code>replacement-string</span>. The <span class=code>replace()</span> function returns the new string containing the changes, if any.</p>
+<p class=code>Calculate String as 'Joe Smith'<br>
+Calculate NewString as replace(String,'Joe','John') <span class=omcomment>;; Returns 'John Smith'</span></p>
+</a><a name=replaceallreplaceall>
+<h3>replaceall - Replace All</h3>
+<p class=code>replaceall(source-string, target-string, replacement-string)</p>
+<p>Replaces <strong>all</strong> occurrences of the <span class=code>target-string</span>, within the <span class=code>source-string</span>, with the <span class=code>replacement-string</span>. The <span class=code>replaceall()</span> function returns the new string containing the changes, if any.</p>
+<p class=code><span class=omcomment>; To figure out the total width of a headed list from the $columnwidths.</span><br>
+Calculate ColWidths as '30,40,100,250'<br>
+<br>
+<span class=omcomment>; Replace the commas with + characters.</span><br>
+Calculate String as replaceall(ColWidths,",","+")<br>
+<br>
+<span class=omcomment>; Evaluate the string to calculate the total width.</span><br>
+Calculate TotalWidth as eval(String)</p>
+</a><a name=rightright>
+<h3>right - Right</h3>
+<p class=code>right(string,length)</p>
+<p>Returns a substring of specified length, starting from the <em>end</em> of the specified string.</p>
+<p class=code>Calculate String as "The Fox Jumped"<br>
+Calculate RightString as right(String,6) <span class=omcomment>;; Returns 'Jumped'</span></p>
+</a><a name=rposrightposition>
+<h3>rpos - Right Position</h3>
+<p class=code>rpos(Substring,String)</p>
+<p>Returns the furthest right position of a substring within a larger string. The substring must be contained within string in its entirety for the returned value to be non-zero. Also, the comparison is case sensitive. Use the <span class=code>low()</span> function to make the comparision case-insensitive.</p>
+<p class=code>Calculate String as "The fox jumped over the fence."<br>
+<br>
+<span class=omcomment>; Get the position of the last space in the string.</span><br>
+Calculate Posn as rpos(' ',String)<br>
+<br>
+<span class=omcomment>; Get the last word.</span><br>
+Calculate LastWord as mid(String,Posn+1)</p>
+</a><a name=strpbrkstringpointertobre>
+<h3>strpbrk - String Pointer to Break</h3>
+<p class=code>strpbrk(string1, string2)</p>
+<p>Returns a substring of <span class=code>string1</span> from the point where any of the characters in <span class=code>string2</span> match <span class=code>string1</span>.</p>
+<p class=code>Calculate String as "This is a test"<br>
+Calculate String as strpbrk(String,"absj") <span class=omcomment>;; returns "s a test"</span><br>
+Calculate String as strpbrk(String,"a") <span class=omcomment>;; returns "a test</span></p>
+</a><a name=strspnstringspan>
+<h3>strspn - String Span</h3>
+<p class=code>strspn(string1, string2)</p>
+<p>Returns the index of the first character in <span class=code>string1</span> that does not match any of the characters in the <span class=code>string2</span>. The <span class=code>strspn()</span> function computes the length of the maximum initial segment of the first string which consists entirely of characters in the second string. <span class=code>strspn()</span> is case sensitive.</p>
+<p class=code>Calculate String as "This is a test"<br>
+Calculate Length as strspn(String,'aehit')<br>
+<span class=omcomment>; Returns 1. "s" is missing, but the first letter "T" is upper case, so 1 is returned.</span><br>
+<br>
+Calculate String as "This is a test"<br>
+Calculate Length as strspn(low(String),'aehit')<br>
+<span class=omcomment>; Returns 4, the 's' character in 'This' Using the low() function on the string, makes the function case insensitive.</span><br>
+<br>
+Calculate String as "This is a test"<br>
+Calculate Length as strspn(low(String),'aehist')<br>
+<span class=omcomment>; Returns 5, the 'space' character.</span><br>
+<br>
+Calculate String as "This is a test"<br>
+Calculate Length as strspn(low(String),' aehist')<br>
+<span class=omcomment>; Returns 15. The length of 'This is a test' is 14. All characters match, so the index must be one greater than the length of the string.</span><br>
+<br>
+<span class=omcomment>; Using the low() function on the string, makes the function case insensitive. To test for an non-alpha character.</span><br>
+<br>
+Calculate String as 'ABC3'<br>
+Calculate Length as strspn(low(String),'abcdefghijklmnopqrstuvwxyz')<br>
+<span class=omcomment>; To test for an non-alphanumeric character.</span><br>
+<br>
+Calculate String as 'ABC34%'<br>
+Calculate Length as strspn(low(String),'abcdefghijklmnopqrstuvwxyz0123456789')</p>
+</a><a name=strtokstringtokenize>
+<h3>strtok - String Tokenize</h3>
+<p class=code>strtok('string1', string2)</p>
+<p>Tokenizes <span class=code>string1</span>, using <span class=code>string2</span> as the delimiter with which to tokenize. This function returns tokens which are a substring of <span class=code>string1</span> until <strong>any</strong> character in <span class=code>string2</span> matches a character in <span class=code>string1</span>. When <span class=code>strtok()</span> is called, the token found in <span class=code>string1</span> is removed, so that the function looks for the next token the next time it is called.</p>
+<div class=image_sideline><img src=data:image/gif;base64,R0lGODlhIwAjANUAAK+cRunIGeHh4JWUif/WALCbPP/prf7UZP/TFbq3qevr6/7vzP/RAP/dAP7+/v/NAP/dDv/hC//hAP/omf/DAf/457mlTfT09LGtnNOsJPvVNv7gg+bEIfW+E//KJf3EDfr6+v/bWf3VI//ieM3Mxv/KA8yhGv/UQa6rl/zOR//LAP/RCf/HAMOcGv769vn+///IA+K9J+/u7rqyj//TAZmSZf/MB+fn5//LA/n6/vjFGv/8+v/aAOnp6f/ZAP///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8hkUZGYkRwOpfQos2hEscR0S8QEJI1I4cbd9goQnq8RQJWn3gZvLia/keeIfM52349eEj4EhDx1f0V5PggjEyE0Em2IXV8rC0MhBIeTeTwiO0MTkJKTgT4iLqE0YWNRbw49AHqLFUMbNDyRfneBcjSXQpk8rDeuW7CyDXIMBkIOGgTDurxfyjwMG0IVCD7DYQDFxzeyYL4hQgsra8q6xkoOvdYEJ1EGDN3K33ZS43r5PARE1Jpwz1uDaXA4lNtDwNKPEQXzNYAAjh8ACHvUDHrQ7FG3OXMkcNiFBINCkBoJYPuhgYaPj3wo7jMSK83Lm4QYHHCBgAaB6ps3G4xMYrIB0Jc5P5x44PMnUB4yj9QcRKgqDQY4UhzwwLSqV6Ekh5j0QaOsWQYMSmzI8aOCB7RmzRJAUJFIrJ5o8+b9sOBFlAMs9OolMLRLjKuCGTx4QKGvEMAPEqOlu08GAASKF2terIJFigUuDHwooWLzZgZZhgiwgOOBitewX5dgQaGDBwosWJCODftBBxSuFADQ8QCH8RLGcZQoAYN2bhjLkyufbiNDAlA/LiQo0MKE9+/gw4v/3qJADQEghICQQQLFgPfw48ufHz+BgAuuHIC4IENBj/8ABijggD0oIMMFILgzyRZBAAA7 alt=Warning><p>You must remember to enclose the <span class=code>string1</span> variable in quotes or the <span class=code>strtok()</span> function will not work. e.g. <span class=code>'String1'</span></p>
+</div><p>The <span class=code>strtok()</span> function is great for parsing strings!</p>
+<p class=code><span class=omcomment>; Parse a comma delimited string into a list.</span><br>
+Calculate CSVString as "fox,dog,cat,mouse"<br>
+Do List.$cols.$add('name',kCharacter,kSimplechar,1000)<br>
+While len(CSVString)<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Calculate SubString as strtok("CSVString",",")<br>
+&nbsp;&nbsp;&nbsp;Do List.$add(SubString)<br>
+&nbsp;&nbsp;&nbsp;<br>
+End While<br>
+<br>
+<span class=omcomment>; Parse a string from a text file with carriage returns into a list.</span><br>
+Calculate String as con("Line1",kCr,"Line2",kCr,"Line3")<br>
+Do List.$cols.$add('test',kCharacter,kSimplechar,100000)<br>
+While len(String)<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Calculate SubString as strtok("String",kCr)<br>
+&nbsp;&nbsp;&nbsp;Do List.$add(SubString)<br>
+&nbsp;&nbsp;&nbsp;<br>
+End While</p>
+<br>
+</a><a name=stylestyle>
+<h3>style - Style</h3>
+<p class=code>style(style-character[,value])</p>
+<p>Inserts a <span class=code>style-character</span> represented by an Omnis constant into a calculation. Depending on the style character, you can also specify a value, which itself can be a constant from the <span class=nav>Text Escapes</span> constants group. This function is particularly useful for formatting the columns of a headed list box field. You can insert an icon by specifying its ID, a center tab, right tab, left tab, a color value, or text property such as italic. For example, to format the columns in a headed list box you could use the following calculation:</p>
+<p><span class=code>con(Col1,style(kEscBmp,1756),kTab,Col2,style(kEscColor,kRed),kTab,Col3,style(kEscStyle,kItalic))</span></p>
+This gives <span class=code>Col1</span> a blue spot icon, <span class=code>Col2</span> is red, and <span class=code>Col3</span> italic.
+</a><a name=trimtrim>
+<h3>trim - Trim</h3>
+<p class=code>trim(string[,leading=kTrue,trailing=kTrue,character=space_char])</p>
+<p>Removes the specified leading and/or trailing character from the string. You specify the character to be removed in the character argument. If this is omitted the space character is removed from the string by default. The character can only be a single character.</p>
+<p class=code><span class=omcomment>; Remove leading and trailing spaces.</span><br>
+Calculate String as trim(" this is a string with leading and trailing spaces ")<br>
+<br>
+<span class=omcomment>; Remove leading and trailing commas.</span><br>
+Calculate String as trim(",fox,cat,mouse,",kTrue,kTrue,",")<br>
+<br>
+<span class=omcomment>; Remove trailing path delimiter.</span><br>
+Calculate String as trim(FolderPath,kFalse,kTrue,sys(9))<br>
+<br>
+<span class=omcomment>; Remove trailing carriage returns and spaces.</span><br>
+Calculate String as trim(trim(String,kFalse,kTrue,kCr))</p>
+</a><a name=uppuppercase>
+<h3>upp - Uppercase</h3>
+<p class=code>upp(string)</p>
+<p>Returns the upper case representation of a string.</p>
+<p class=code>Calculate String as upp("Hello World!")<br>
+<br>
+<span class=omcomment>; String functions can be combined.</span><br>
+Calculate String as trim(upp(mid("Hello World! ",1,5)))</p>
+<br>
+</a><a name=retalphanumeric>
+<h3>retAlphaNumeric</h3>
+<p>The following is a custom method which removes non-alphanumeric characters from an input string.</p>
+<p>The method uses the <span class=code>strspn()</span> function to find the first non-matching character in the string, and then <span class=code>con()</span> and <span class=code>mid()</span> to remove the non-matching character from the string.</p>
+<p class=code>Calculate String as pString<br>
+Calculate Length as len(String)<br>
+If Length<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Repeat<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate IllegalCharPosn as strspn(String,"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_")<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;If IllegalCharPosn&gt;Length<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Break to end of loop<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate String as con(mid(String,1,IllegalCharPosn-1),mid(String,IllegalCharPosn+1))<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate Length as Length-1<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Until break<br>
+&nbsp;&nbsp;&nbsp;<br>
+End If<br>
+Quit method String</p>
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=retalphanumeric>
+</a>

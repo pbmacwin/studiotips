@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Custom Constants — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="1_object_classes.html">Object Classes</a></li><li><a href="2_custom_constants.html" aria-current="page">Custom Constants</a></li><li><a href="3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Object Classes</span><span aria-hidden="true">/</span><span aria-current="page">Custom Constants</span></nav>
+    <p class="original-link"><a href="../../8_object_classes/2_custom_constants.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_object_classes_all_contents.html"> Objectclasses </a>   &gt;   Custom Constants</p>
+
+<h2 id="customconstants" name="customconstants">Custom Constants</h2>
+<p>There are many differing opinions on the best place to store your own <em>global</em> variables. I have tried a few different things. I don't have the perfect solution, but I'm pretty happy with it.</p>
+<p>I regard constants as <em>memory-only</em> type data which gets set up on opening the library, or at the moment a method requests the value of the constant. Therefore, I don't want to store my constants in the 'data file'.</p>
+<p>When I first started using Omnis Studio, I put my <em>constants</em> in the <code>Startup_Task</code> task variables. This worked until my task variables pane started to get cluttered with all kinds of constants, many of which I only needed occassionally.</p>
+<p>I tried using a <strong>File Class</strong> as a memory only file mode. Using a file class works pretty nice with the <strong>F9 Catalog</strong>. You can view, and drag and drop the constants directly into your code. However, I use multiple libraries for my application and any constants in my sub-libraries would get scary to read when I closed the other library which had the memory-only file format. They change to the file format mapping number right before your eyes making the code a bit hard to read.</p>
+<p>I tried moving my constants from the <code>Startup_Task</code> <em>task</em> variables to the <code>Startup_Task</code> <em>instance</em> variables. This worked good for decluttering my task variables pane, but I could no longer view the constant variable names from other classes in my application. A spelling error meant the code would not work, and if I forgot the exact spelling, I'd have to go to the <code>Startup_Task</code>, look inside, click the instance variables pane, then go back to my code. Not very convenient.</p>
+<p>The solution I finally settled on was to create an <code>oConstants</code> object class which gets instantiated by the <code>Startup_Task</code> task variable <code>cn</code>.</p>
+<p>I then add a property method for each constant value which I need for my application.</p>
+<ul>
+ <li><code>$:AppName</code> returns the name of the application.</li>
+ <li><code>$:DeveloperName</code> returns the name of the developer.</li>
+ <li><code>$:CompanyName</code> returns the name of the main company.</li>
+ <li><code>$:CompanyLogo</code> returns the company logo.</li>
+</ul>
+<p>Each of these property methods returns the specified constants value.</p>
+<p>If I want to be able to set any of the properties I add a <code>$:AppName.$assign(pValue)</code> setter method.</p>
+<p>I then add an object type task variable, <code>cn</code>, to the <code>Startup_Task</code> and point it to <code>oConstants</code>.</p>
+<p>Now in the method editor from any one of my classes I can easily access any of my custom constants. The Omnis Studio notation helper assists me as I type the code.</p>
+<p><code>Calculate AppName as cn.$:AppName</code></p>
+<p>or</p>
+<p><code>Calculate Mssg as con("Please contact the developer, ",cn.$:DeveloperName,".")</code></p>
+Click the <strong>View oConstants</strong> button in the <strong>StudioTips Browser</strong> window to view a sample <code>oConstants</code> object class.
+
+<h3 id="constantsobjectclass" name="constantsobjectclass">Constants Object Class</h3>
+<p>Setting up an <code>oConstants</code> object class for your application's custom constants if easy to do.</p>
+<ol>
+ <li>Create and object class and name it <code>oConstants</code></li>
+ <li>Add a property method for each custom constant you wish to make available to your application. For example:</li><ul>
+ <li><code>$:AppName</code> returns the name of the application.</li>
+ <li><code>$:DeveloperName</code> returns the name of the developer.</li>
+ <li><code>$:CompanyName</code> returns the name of the main company.</li>
+ <li><code>$:CompanyLogo</code> returns the company logo.</li>
+</ul><br>
+<br>
+Each of these property methods returns the value you specify.<br>
+<br>
+<pre class="code-block"><code>; $:AppName (method)
+
+
+
+; Hard coded application name.
+
+Quit method 'StudioTips'</code></pre>
+ <li>If you want to be able to assign any of these value during startup, you add the appropriate <code>.$assign</code> suffixed method and use an instance variable for holding the value. e.g. <code>$:AppName.$assign(pValue)</code><br>
+<br>
+<pre class="code-block"><code>; $:AppName.$assign (method)
+
+
+
+; Copy the value to an ivar.
+
+Calculate iAppName as pValue
+
+Quit method kTrue
+
+
+
+; $:AppName (modified method)
+
+
+
+; Return the ivar value.
+
+Quit method iAppName</code></pre>
+</li>
+ <li>Add an <strong>Object</strong> type task variable, <code>cn</code>, to your <code>Startup_Task</code>, and point the variable to your <code>oConstants</code> object class.</li>
+</ol>
+<p>Now in the method editor from any one of your classes you can easily access any of your custom constants. The Omnis Studio notation helper assists as you type the code. You can use your custom constants for in-line calculations.</p>
+<pre class="code-block"><code>Calculate Mssg as con("The application ",cn.$:AppName," has been updated.")</code></pre>
+Click the <strong>View oConstants</strong> button in the <strong>StudioTips Browser</strong> window to view a sample <code>oConstants</code> object class.
+
+<h3 id="storingconstants" name="storingconstants">Storing Constants</h3>
+<p>There are a number of techniques you can use to save and restore your custom constants. I like to use a row variable for all of the custom constants and then save the row in the database. That way, if I add a new custom constant I don't have to modify the table in the database.</p>
+<p>Here's the steps for implementing the technique which I use:</p>
+<ol>
+ <li>Create a schema class and name it <code>sConstants_listdef</code>.</li>
+ <li>Leave the <code>$servertablename</code> property empty.</li>
+ <li>Add a column to the schema class for each custom constant which you need. e.g. <code>AppName</code>, <code>DeveloperName</code>, etc.</li>
+ <li>Add an <code>$initialize</code> method to <code>oConstants</code> with the following code.<br>
+<br>
+<pre class="code-block"><code>; $initialize (method)
+
+
+
+; Define the constants row variable used in this object.
+
+Do iRow.$definefromsqlclass('sConstants_listdef')
+
+If iRow.$colcount=0
+
+   
+
+   ; Log an error.
+
+   ; Enter code here to suit how you are handling errors.
+
+   Calculate FlagOK as kFalse
+
+Else
+
+   
+
+   ; Load the constants row from the database or some other source.
+
+   ; Enter code here to load iRow from where ever the data is stored.
+
+   Calculate FlagOK as kTrue
+
+End If
+
+
+
+Quit method FlagOK</code></pre>
+</li>
+</ol>Click the <strong>View sConstants_listdef</strong> button in the <strong>StudioTips Browser</strong> window to view a sample <code>sConstants_listdef</code> object class.
+
+<h3 id="autoaddconstantspropertym" name="autoaddconstantspropertym">Auto-Add Constants Property Methods</h3>
+<p>You can automatically add property methods to your <code>oConstants</code> object using notation.</p>
+<p>The technique I use is to loop through the columns of the row variable defined by <code>sConstants_listdef</code> in the <code>$initialize</code> method lof <code>oConstants</code> and check for the appropriate getter property methods in the <code>oConstants</code> object class. If a getter method is missing, I add the getter and setter methods using notation.</p>
+<pre class="code-block"><code>; $init_syncPropertyMethods (method called by $initialize)
+
+
+
+; Preset the flag to true.
+
+Calculate FlagOK as kTrue
+
+
+
+Set reference rClass to $cinst().$class
+
+
+
+; Loop through the iRow columns and check for a setter property method for each column.
+
+Do iRow.$cols.$first Returns rCol
+
+While rCol
+
+   
+
+   ; Does a getter method exist.
+
+   Calculate MethodName as con('$:',rCol().$name)
+
+   If not($cinst.[MethodName].$cando)
+
+      
+
+      ; The method does not exist. Add it.
+
+      Do rClass.$methods.$add(MethodName) Returns rMethod
+
+      If rMethod
+
+         
+
+         ; Set the method text.
+
+         Calculate Text as con("Quit method iRow.",rCol().$name)
+
+         Do rMethod.$methodtext.$assign(Text)
+
+         
+
+         ; Does a setter method exist.
+
+         Calculate MethodName as con('$:',rCol().$name,'.$assign')
+
+         If not($cinst.[MethodName].$cando)
+
+            
+
+            ; The method does not exist. Add it.
+
+            Do rClass.$methods.$add(MethodName) Returns rMethod
+
+            If rMethod
+
+               
+
+               ; Add a field reference parameter. (Last parameter 'bIsParameter')
+
+               Do rMethod.$lvardefs.$add('pfValue',kFieldreference,,,kTrue) Returns rVar
+
+               If rVar
+
+                  
+
+                  ; Set the method text.
+
+                  Calculate Text as con("Calculate iRow.",rCol().$name," as pfValue")
+
+                  Calculate Text as con(Text,kCr,"Quit method kTrue")
+
+                  Do rMethod.$methodtext.$assign(Text)
+
+                  
+
+               End If
+
+            End If
+
+         End If
+
+      End If
+
+   End If
+
+   
+
+   ; Next column
+
+   Do iRow.$cols.$next(rCol) Returns rCol
+
+   
+
+End While
+
+
+
+Quit method FlagOK</code></pre>
+With this code in place, you simply add a new column to the <code>sConstants_listdef</code> schema class, and the next time you initialize the <code>oConstants</code> object, the getter and setter methods are added for you.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="1_object_classes.html"><span>Previous</span><strong>Object Classes</strong></a><a class="pager-next" href="3_data_objects.html"><span>Next</span><strong>Data Objects</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#customconstants">Custom Constants</a></li><li class="outline-level-3"><a href="#constantsobjectclass">Constants Object Class</a></li><li class="outline-level-3"><a href="#storingconstants">Storing Constants</a></li><li class="outline-level-3"><a href="#autoaddconstantspropertym">Auto-Add Constants Property Methods</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

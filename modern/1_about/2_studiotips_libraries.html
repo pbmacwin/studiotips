@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>StudioTips Libraries — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="0_about_all_contents.html">About (All Contents)</a></li><li><a href="1_about_studio_tips.html">About StudioTips</a></li><li><a href="2_studiotips_libraries.html" aria-current="page">StudioTips Libraries</a></li><li><a href="3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="5_books.html">Books</a></li><li><a href="6_omnis_organization.html">Omnis Organizations</a></li><li><a href="7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>About</span><span aria-hidden="true">/</span><span aria-current="page">StudioTips Libraries</span></nav>
+    <p class="original-link"><a href="../../1_about/2_studiotips_libraries.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_about_all_contents.html"> About </a>   &gt;   StudioTips Libraries</p>
+<span name="studiotipslibraries" id="studiotipslibraries"></span>
+<h2 id="studiotips-libraries">StudioTips Libraries</h2>
+<p>StudioTips is a multi-library Omnis Studio application that is used by Omnis developers to aid them with code development. When StudioTips is installed and opened on your computer a <strong>Tips</strong> menu is added to the Omnis Studio application menus. Using the <strong>Tips</strong> menu you can open the <strong>StudioTips Browser</strong> window. The <strong>StudioTips Browser</strong> window is an off-line interface to all of the tips, sample code, and demos which are included with the StudioTips libraries. The <strong>StudioTips Browser</strong> window has a <strong>Go to URL</strong> button which allows you to jump to the on-line version of the tip which you are currently viewing.</p>
+When you become a StudioTips member you can download and install the StudioTips libraries. You are licensed to use the StudioTips libraries as long as you are a StudioTips member in good standing. (Paying your annual membership dues.)
+<span name="installingstudiotips" id="installingstudiotips"></span>
+<h3 id="installing-studiotips">Installing StudioTips</h3>
+<ol>
+ <li>Download the latest version of StudioTips.</li>
+ <li>Unzip the downloaded file.</li>
+ <li>Drag the <span>studiotips</span> folder and contents to a location on your computer where prefer to store your Omnis apps. <br>
+<br>
+I use the following folder hierarchy on my Mac: <span>Documents/Programming/Omnis/studiotips</span></li>
+ <li>Download the <span>open_studiotips</span> file.</li>
+ <li>Unzip the downloaded file.</li>
+ <li>Drag the <span>open_studiotips.lbs</span> file into your <span>Omnis/startup</span> folder. <br>
+<br>
+<strong>Note:</strong> On Mac OS X you will need to right+click on the Omnis Studio app in your <span>Applications</span> folder, and select <strong>Show Package Contents</strong>, then go to the <span>Contents/MacOS/startup</span> to reveal the OM <span>startup</span>folder.</li>
+ <li>The <span>open_studiotips.lbs</span> library will prompt you for the location of the studiotips folder the first time you start up Omnis Studio. The <span>open_studiotips.lbs</span> library stores path to your <span>studiotips</span> folder and uses it each time you open Omnis Studio to automatically open the StudioTips library for you.</li>
+</ol>
+<span name="studiotipsbrowser" id="studiotipsbrowser"></span>
+<h3 id="studiotips-browser">StudioTips Browser</h3>
+<p>The <strong>StudioTips Browser</strong> window is your interface to StudioTips. There are several ways to open the <strong>StudioTips Browser</strong> window.</p>
+<ol>
+ <li><strong>Tips</strong> menu &gt; select <strong>Tips Browser</strong>.</li>
+ <li>Use the shortcut key combination, Ctrl/Cmnd+B.</li>
+</ol>
+<p>If the <strong>StudioTips Browser</strong> window is already open, pressing Ctrl/Cmnd+B will minimize the <strong>StudioTips Browser</strong> window.</p>
+<p>If the <strong>StudioTips Browser</strong> window is minimized, pressing Ctrl/Cmnd+B will maximize the <strong>StudioTips Browser</strong> window.</p>
+<p>When you close StudioTips the last state of the <strong>StudioTips Browser</strong> window is stored in a preferences file so that when you reopen StudioTips the <strong>StudioTips Browser</strong> window will be restored to the previous state.</p>
+<p>There is a <strong>Group selector</strong> field at the top left corner of the <strong>StudioTips Browser</strong> window. The selector lists the different libraries which contain documentation. Think of each line in the group selector as representing a different book that you can pull off the shelf to read.</p>
+<p>When you select a group, the <strong>StudioTips Browser</strong> builds a list of the topics available for that group. If there are numerous topics within a group, subgroups are listed in a tab pane across the top of the <strong>StudioTips Browser</strong> window.</p>
+<p>The topic titles for the selected tab are displayed in a treelist on the left side of the <strong>StudioTips Browser</strong> window. Some topics may include several subtopics. The subtopics will be available as child nodes of the main topic.</p>
+You navigate the information contained in StudioTips by selecting a group, clicking a tab if displayed, and then selecting a topic node in the treelist.
+<span name="showhidestudiotipslibraries" id="showhidestudiotipslibraries"></span>
+<h3 id="show-hide-studiotips-libraries">Show/Hide StudioTips Libraries</h3>
+<p>You can hide the StudioTips libraries so that they are not listed in the <strong>F2 Browser</strong>.</p>
+<p>Select the <strong>Hide StudioTips Libraries</strong> menu line in the <strong>Tips</strong> menu.</p>
+To show the StudioTips libraries select the <strong>Show StudioTips Libraries</strong> menu line in the <strong>Tips</strong> menu.
+<span name="readingstudiotips" id="readingstudiotips"></span>
+<h3 id="reading-studiotips">Reading StudioTips</h3>
+<p>In the StudioTips tips and instructions you see something like this:</p>
+<p><strong>F2 Browser</strong> &gt; <code>Contacts</code> &gt; <code>wWindowName</code> &gt; <strong>F6 Property Manager</strong> &gt; <strong>Appearance</strong> tab</p>
+<p>The above instruction would <em>read</em> as: "Press the <kbd>F2</kbd> function key to open the <strong>Browser</strong> window, select the <code>Contacts</code> library, select the <code>wWindowName</code> window class, press the <kbd>F6</kbd> function key to open the <strong>Property Manager</strong>, then click on the <strong>Appearance</strong> tab of the <strong>Property Manager</strong> window."</p>
+<p>If you see "<kbd>Ctrl/Cmd+B</kbd>", for Wintel users that means press the shortcut key combination "<kbd>Control+B</kbd>", for <code>Mac</code> users that means press the shortcut key combination "<kbd>Command+B</kbd>".</p>
+Any time you see a shortcut key combination, the part preceeding the "<kbd>/</kbd>" is for Wintel users, the part after the "<kbd>/</kbd>" is for Mac users. The parts on either side of the "<kbd>/</kbd>" group is for both users. For example <kbd>Shift+Ctrl/Cmd+B</kbd>, Wintel users press <kbd>Shift+Ctrl+B</kbd>, Mac users press <kbd>Shift+Cmnd+B</kbd>.
+<span name="searchingstudiotips" id="searchingstudiotips"></span>
+<h3 id="searching-studiotips">Searching StudioTips</h3>
+<p>You can search for any topic contained in StudioTips as follows:</p>
+<ol>
+ <li>Enter a <em>keyword</em> in the search entry field above the treelist and click the <strong>Search</strong> button to the left of the search entry field.</li>
+ <li>StudioTips will search all of the topic titles and present you with a list of the <strong>Search Results</strong>. </li>
+ <li>Clicking on a topic in the <strong>Search Results</strong> list will display information about the topic.</li>
+ <li>After selecting a topic, you can click the <strong>Treelist</strong> tab of the <strong>Search Results</strong> list to switch to the treelist view for the selected topic. Related topics will be visible on other nodes of the treelist.</li>
+</ol>
+<p>Advanced searches can be done as follows:</p>
+<ol>
+ <li><strong>Full Text Search</strong> - Shift-click the <strong>Search</strong> button. StudioTips will search both topic titles and tips text for matches.</li>
+ <li><strong>&amp; Operator</strong> - You can include '<code>&amp;</code>' in your search criteria. <br>
+<br>
+If you enter <kbd>$ctarget &amp; Grid</kbd> and shift-click the <strong>Search</strong> button, StudioTips will search for topics and text that includes <code>$ctarget</code> and <code>Grid</code>. You can include as many '<code>&amp;</code>' conditions as you like. Each <code>&amp;</code> operator must have an <em>empty</em> character before and after it.</li>
+</ol>If you search for a keyword and can't find the tip you are looking for, send an email to <a href="mailto:doug@vencor.ca">doug@vencor.ca</a>. Your request will be added to <strong>StudioTips To Do</strong> list.
+<span name="gotourlrundemosamplecode" id="gotourlrundemosamplecode"></span>
+<h3 id="go-to-url-run-demo-sample-code">Go to URL, Run Demo, Sample Code</h3>
+<p>When you click on a node in the <strong>StudioTips Browser</strong> treelist, the topic text is displayed in the area to the right of the treelist. At the bottom of the <strong>StudioTips Browser</strong> window several push buttons may appear.</p>
+<ol>
+ <li><strong>Go to URL</strong>. This button opens your default web browser to the on-line version web page for the topic.</li>
+ <li><strong>Run Demo</strong>. This button appears if there is a demo for the selected topic. Clicking the button runs the demo. The demo might be an OK message, a window, or it may take you to a <code>Breakpoint</code> in a method where code comments might ask you to step through the code to see how it works.</li>
+ <li><strong>Sample Code</strong>. This button appears if the topic includes sample code. Clicking the button opens the method editor to the method which contains the sample code.</li>
+</ol>
+<p>StudioTips members are free to copy and paste any sample code or demo code from the StudioTips libaries to their own application.</p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Most push buttons in StudioTips are coded so that if you shift-click on the button it will take you to <code>Breakpoint</code> in the <code>$event</code> method of the push button. This is useful if you want to step through the code in a demo.</p>
+</aside>
+<span name="shortcutkeys" id="shortcutkeys"></span>
+<h3 id="shortcut-keys">Shortcut Keys</h3>
+<p>There are a few shortcut key combinations that you should learn and use to enhance your StudioTips experience.</p>
+<ol>
+ <li>Use the <kbd>Ctrl/Cmd+B</kbd> shortcut key combination to open/maximize or minimize the <strong>StudioTips Browser</strong> window.</li>
+ <li>The <strong>Tips</strong> menu has a menu line named <strong>Top Window's Methods</strong>. Selecting this menu line takes you directly to the top window's class methods in the method editor. The shortcut key combination is <kbd>Shift+Ctrl/Cmd+T</kbd>. When you get used to this shortcut it become indispensible. Try it on the <strong>StudioTips Browser</strong> window right now. Think of the shortcut key combination as a modified version OMST's <kbd>Ctrl/Cmd+T</kbd> shortcut key combination.</li>
+</ol>
+<p><strong>Omnis Studio Shortcut Keys</strong></p>
+<p>Click on the Omnis Studio <strong>View</strong> menu. You will see most of the IDE function keys listed in the View menu. For your information, here is a list of the IDE (Integrated Development Environment) function keys.</p>
+<ul>
+ <li>F1 = Omnis Studio Help</li>
+ <li>F2 = Browser</li>
+ <li>F3 = Component Store (Except when "behind" a window or report, then F3 jumps you to the design/layout view)</li>
+ <li>F4 = Notation Inspector</li>
+ <li>F5 = Inheritance Tree</li>
+ <li>F6 = Property Manager </li>
+ <li>F7 = Browser Options (If the browser window is selected.) </li>
+ <li>F8 = Opens the method(s) for the selected class, or the superclass method if <code>Do inherited</code> is selected.</li>
+ <li>F9 = Catalog</li>
+</ul>
+
+<h3 id="preferences">Preferences</h3>
+<ol>
+ <li>You can resize and reposition the StudioTips Browser window. It will reopen to the size and location you last closed it.</li>
+ <li>You can resize the treelist width by dragging its right edge. The treelist width is saved when you close the StudioTips Browser window. </li>
+ <li>StudioTips will reopen to the treelist you were working with when you last closed the StudioTips Browser window.</li>
+ <li>You can change the <strong>StudioTips Browser</strong> font size in the <strong>Preferences</strong>. (<strong>Tips</strong> menu &gt; select <strong>Preferences</strong>)</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>To save screen space, StudioTips makes heavy use of context menus. Be sure to right-click on the various windows and fields to discover the context menu options.</p>
+</aside>
+<span name="printingtips" id="printingtips"></span>
+<h3 id="printing-tips">Printing Tips</h3>
+<p>If you wish to print any of the tips, click the <strong>Go to URL</strong> button, and print the on-line version of the tip.</p>
+At the top of the on-line version page you will see a series of links to web pages which are higher up the directory tree. Clicking one of these links takes you to a <strong>Table of Contents</strong> page. Some of the table of contents titles include the description <strong>All Contents</strong>. The <strong>All Contents</strong> pages include all of the contents of the pages within that section (directory).
+<span name="technicalstuff" id="technicalstuff"></span>
+<h3 id="technical-stuff">Technical Stuff</h3>
+<p>All of the documentation in StudioTips is stored in the <code>$desc</code> property of <em>object class</em> methods.</p>
+<p>The <strong>StudioTips Browser</strong> window is similar to the <strong>F2 Browser</strong> in that it lets you navigate the libraries, classes, and methods, of the libraries which are currently open in Omnis Studio.</p>
+<p>The <strong>StudioTips Browser</strong> window filters what you view to just the object classes and methods that begin with the <code>@</code> character.</p>
+<p>If you right-click the topic text and select <strong>Switch to Edit Mode</strong>, you can edit the StudioTips text. A toolbar appears in the <strong>StudioTips Browser</strong> window. The toolbar buttons are used add pseudo HTML tags to the tips text. The pseudo HTML is processed by StudioTips into XHTML, saved to a local file, and then uploaded to the <a href="http://www.studiotips.net">studiotips.net</a> website.</p>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>The <strong>StudioTips Browser</strong> window is designed so that any developer can use the <strong>StudioTips Browser</strong> window to write their own documentation and upload it to their own website where their users can read and print the documentation. Being able to write and update documentation without leaving Omnis Studio is a very fast and convenient way to write and publish documentation. Having the documentation stored inside Omnis Studio libraries makes it easy for multiple developers working with the VCS to share and maintain the documenation.</p>
+</aside>
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="1_about_studio_tips.html"><span>Previous</span><strong>About StudioTips</strong></a><a class="pager-next" href="3_learning_omnis_studio.html"><span>Next</span><strong>Learning Omnis Studio</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#studiotips-libraries">StudioTips Libraries</a></li><li class="outline-level-3"><a href="#installing-studiotips">Installing StudioTips</a></li><li class="outline-level-3"><a href="#studiotips-browser">StudioTips Browser</a></li><li class="outline-level-3"><a href="#show-hide-studiotips-libraries">Show/Hide StudioTips Libraries</a></li><li class="outline-level-3"><a href="#reading-studiotips">Reading StudioTips</a></li><li class="outline-level-3"><a href="#searching-studiotips">Searching StudioTips</a></li><li class="outline-level-3"><a href="#go-to-url-run-demo-sample-code">Go to URL, Run Demo, Sample Code</a></li><li class="outline-level-3"><a href="#shortcut-keys">Shortcut Keys</a></li><li class="outline-level-3"><a href="#preferences">Preferences</a></li><li class="outline-level-3"><a href="#printing-tips">Printing Tips</a></li><li class="outline-level-3"><a href="#technical-stuff">Technical Stuff</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

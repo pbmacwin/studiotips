@@ -1,0 +1,70 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/externals/blowfishobject.html 
+ saved date: Thu Dec 17 2026 12:52:01 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Blowfish Object</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}li{padding-bottom:10px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/externals/blowfishobject.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/externals/index.html> Externals </a> &nbsp; &gt; &nbsp; Blowfish Object</p>
+<a name=blowfishobject>
+<h2>Blowfish Object</h2>
+<p>The blowfish external can be use to encrypt/decrypt passwords.</p>
+<p>It is best to store all passwords in an encrypted form so that nobody, not even the system administrator, can see actual passwords. If a user forgets their password it is better practice to reset the password, than to view their existing password.</p>
+<p>To use the blowfish external you need to instantiate it with an object type variable.</p>
+<ol>
+ <li>Create an object type variable.</li>
+ <li>Set the variable subtype to point to <span class=nav>External Objects</span> &gt; <span class=nav>Blowfish</span>.</li>
+</ol>
+</a><a name=encryptastring>
+<h3>Encrypt a String</h3>
+<ol>
+ <li>Send the blowfish external an initial key using the <span class=code>$initkey</span> method. You must remember this key in order to decrypt the message.</li>
+ <li>Ask the blowfish external to encrypt a string by sending it a <span class=code>$encrypt(pStringValue)</span> message.</li>
+ <li>The blowfish external returns a binary value which is the encrypted string value.</li>
+ <li>You can then store the encrypted string in your database as a blob or in a file.</li>
+</ol><p class=code>Calculate cInitialKey as 'mykey'<br>
+Do oBlowfish.$initkey(cInitialKey)<br>
+<br>
+Prompt for input Enter a password to encrypt Returns MyPassword<br>
+Do oBlowfish.$encrypt(MyPassword) Returns cBinaryVariable<br>
+OK message (Icon) {Your password has been encrypted to a binary value using the key '[cInitialKey]'////The 'Decrypt a String' demo will decrypt the string.}</p>
+</a><a name=decryptastring>
+<h3>Decrypt a String</h3>
+<ol>
+ <li>Send the blowfish external an initial key using the <span class=code>$initkey</span> method. It must be the key that was used to encrypt the message.</li>
+ <li>Ask the blowfish external to decrypt the binary value by sending it a <span class=code>$encrypt(pBinaryValue)</span> message.</li>
+ <li>The blowfish external returns the decrypted string value.</li>
+</ol><p class=code>Do oBlowfish.$initkey(cInitialKey)<br>
+Do oBlowfish.$decrypt(cBinaryVariable) Returns DecryptedString<br>
+OK message (Icon) {The decrypted password is: '[DecryptedString]'}</p>
+</a><a name=implementingblowfish>
+<h3>Implementing Blowfish</h3>
+<p>I am a newbie to encryption so the following comments are just some of my initial thoughts on implementing blowfish.</p>
+<p>Where do we store the key?</p>
+<ol>
+ <li>You could <em>hard code</em> the <span class=code>$initkey</span> somewhere in the application. The risk is that any developer who views the code can see the initial key and then use the blowfish external to decrypt any encrypted text. That may or may not be a problem depending on the application.</li>
+ <li>For storing passwords you could use the user's password for the <span class=code>$initkey</span>. I tested this and the only way to decrypt the binary variable was to use the correct password.<br>
+<br>
+Would using the password as the initial key for their password be a problem? I'm not sure. You wouldn't want to use the user password as the initial key to anything other than their own password!</li>
+</ol><p class=code>Calculate cInitialKey as 'mykey'<br>
+Prompt for input Enter a password to encrypt Returns MyPassword<br>
+Do oBlowfish.$initkey(MyPassword)<br>
+<br>
+Do oBlowfish.$encrypt(MyPassword) Returns cBinaryVariable<br>
+OK message (Icon) {Your password has been encrypted to a binary value.}<br>
+<br>
+Prompt for input Enter your password Returns RenterPassword<br>
+Do oBlowfish.$initkey(RenterPassword)<br>
+Do oBlowfish.$decrypt(cBinaryVariable) Returns DecryptedString<br>
+OK message (Icon) {The decrypted password is: '[DecryptedString]'}</p>
+</a><a name=includeheader>
+<h3>Include Header</h3>
+<p>The Omnis Studio <span class=nav>F1 Help</span> discusses an optional header parameter as follows:</p>
+<p>The <span class=code>bIncludeHeader</span> parameter is a boolean to indicate whether or not a header should be appended to the data. The encrypted data is always the same length as the decrypted data except for an additional 8 byte header (if required).</p>
+I tested encrypting a message with <span class=code>bIncludeHeader</span> set to true, and then decrypting with <span class=code>bIncludeHeader</span> set to false. (Just to see what would happen.) This exercise succeeded in crashing Omnis Studio v4.0. Needless to say I didn't bother testing any further.
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=includeheader>
+</a>

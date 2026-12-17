@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Date Functions — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="1_functions.html">Functions</a></li><li><a href="2_data_functions.html" aria-current="page">Date Functions</a></li><li><a href="3_file_ops.html">FileOps</a></li><li><a href="4_font_ops.html">FontOps</a></li><li><a href="5_string_functions.html">String Functions</a></li><li><a href="6_sys_functions.html">Sys Functions</a></li><li><a href="7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Functions</span><span aria-hidden="true">/</span><span aria-current="page">Date Functions</span></nav>
+    <p class="original-link"><a href="../../3_functions/2_data_functions.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_functions_all_contents.html"> Functions </a>   &gt;   Date Functions</p>
+
+<h2 id="datefunctions" name="datefunctions">Date Functions</h2>
+<p>This section provided explanations and demos of the various date function as applicable.</p>
+<p>To view all of the date functions:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <strong>Catalog</strong>.</li>
+ <li>Click the <code>Functions</code> tab.</li>
+ <li>Click <strong>Date and Time</strong> in column one. All of the date and time functions are displayed in column two. <br>
+<br>
+If you hover or one of the date functions a tooltip tip appears providing you with the syntax and a short description of the function.</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>You can drag and drop any of the functions into your code. Omnis Studio conveniently copies the function and parameter names into your code.</p>
+</aside><p>Many of the date functions require <strong>Date Parts</strong> contants values, (e.g. <code>kDay, kDayOfWeek, kYear, kSaturday</code>), or <strong>Date Codes</strong> values. (e.g. <code>y</code> - 1989, <code>N</code> - minutes)</p>
+<p>To find the <strong>Date Parts</strong> and <strong>Date Codes</strong>:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <strong>Catalog</strong>.</li>
+ <li>Click the <code>Constants</code> tab.</li>
+ <li>Click either <strong>Date Code</strong> or <strong>Date Parts</strong> in column one. The available constants will be displayed in column two.</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>If your are entering code in the code editor, you can drag and drop or double-click on any of the constants in the <strong>F9 Catalog</strong>. Omnis Studio will copy the constant to your code.</p>
+</aside>
+
+<h3 id="dadd" name="dadd">dadd()</h3>
+<p><strong>Date Add</strong></p>
+<p><code>dadd(kDateCode,Value,Date)</code></p>
+<p>Adds the <code>Value</code>, in <code>kDateConstant</code> units, to the <code>Date</code>.</p>
+<pre class="code-block"><code>; Delete 1 day from today.
+
+Calculate NewDate as dadd(kDay,-1,#D)
+
+
+
+; Add 2 weeks to today.
+
+Calculate NewDate as dadd(kWeek,2,#D)
+
+
+
+; Add 1 year to today.
+
+Calculate NewDate as dadd(kYear,1,#D)</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="dat" name="dat">dat()</h3>
+<p><strong>Date</strong></p>
+<p>dat(StringOrNumber,[date format])</p>
+<p>Converts a string or number to a date. The date format will be the default <code>#FD</code> format, unless you specific a format in the 2nd parameter. Be sure the date format of the string matches the <code>#FD</code> or include the optional date format parameter.</p>
+<p>I find this function useful when importing dates from a text file or spreadsheet.</p>
+<pre class="code-block"><code>; Convert date string to a date variable.
+
+
+
+Calculate String as '15-SEP-2006'
+
+Calculate DateVar as dat(String,'D-m-y')
+
+
+
+Calculate String as '2006-08-31'
+
+Calculate DateVar as dat(String,'y-M-D')
+
+
+
+Calculate String as '12/31/2005'
+
+Calculate DateVar as dat(String,'M/D/y')</code></pre>
+
+<h3 id="ddiff" name="ddiff">ddiff()</h3>
+<p><strong>Date Difference</strong></p>
+<p>ddiff(kDateConstant,Date1,Date2)</p>
+<p>Calculates the value of <code>Date2</code> minus <code>Date1</code> in <code>kDateConstant</code> units.</p>
+<p>If you want a <em>positive</em> result the bigger date must be the second date parameter. (Think of it as <em>ascending</em> order).</p>
+<pre class="code-block"><code>Calculate Date1 as #D
+
+Calculate Date2 as dadd(kDay,20,#D)
+
+
+
+; The number of days between Date1 and Date2.
+
+Calculate DaysDiff as ddiff(kDay,Date1,Date2)</code></pre>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p><code>ddiff()</code> does not calculate decimal values. <code>ddiff()</code> simply truncates the decimal remainder .<br>
+<br>
+If you want to know the difference between two dates by the number of weeks plus days, and you will need to calculate the difference using the kDay constant and then divide the result by 7.</p>
+</aside><pre class="code-block"><code>; The number of full weeks between Date1 and Date2.
+
+Calculate WeeksDiff as ddiff(kWeek,Date1,Date2)
+
+
+
+; Use the mod() function to calculate the remainder in days.
+
+Calculate RemainderInDays as mod(ddiff(kDay,Date1,Date2),7)</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> to see the results of the above sample code.
+
+<h3 id="dim" name="dim">dim()</h3>
+<p><strong>Date Increment Months</strong></p>
+<p><code>dim(Date,NumberOfMonths)</code></p>
+<p>Adds the <code>NumberOfMonths</code> to <code>Date</code>. <code>NumberOfMonths</code> can be a positive or negative integer.</p>
+<pre class="code-block"><code>; Calculate a new date that is one month after today.
+
+Calculate NewDate as dim(#D,1)</code></pre>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Use the more flexible dadd() function instead. <code>dadd(kMonth,2,Date)</code></p>
+</aside>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="dname" name="dname">dname()</h3>
+<p><strong>Date Name</strong></p>
+<p><code>dname(kDateConstant,Date)</code></p>
+<p>Calculates the month name or day of week name of the date.</p>
+<pre class="code-block"><code>Calculate MonthName as dname(kMonth,#D)
+
+Calculate DateName as dname(kDay,#D)
+
+
+
+; The jst() function is more flexible.
+
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, y')</code></pre>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Use the more flexible jst() function instead. <code>jst(#D,'D:w, n D, y')</code></p>
+</aside>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="dpart" name="dpart">dpart()</h3>
+<p><strong>Date Part</strong></p>
+<p><code>dpart(kDateConstant,Date)</code></p>
+<p>Calculates the <code>kDateConstant</code> value of <code>Date</code>.</p>
+<pre class="code-block"><code>Calculate DayOfWeek as dpart(kDayofWeek,#D)
+
+Calculate DayOfYear as dpart(kDayofYear,#D)
+
+Calculate WeekOfMonth as dpart(kWeekofMonth)
+
+Calculate MonthOfYear as dpart(kMonth,#D)</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="dtcy" name="dtcy">dtcy()</h3>
+<p><strong>Date Century Year</strong></p>
+<p><code>dtcy(Date)</code></p>
+<p>Calculates the year including century of a date. (e.g. 1985)</p>
+<pre class="code-block"><code>Calculate CenturyYearString as dtcy(#D)</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="dtd" name="dtd">dtd()</h3>
+<p><strong>Date Day</strong><br>
+</p><pre class="code-block"><code>dtd(Date)</code></pre>
+<p></p>
+<p>Calculates the day of a date (e.g. 6th).</p>
+<pre class="code-block"><code>Calculate Day as dtd(#D)
+
+
+
+; The jst() function is more flexible.
+
+Calculate DayMonthDateYearString as jst(#D,'D:w, n d, y')</code></pre>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Use the more flexible jst() function instead. <code>jst(#D,'D:d')</code></p>
+</aside>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="dtm" name="dtm">dtm()</h3>
+<p><strong>Date Month</strong></p>
+<p><code>dtm(Date)</code></p>
+<p>Calculates the month name of a date (e.g. September).</p>
+<pre class="code-block"><code>Calculate MonthName as dtm(#D)
+
+
+
+; The jst() function is more flexible.
+
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, y')</code></pre>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Use the more flexible jst() function instead. <code>jst(#D,'D:n')</code></p>
+</aside>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="dtw" name="dtw">dtw()</h3>
+<p><strong>Date Weekday</strong></p>
+<p><code>dtw(Date)</code></p>
+<p>Calculates the weekday name of a date (e.g. Wednesday).</p>
+<pre class="code-block"><code>Calculate DayOfWeekName as dtm(#D)
+
+
+
+; The jst() function is more flexible.
+
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, y')</code></pre>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Use the more flexible jst() function instead. <code>jst(#D,'D:w')</code></p>
+</aside>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="dty" name="dty">dty()</h3>
+<p><strong>Date Year</strong></p>
+<p><code>dty(Date)</code></p>
+<p>Calculates the year excluding the century of a date (e.g. 06).</p>
+<pre class="code-block"><code>Calculate YearWithoutCentury as dty(#D)
+
+
+
+; The jst() function is more flexible.
+
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, Y')</code></pre>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Use the more flexible jst() function instead. <code>jst(#D,'D:Y')</code></p>
+</aside>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="fday" name="fday">fday()</h3>
+<p><strong>First Day</strong></p>
+<p><code>fday(kDateConstant,Date)</code></p>
+<p>Calculates the first day of the <code>kDateConstant</code> unit.</p>
+<pre class="code-block"><code>Calculate FirstDateOfYear as fday(kYear,#D)
+
+Calculate FirstDateOfMonth as fday(kMonth,#D)
+
+Calculate FirstDateOfWeek as fday(kWeek,#D)</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="getfye" name="getfye">getfye()</h3>
+<p><strong>Get Fiscal Year End</strong></p>
+<p><code>getfye()</code></p>
+<pre class="code-block"><code>; Get the current (global) Omnis Studio fiscal year end.
+
+Calculate OmnisFiscalYrEnd as getfye()</code></pre>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>The fiscal year related date functions depend on the current Omnis Studio fiscal year end date. If your code makes use of the fiscal year date functions you must be careful to always set the Omnis Studio fiscal year end when you startup your application, or if the user can switch from one company to another company with different fiscal year ends within the same session of Omnis Studio. For setting the Omnis Studio fiscal year see the <code>setfye()</code> function.</p>
+</aside><p>Omnis Studio also has a fiscal year end date stored in each library's preference property.</p>
+<pre class="code-block"><code>; Each library has a $fiscalyearend property.
+
+Calculate LibraryFiscalYrEnd as $clib.$prefs.$fiscalyearend()</code></pre>
+<ol>
+ <li>Select any library in the <strong>F2 Browser</strong>.</li>
+ <li>Press <kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Click the <strong>Prefs</strong> tab, and look for the <code>$fiscalyearend</code> property.</li>
+</ol>The <code>$fiscalyearend</code> property and <code>getfye()</code> function are independent of each other.
+
+<h3 id="getws" name="getws">getws()</h3>
+<p><strong>Get Week Start</strong></p>
+<p><code>getws()</code></p>
+<p>Returns the day of the week which is set as the beginning of the week.</p>
+<p>The day of the week is returned as one of the date part constants: <code>kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</code>.</p>
+<p>Omnis Studio also has a <code>$weekstart</code> property stored in each library's preference property.</p>
+<pre class="code-block"><code>; Get the current (global) Omnis Studio week start.
+
+Calculate OmnisWeekStart as getws()
+
+
+
+; Each library has a $weekstart property.
+
+Calculate LibraryWeekStart as $clib.$prefs.$weekstart()</code></pre>
+<ol>
+ <li>Select any library in the <strong>F2 Browser</strong>.</li>
+ <li>Press <kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Click the <strong>Prefs</strong> tab, and look for the <code>$weekstart</code> property.</li>
+</ol>The <code>$weekstart</code> property and <code>getws()</code> function are independent of each other.
+
+<h3 id="isoweek" name="isoweek">isoweek()</h3>
+<p class="nav">ISO Week</p>
+<p><code>isoweek(Date)</code></p>
+<p>Returns the ISO 8601 standard week number for the week containing the specified date.</p>
+<pre class="code-block"><code>; Get the ISO week for today.
+
+Calculate ISOWeekNum as isoweek(#D)</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="lday" name="lday">lday()</h3>
+<p><strong>Last Day</strong></p>
+<p><code>lday(kDateConstant,Date)</code></p>
+<p>Calculates the last day of the <code>kDateConstant</code> unit.</p>
+<pre class="code-block"><code>Calculate LastDateOfYear as lday(kYear,#D)
+
+Calculate LastDateOfMonth as lday(kMonth,#D)
+
+Calculate LastDateOfWeek as lday(kWeek,#D)</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="nday" name="nday">nday()</h3>
+<p><strong>Next Day</strong></p>
+<p><code>nday(kDateConstant,Date)</code></p>
+<p>Calculates the next day occurence of the <code>kDateConstant</code> unit, after the <code>Date</code>.</p>
+<p>Constants that can be used: <code>kDay, kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</code></p>
+<pre class="code-block"><code>Calculate NextDay as nday(kDay,#D)
+
+Calculate NextSaturday as nday(kSaturday,#D)
+
+Calculate NextWednesday as nday(kWednesday,#D)</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="pday" name="pday">pday()</h3>
+<p><strong>Previous Day</strong></p>
+<p><code>pday(kDateConstant,Date)</code></p>
+<p>Calculates the previous day occurence of the <code>kDateConstant</code> unit, after the <code>Date</code>.</p>
+<p>Constants that can be used: <code>kDay, kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</code></p>
+<pre class="code-block"><code>Calculate PrevDay as pday(kDay,#D)
+
+Calculate PrevSaturday as pday(kSaturday,#D)
+
+Calculate PrevWednesday as pday(kWednesday,#D)</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> for a demonstration.
+
+<h3 id="setfye" name="setfye">setfye()</h3>
+<p><strong>Set Fiscal Year End</strong></p>
+<p><code>setfye('Month Day')</code></p>
+<pre class="code-block"><code>; Set the current (global) Omnis Studio fiscal year end.
+
+Do setfye('JAN 31')
+
+
+
+; Check the Omnis Studio fiscal year end.
+
+Calculate OmnisFiscalYrEnd as getfye()</code></pre>
+<p>This affects fiscal <code>kDateConstants</code> such as: </p><pre class="code-block"><code>kMonthofQuarter, kWeekofQuarter, kDayofQuarter</code></pre>
+<p></p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>The fiscal year related date functions depend on the current Omnis Studio fiscal year end date. If your code makes use of the fiscal year date functions you must be careful to always set the Omnis Studio fiscal year end when you startup your application, or if the user can switch from one company to another company with different fiscal year ends within the same session of Omnis Studio.</p>
+</aside><p>Omnis Studio also has a fiscal year end date stored in each library's preference property.</p>
+<pre class="code-block"><code>; Each library has a $fiscalyearend property.
+
+Calculate LibraryFiscalYrEnd as $clib.$prefs.$fiscalyearend()</code></pre>
+<ol>
+ <li>Select any library in the <strong>F2 Browser</strong>.</li>
+ <li>Press <kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Click the <strong>Prefs</strong> tab, and look for the <code>$fiscalyearend</code> property.</li>
+</ol>
+<p>You can use notation to set the library fiscal year end property.</p>
+<pre class="code-block"><code>; Set the $fiscalyearend property for the current library.
+
+Calculate LibraryFiscalYrEnd as dat('31-JAN-1900','D-m-Y')
+
+Do $clib.$prefs.$fiscalyearend.$assign(LibraryFiscalYrEnd)
+
+
+
+; Check the library fiscal year end property.
+
+Calculate LibraryFiscalYrEnd as $clib.$prefs.$fiscalyearend()</code></pre>
+
+<h3 id="setws" name="setws">setws()</h3>
+<p>SET WEEK START</p>
+<p>setws(kDayConstant)</p>
+<p>Sets the beginning of the week to a particular day, using one of the day of the week datepart constants.</p>
+<p>The day of the week is returned as one of the datepart constants: kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday.</p>
+<p><strong>Set Week Start</strong></p>
+<p><code>setws(kDayConstant)</code></p>
+<p>Sets the beginning of the week to a particular day. The datepart constants must be one of the following: <code>kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</code>.</p>
+<pre class="code-block"><code>; Set the current (global) Omnis Studio week start day.
+
+Do setws(kSunday)
+
+
+
+; Check the Omnis Studio week start.
+
+Calculate WeekStart as getws()</code></pre>
+<p>Omnis Studio also has a week start stored in each library's preference property.</p>
+<pre class="code-block"><code>; Each library has a $weekstart property.
+
+Calculate LibraryWeekStart as $clib.$prefs.$weekstart()</code></pre>
+<ol>
+ <li>Select any library in the <strong>F2 Browser</strong>.</li>
+ <li>Press <kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Click the <strong>Prefs</strong> tab, and look for the <code>$weekstart</code> property.</li>
+</ol>
+<p>You can use notation to set the library week start property.</p>
+<pre class="code-block"><code>; Set the $weekstart property for the current library.
+
+Do $clib.$prefs.$weekstart.$assign(kSunday)
+
+
+
+; Check the library fiscal year end property.
+
+Calculate LibraryWeekStart as $clib.$prefs.$weekstart()</code></pre>
+
+<h3 id="tim" name="tim">tim()</h3>
+<p class="nav">Time Function</p>
+<p><code>tim(StringOrNumber,[Format])</code></p>
+<p>Convert a string or number to a time format.</p>
+<p>The time format will default to the current <code>#FT</code> format, unless you specific a format in the 2nd parameter.</p>
+<p>It is pretty hard to mess up the <code>tim()</code> function. You can send it <code>'17:30'</code> or <code>'5:30 PM'</code> and it works for any <code>#FT</code> setting.</p>
+<pre class="code-block"><code>; Check the Omnis Studio week start.
+
+Calculate ShortTimeVar as tim('5:30 PM')
+
+Calculate ShortTimeVar as tim('17:30')</code></pre>
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="1_functions.html"><span>Previous</span><strong>Functions</strong></a><a class="pager-next" href="3_file_ops.html"><span>Next</span><strong>FileOps</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#datefunctions">Date Functions</a></li><li class="outline-level-3"><a href="#dadd">dadd()</a></li><li class="outline-level-3"><a href="#dat">dat()</a></li><li class="outline-level-3"><a href="#ddiff">ddiff()</a></li><li class="outline-level-3"><a href="#dim">dim()</a></li><li class="outline-level-3"><a href="#dname">dname()</a></li><li class="outline-level-3"><a href="#dpart">dpart()</a></li><li class="outline-level-3"><a href="#dtcy">dtcy()</a></li><li class="outline-level-3"><a href="#dtd">dtd()</a></li><li class="outline-level-3"><a href="#dtm">dtm()</a></li><li class="outline-level-3"><a href="#dtw">dtw()</a></li><li class="outline-level-3"><a href="#dty">dty()</a></li><li class="outline-level-3"><a href="#fday">fday()</a></li><li class="outline-level-3"><a href="#getfye">getfye()</a></li><li class="outline-level-3"><a href="#getws">getws()</a></li><li class="outline-level-3"><a href="#isoweek">isoweek()</a></li><li class="outline-level-3"><a href="#lday">lday()</a></li><li class="outline-level-3"><a href="#nday">nday()</a></li><li class="outline-level-3"><a href="#pday">pday()</a></li><li class="outline-level-3"><a href="#setfye">setfye()</a></li><li class="outline-level-3"><a href="#setws">setws()</a></li><li class="outline-level-3"><a href="#tim">tim()</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

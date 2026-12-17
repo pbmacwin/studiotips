@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Data Import/Export — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="1_misc.html">Misc</a></li><li><a href="2_component_store.html">Component Store</a></li><li><a href="3_data_importexport.html" aria-current="page">Data Import/Export</a></li><li><a href="4_find_and_replace.html">Find And Replace</a></li><li><a href="5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Misc</span><span aria-hidden="true">/</span><span aria-current="page">Data Import/Export</span></nav>
+    <p class="original-link"><a href="../../6_misc/3_data_importexport.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_misc_all_contents.html"> Misc </a>   &gt;   Data Import/Export</p>
+
+<h2 id="dataimportexport" name="dataimportexport">Data Import/Export</h2>
+<p>Importing data in Omnis Studio is easy and extremely fast. You can import data from a file into a list variable. You simply define the list columns to match the order of the data you wish to import, then tell Omnis Studio to import the data. Once the data is imported into the list variable you can loop through the list and process the data.</p>
+This section covers topics relating to importing and exporting data, and includes sample code and demos.
+
+<h3 id="exportdatatofile" name="exportdatatofile">Export Data to File</h3>
+<p>The following sample code makes a list of classes in the current library, prompts the user to enter a file name and location, and then exports the data to the file.</p>
+<pre class="code-block"><code>; Create a list of classes in the current library.
+
+Do $clib.$classes.$makelist($ref.$name,$ref.$classtype,$ref.$moddate) Returns List
+
+Do List.$cols.1.$name.$assign('name')
+
+Do List.$cols.2.$name.$assign('classtype')
+
+Do List.$cols.3.$name.$assign('moddate')
+
+
+
+; Prompt the user for a file name and location.
+
+Calculate Title as "Save Export Records As"
+
+Calculate cPath as "ClassesList.txt"
+
+; FileOps.$putfilename(path[,prompt,filter,initial-directory,appflags])
+
+Do FileOps.$putfilename(cPath,Title) Returns bContinue
+
+If bContinue
+
+   
+
+   ; Proceed with exporting the data to the file.
+
+   Begin reversible block
+
+   
+
+   Set print or export file name {[cPath]}
+
+   Prepare for export to file {Delimited (tabs)}
+
+   
+
+   End reversible block
+
+   
+
+   ; Export the list to the file.
+
+   Export data List
+
+   End export
+
+   
+
+   Close print or export file
+
+   
+
+   OK message (Icon) {Open the exported file using Excel or another spreadsheet program to check the contents.////[cPath]}
+
+End If
+
+
+
+Quit method kTrue</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to try out the code.
+
+<h3 id="importdatafromfile" name="importdatafromfile">Import Data from File</h3>
+<p>This method prompts the user to select an import file. The records are then imported into a predefined list variable.</p>
+<pre class="code-block"><code>; Make sure the exoprt data method has been run.
+
+Yes/No message (Icon) {You must first run the 'Export Data' demo, before running this Import data demo.////Have you run the 'Export Data' demo?}
+
+If flag true
+
+   
+
+   ; Define a list for importing the data.
+
+   Do List.$cols.$add('name',kCharacter,kSimplechar,500)
+
+   Do List.$cols.$add('classtype',kCharacter,kSimplechar,500)
+
+   Do List.$cols.3.$name.$assign('moddate')
+
+   
+
+   ; Prompt the user to select the file.
+
+   ; $getfilename(path[,prompt,filter,initial-directory,appflags])
+
+   Calculate Title as "Select the import file"
+
+   Do FileOps.$getfilename(cPath,Title,'*.txt',cPath) Returns bContinue
+
+   If bContinue
+
+      
+
+      Begin reversible block
+
+      
+
+      Set import file name {[cPath]}
+
+      Prepare for import from file {Delimited (tabs)}
+
+      
+
+      End reversible block
+
+      
+
+      Import data List
+
+      
+
+      Close import file
+
+      
+
+      OK message (Icon,Sound bell) {The import list has [List.$linecount] records.}
+
+   End If
+
+End If
+
+Quit method kTrue</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to try out the code.
+
+<h3 id="importingdatafromexcel" name="importingdatafromexcel">Importing Data from Excel</h3>
+<p>When importing multiple columns of data, I generally use a spreadsheet program like <strong>Excel</strong> to review and cleanup the data, and then save the spreadsheet as a tab delimited <em>text</em> file.</p>
+<p>You can then import the tab delimited text file into a list variable defined to match the <strong>Excel</strong> columns.</p>
+<p>There are some things you need to watch out with when importing data from text files saved from an Excel spreadsheet:</p>
+<ol>
+ <li><strong>Excel</strong> suppresses leading zeroes in fields that it regards as numbers. Thus Americal postal codes (aka ZIP codes) for the Eastern Coastal states are changed. Example: <code>00123</code> becomes <code>123</code>. This can be fixed with programming after import. <br>
+<br>
+<code>Calculate Company.PostalCode as jst(ImportedPostalCode,'-6p0')</code></li>
+ <li>There is feature in <strong>Excel</strong> which counters its propensity to strip preceding zeros. It involves formatting the columns with this type of data to <strong>Text</strong>. When you open a text file in <strong>Excel</strong>, the three part wizard asks several questions. On the third page of the wizard, choose <strong>Text</strong> for the relevant column.</li>
+ <li>Always double check exported and imported dates. They can get messed up by <strong>Excel</strong> misreading the date columns.</li>
+</ol>
+
+<h3 id="includingcolumnnamesinexp" name="includingcolumnnamesinexp">Including Column Names in Export File</h3>
+<p>You may want to include the column names at the top of your export data file. If all of the columns in your list variable were text columns you could simply add a line at the top of the list variable and calculate each column value to be the column name. However, there will be times when the list has date and number columns, so you need a better solution.</p>
+<p>One technique it to create a special column names row variable which has all character type columns and each column value in the row is the column name of the list variable which is being exported.</p>
+<p>You then first export the column names row variable, and then the actual export list variable.</p>
+<p>The following sample code demonstrates how this would be done.</p>
+<pre class="code-block"><code>; Create a list of classes in the current library.
+
+Do $clib.$classes.$makelist($ref.$name,$ref.$classtype,$ref.$moddate) Returns List
+
+Do List.$cols.1.$name.$assign('name')
+
+Do List.$cols.2.$name.$assign('classtype')
+
+Do List.$cols.3.$name.$assign('moddate')
+
+
+
+; Prompt the user for a file name and location.
+
+Calculate Title as "Save Export Records As"
+
+Calculate cPath as "ClassesList.txt"
+
+; FileOps.$putfilename(path[,prompt,filter,initial-directory,appflags])
+
+Do FileOps.$putfilename(cPath,Title) Returns bContinue
+
+If bContinue
+
+   
+
+   ; Proceed with exporting the data to the file.
+
+   Begin reversible block
+
+   
+
+   Set print or export file name {[cPath]}
+
+   Prepare for export to file {Delimited (tabs)}
+
+   
+
+   End reversible block
+
+   
+
+   ; Prepare a special row variable for exporting the column names.
+
+   ; Loop the the export list's columns.
+
+   Do List.$cols.$first() Returns rCol
+
+   While rCol
+
+      
+
+      ; Add a column to the row variable.
+
+      Do ColNamesRow.$cols.$add(rCol().$name,kCharacter,kSimplechar,1000)
+
+      
+
+      ; Set the value in the row to be the column name.
+
+      Calculate ColNamesRow.[rCol().$name] as rCol().$name
+
+      
+
+      Do List.$cols.$next(rCol) Returns rCol
+
+   End While
+
+   
+
+   ; Export the column names row.
+
+   Export data ColNamesRow
+
+   
+
+   ; Add an empty line to the top of the export list.
+
+   Do List.$addbefore(1)
+
+   
+
+   ; Export the list to the file.
+
+   Export data List
+
+   End export
+
+   
+
+   Close print or export file
+
+   
+
+   OK message (Icon) {Open the exported file using Excel or another spreadsheet program to check the contents.////[cPath]}
+
+End If
+
+
+
+Quit method kTrue</code></pre>
+<p>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to try out the code.</p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>One of the things you have to watch when including column names in the export file, is to <strong>not</strong> process them as <em>data</em> if you import the file. A technique I use for indentifying column names is to add XML style tags in the line before and after the column headings line.<br>
+<br>
+<code><br>
+&lt;columnnames&gt;<br>
+Column1Name Column2Name Column3Name ...<br>
+&lt;/columnnames&gt;<br>
+</code></p>
+</aside>
+
+<h3 id="exporttexttofile" name="exporttexttofile">Export Text to File</h3>
+<p>To export text to a file you can use the <code>FileOps</code> <em>external</em> object.</p>
+<p>The following sample code export a string of text to a text file.</p>
+<pre class="code-block"><code>; Prompt the user for a file name and location.
+
+Calculate Title as "Save Text as"
+
+Calculate cPath as "TempText.txt"
+
+; FileOps.$putfilename(path[,prompt,filter,initial-directory,appflags])
+
+Do FileOps.$putfilename(cPath,Title) Returns bContinue
+
+If bContinue
+
+   
+
+   ; oFileOpsExt.$createfile(cFile-path [,cFile-type,cCreator-type,bCreateres])
+
+   Do oFileOpsExt.$createfile(cPath) Returns FlagOK
+
+   If FlagOK
+
+      
+
+      Calculate Text as 'Hello World!'
+
+      Do oFileOpsExt.$writefile(Text) Returns FlagOK
+
+      
+
+   End If
+
+   Do oFileOpsExt.$closefile()
+
+   
+
+   OK message (Icon,Sound bell) {The text '[Text]' has been exported to the file.}
+
+End If
+
+Quit method kTrue</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to try out the code.
+
+<h3 id="importtextfromfile" name="importtextfromfile">Import Text from File</h3>
+<p>To import text from a file you can use the <code>FileOps</code> <em>external</em> object.</p>
+<p>The following sample code imports the contents of a text file into a character variable.</p>
+<pre class="code-block"><code>; Prompt the user to select the file.
+
+; $getfilename(path[,prompt,filter,initial-directory,appflags])
+
+Calculate Title as "Select a text file to import"
+
+Do FileOps.$getfilename(cPath,Title,'*.txt',cPath) Returns bContinue
+
+If bContinue
+
+   
+
+   ; oFileOpsExt.$openfile(cFile-path [,bReadonly])
+
+   Do oFileOpsExt.$openfile(cPath,bReadonly) Returns FlagOK
+
+   If FlagOK
+
+      Do oFileOpsExt.$readfile(Text) Returns FlagOK
+
+   End If
+
+   Do oFileOpsExt.$closefile()
+
+   
+
+   OK message (Icon,Sound bell) {The file has been imported into a character variable.////There variable contains [len(Text)] characters.}
+
+End If
+
+Quit method kTrue</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to try out the code.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="2_component_store.html"><span>Previous</span><strong>Component Store</strong></a><a class="pager-next" href="4_find_and_replace.html"><span>Next</span><strong>Find And Replace</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#dataimportexport">Data Import/Export</a></li><li class="outline-level-3"><a href="#exportdatatofile">Export Data to File</a></li><li class="outline-level-3"><a href="#importdatafromfile">Import Data from File</a></li><li class="outline-level-3"><a href="#importingdatafromexcel">Importing Data from Excel</a></li><li class="outline-level-3"><a href="#includingcolumnnamesinexp">Including Column Names in Export File</a></li><li class="outline-level-3"><a href="#exporttexttofile">Export Text to File</a></li><li class="outline-level-3"><a href="#importtextfromfile">Import Text from File</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en style><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/functions/datefunctions.html 
+ saved date: Thu Dec 17 2026 12:54:24 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Date Functions</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=");--sf-img-2: url("data:image/gif;base64,R0lGODlhIwAjANUAAOTk5Ojo6KGhofPz89LS0r29vdfX16Wlpc7OzpGRkZ2dnbm5ueDg4K6urrS0tI2NjeLi4ubm5n5+foaGhtjY2JaWllxcXNzc3Kmpqdra2sbGxpmZmcLCwnFxccrKynl5eczMzNDQ0MTExNTU1MjIyGFhYWdnZ4qKioODg97e3mxsbHV1de/v7/Hx8e3t7ff39/r6+vX19fv7+/j4+P39/erq6v7+/vz8/Ovr6/T09O7u7vb29vDw8Pn5+ezs7P///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8ikcslsOpu9C6iwWHAIgSfSNhIkBA2ORlPAbBKOrFbo+Rp2NKPMx6kI1E3W5hAZ2miAgTZCMwgJBU0EDx43PzcykJGSMjdxPAcKO0oGJww/MjChoqM9jUIwNDcLFS9IOg8XNjOztLWzNy4eDiIvM6ENDUgbIjQvxsfILzs3EAkmJhowxjADCQRGFAk5MzHd3t8xLwMVJiUgP98yBgmmQjYKJD0D8/T18zIcHRYONDn1OTkSGCDSYkKNHC0SKlzYIoePBxYSiGPY4kUZIiMq8ODBoqPHjywsqjBxIQbIjjkIJOgxhIMCFjpcyJwZUyYLHwksCNgxs6cL/x4XUAwYUkCBCxw1kibVoaMjjhYeOpgwwEOp1RouUqBo4U5EhRoBwobFEULAAQMwBZRIwEOs27A+Rkzg+oMGhQkA3uIAIVUCAwYSSmjQ8dYtnQQx3LlAESIAgMePfRQoJ4CDiQ8AIkDe/DgAGJZCdhy4A6F0aQA41HZAUeIADtOwT1+QQEHGEBgUPhAA8Lc3gBQSnplAwLu3cQYADmxoMcgdDwywLkifDsByCRQMpmuXzkDDCgozisAAMEEAhQwG0hugwKCCBQwM1MuncMGDBAcDmhPZQUHCBgIGECAgARRo0IEIFAw44AgGcCABBjjYZoQNA3AiQQECIqAhAQsgEJOChhqGQAACB6zQQACgHdEPBCUmsAAIGsIIAgge1OiBBhhIgIIGOKSYxAw4ILDBCigo4AAHSIrhAQkgVNBBAym00M4SN+QQAAENnLDCCh98wOUBGoBwQgM+wLBGXS/oAMAFCHBAxQEfoLDAAxrEcaYfMMywQwwD1NCFBBNccKcSNuyAg3Q52DkoEjRQMuWikEaqRBAAOw==");--sf-img-3: url("data:image/gif;base64,R0lGODlhIwAjANUAAK+cRunIGeHh4JWUif/WALCbPP/prf7UZP/TFbq3qevr6/7vzP/RAP/dAP7+/v/NAP/dDv/hC//hAP/omf/DAf/457mlTfT09LGtnNOsJPvVNv7gg+bEIfW+E//KJf3EDfr6+v/bWf3VI//ieM3Mxv/KA8yhGv/UQa6rl/zOR//LAP/RCf/HAMOcGv769vn+///IA+K9J+/u7rqyj//TAZmSZf/MB+fn5//LA/n6/vjFGv/8+v/aAOnp6f/ZAP///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8hkUZGYkRwOpfQos2hEscR0S8QEJI1I4cbd9goQnq8RQJWn3gZvLia/keeIfM52349eEj4EhDx1f0V5PggjEyE0Em2IXV8rC0MhBIeTeTwiO0MTkJKTgT4iLqE0YWNRbw49AHqLFUMbNDyRfneBcjSXQpk8rDeuW7CyDXIMBkIOGgTDurxfyjwMG0IVCD7DYQDFxzeyYL4hQgsra8q6xkoOvdYEJ1EGDN3K33ZS43r5PARE1Jpwz1uDaXA4lNtDwNKPEQXzNYAAjh8ACHvUDHrQ7FG3OXMkcNiFBINCkBoJYPuhgYaPj3wo7jMSK83Lm4QYHHCBgAaB6ps3G4xMYrIB0Jc5P5x44PMnUB4yj9QcRKgqDQY4UhzwwLSqV6Ekh5j0QaOsWQYMSmzI8aOCB7RmzRJAUJFIrJ5o8+b9sOBFlAMs9OolMLRLjKuCGTx4QKGvEMAPEqOlu08GAASKF2terIJFigUuDHwooWLzZgZZhgiwgOOBitewX5dgQaGDBwosWJCODftBBxSuFADQ8QCH8RLGcZQoAYN2bhjLkyufbiNDAlA/LiQo0MKE9+/gw4v/3qJADQEghICQQQLFgPfw48ufHz+BgAuuHIC4IENBj/8ABijggD0oIMMFILgzyRZBAAA7")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}kbd{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt;text-decoration:underline;color:black}li{padding-bottom:10px}div.image_sideline{min-height:45px;margin-top:5px;margin-bottom:5px;border-top:1px solid silver;border-bottom:1px solid silver}div.image_sideline img{float:left;padding-top:5px;padding-bottom:5px}div.image_sideline p{padding-left:50px;margin-top:5px;margin-bottom:5px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.omcomment{color:red}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/functions/datefunctions.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/functions/index.html> Functions </a> &nbsp; &gt; &nbsp; Date Functions</p>
+<a name=datefunctions>
+<h2>Date Functions</h2>
+<p>This section provided explanations and demos of the various date function as applicable.</p>
+<p>To view all of the date functions:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <span class=nav>Catalog</span>.</li>
+ <li>Click the <span class=code>Functions</span> tab.</li>
+ <li>Click <span class=nav>Date and Time</span> in column one. All of the date and time functions are displayed in column two. <br>
+<br>
+If you hover or one of the date functions a tooltip tip appears providing you with the syntax and a short description of the function.</li>
+</ol><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>You can drag and drop any of the functions into your code. Omnis Studio conveniently copies the function and parameter names into your code.</p>
+</div><p>Many of the date functions require <span class=nav>Date Parts</span> contants values, (e.g. <span class=code>kDay, kDayOfWeek, kYear, kSaturday</span>), or <span class=nav>Date Codes</span> values. (e.g. <span class=code>y</span> - 1989, <span class=code>N</span> - minutes)</p>
+<p>To find the <span class=nav>Date Parts</span> and <span class=nav>Date Codes</span>:</p>
+<ol>
+ <li>Press <kbd>F9</kbd> to open the <span class=nav>Catalog</span>.</li>
+ <li>Click the <span class=code>Constants</span> tab.</li>
+ <li>Click either <span class=nav>Date Code</span> or <span class=nav>Date Parts</span> in column one. The available constants will be displayed in column two.</li>
+</ol><div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>If your are entering code in the code editor, you can drag and drop or double-click on any of the constants in the <span class=nav>F9 Catalog</span>. Omnis Studio will copy the constant to your code.</p>
+</div>
+</a><a name=dadd>
+<h3>dadd()</h3>
+<p><strong>Date Add</strong></p>
+<p><span class=code>dadd(kDateCode,Value,Date)</span></p>
+<p>Adds the <span class=code>Value</span>, in <span class=code>kDateConstant</span> units, to the <span class=code>Date</span>.</p>
+<p class=code><span class=omcomment>; Delete 1 day from today.</span><br>
+Calculate NewDate as dadd(kDay,-1,#D)<br>
+<br>
+<span class=omcomment>; Add 2 weeks to today.</span><br>
+Calculate NewDate as dadd(kWeek,2,#D)<br>
+<br>
+<span class=omcomment>; Add 1 year to today.</span><br>
+Calculate NewDate as dadd(kYear,1,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dat>
+<h3>dat()</h3>
+<p><strong>Date</strong></p>
+<p>dat(StringOrNumber,[date format])</p>
+<p>Converts a string or number to a date. The date format will be the default <span class=code>#FD</span> format, unless you specific a format in the 2nd parameter. Be sure the date format of the string matches the <span class=code>#FD</span> or include the optional date format parameter.</p>
+<p>I find this function useful when importing dates from a text file or spreadsheet.</p>
+<p class=code><span class=omcomment>; Convert date string to a date variable.</span><br>
+<br>
+Calculate String as '15-SEP-2006'<br>
+Calculate DateVar as dat(String,'D-m-y')<br>
+<br>
+Calculate String as '2006-08-31'<br>
+Calculate DateVar as dat(String,'y-M-D')<br>
+<br>
+Calculate String as '12/31/2005'<br>
+Calculate DateVar as dat(String,'M/D/y')</p>
+</a><a name=ddiff>
+<h3>ddiff()</h3>
+<p><strong>Date Difference</strong></p>
+<p>ddiff(kDateConstant,Date1,Date2)</p>
+<p>Calculates the value of <span class=code>Date2</span> minus <span class=code>Date1</span> in <span class=code>kDateConstant</span> units.</p>
+<p>If you want a <em>positive</em> result the bigger date must be the second date parameter. (Think of it as <em>ascending</em> order).</p>
+<p class=code>Calculate Date1 as #D<br>
+Calculate Date2 as dadd(kDay,20,#D)<br>
+<br>
+<span class=omcomment>; The number of days between Date1 and Date2.</span><br>
+Calculate DaysDiff as ddiff(kDay,Date1,Date2)</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p><span class=code>ddiff()</span> does not calculate decimal values. <span class=code>ddiff()</span> simply truncates the decimal remainder .<br>
+<br>
+If you want to know the difference between two dates by the number of weeks plus days, and you will need to calculate the difference using the kDay constant and then divide the result by 7.</p>
+</div><p class=code><span class=omcomment>; The number of full weeks between Date1 and Date2.</span><br>
+Calculate WeeksDiff as ddiff(kWeek,Date1,Date2)<br>
+<br>
+<span class=omcomment>; Use the mod() function to calculate the remainder in days.</span><br>
+Calculate RemainderInDays as mod(ddiff(kDay,Date1,Date2),7)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> to see the results of the above sample code.
+</a><a name=dim>
+<h3>dim()</h3>
+<p><strong>Date Increment Months</strong></p>
+<p><span class=code>dim(Date,NumberOfMonths)</span></p>
+<p>Adds the <span class=code>NumberOfMonths</span> to <span class=code>Date</span>. <span class=code>NumberOfMonths</span> can be a positive or negative integer.</p>
+<p class=code><span class=omcomment>; Calculate a new date that is one month after today.</span><br>
+Calculate NewDate as dim(#D,1)</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible dadd() function instead. <span class=code>dadd(kMonth,2,Date)</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dname>
+<h3>dname()</h3>
+<p><strong>Date Name</strong></p>
+<p><span class=code>dname(kDateConstant,Date)</span></p>
+<p>Calculates the month name or day of week name of the date.</p>
+<p class=code>Calculate MonthName as dname(kMonth,#D)<br>
+Calculate DateName as dname(kDay,#D)<br>
+<br>
+<span class=omcomment>; The jst() function is more flexible.</span><br>
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, y')</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible jst() function instead. <span class=code>jst(#D,'D:w, n D, y')</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dpart>
+<h3>dpart()</h3>
+<p><strong>Date Part</strong></p>
+<p><span class=code>dpart(kDateConstant,Date)</span></p>
+<p>Calculates the <span class=code>kDateConstant</span> value of <span class=code>Date</span>.</p>
+<p class=code>Calculate DayOfWeek as dpart(kDayofWeek,#D)<br>
+Calculate DayOfYear as dpart(kDayofYear,#D)<br>
+Calculate WeekOfMonth as dpart(kWeekofMonth)<br>
+Calculate MonthOfYear as dpart(kMonth,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dtcy>
+<h3>dtcy()</h3>
+<p><strong>Date Century Year</strong></p>
+<p><span class=code>dtcy(Date)</span></p>
+<p>Calculates the year including century of a date. (e.g. 1985)</p>
+<p class=code>Calculate CenturyYearString as dtcy(#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dtd>
+<h3>dtd()</h3>
+<p><strong>Date Day</strong><br>
+<p class=code>dtd(Date)</p>
+<p></p>
+<p>Calculates the day of a date (e.g. 6th).</p>
+<p class=code>Calculate Day as dtd(#D)<br>
+<br>
+<span class=omcomment>; The jst() function is more flexible.</span><br>
+Calculate DayMonthDateYearString as jst(#D,'D:w, n d, y')</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible jst() function instead. <span class=code>jst(#D,'D:d')</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dtm>
+<h3>dtm()</h3>
+<p><strong>Date Month</strong></p>
+<p><span class=code>dtm(Date)</span></p>
+<p>Calculates the month name of a date (e.g. September).</p>
+<p class=code>Calculate MonthName as dtm(#D)<br>
+<br>
+<span class=omcomment>; The jst() function is more flexible.</span><br>
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, y')</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible jst() function instead. <span class=code>jst(#D,'D:n')</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dtw>
+<h3>dtw()</h3>
+<p><strong>Date Weekday</strong></p>
+<p><span class=code>dtw(Date)</span></p>
+<p>Calculates the weekday name of a date (e.g. Wednesday).</p>
+<p class=code>Calculate DayOfWeekName as dtm(#D)<br>
+<br>
+<span class=omcomment>; The jst() function is more flexible.</span><br>
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, y')</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible jst() function instead. <span class=code>jst(#D,'D:w')</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=dty>
+<h3>dty()</h3>
+<p><strong>Date Year</strong></p>
+<p><span class=code>dty(Date)</span></p>
+<p>Calculates the year excluding the century of a date (e.g. 06).</p>
+<p class=code>Calculate YearWithoutCentury as dty(#D)<br>
+<br>
+<span class=omcomment>; The jst() function is more flexible.</span><br>
+Calculate DayMonthDateYearString as jst(#D,'D:w, n D, Y')</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Tip style=content:var(--sf-img-2)!important><p>Use the more flexible jst() function instead. <span class=code>jst(#D,'D:Y')</span></p>
+</div>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=fday>
+<h3>fday()</h3>
+<p><strong>First Day</strong></p>
+<p><span class=code>fday(kDateConstant,Date)</span></p>
+<p>Calculates the first day of the <span class=code>kDateConstant</span> unit.</p>
+<p class=code>Calculate FirstDateOfYear as fday(kYear,#D)<br>
+Calculate FirstDateOfMonth as fday(kMonth,#D)<br>
+Calculate FirstDateOfWeek as fday(kWeek,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=getfye>
+<h3>getfye()</h3>
+<p><strong>Get Fiscal Year End</strong></p>
+<p><span class=code>getfye()</span></p>
+<p class=code><span class=omcomment>; Get the current (global) Omnis Studio fiscal year end.</span><br>
+Calculate OmnisFiscalYrEnd as getfye()</p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p>The fiscal year related date functions depend on the current Omnis Studio fiscal year end date. If your code makes use of the fiscal year date functions you must be careful to always set the Omnis Studio fiscal year end when you startup your application, or if the user can switch from one company to another company with different fiscal year ends within the same session of Omnis Studio. For setting the Omnis Studio fiscal year see the <span class=code>setfye()</span> function.</p>
+</div><p>Omnis Studio also has a fiscal year end date stored in each library's preference property.</p>
+<p class=code><span class=omcomment>; Each library has a $fiscalyearend property.</span><br>
+Calculate LibraryFiscalYrEnd as $clib.$prefs.$fiscalyearend()</p>
+<ol>
+ <li>Select any library in the <span class=nav>F2 Browser</span>.</li>
+ <li>Press <kbd>F6</kbd> to open the <span class=nav>Property Manager</span>.</li>
+ <li>Click the <span class=nav>Prefs</span> tab, and look for the <span class=code>$fiscalyearend</span> property.</li>
+</ol>The <span class=code>$fiscalyearend</span> property and <span class=code>getfye()</span> function are independent of each other.
+</a><a name=getws>
+<h3>getws()</h3>
+<p><strong>Get Week Start</strong></p>
+<p><span class=code>getws()</span></p>
+<p>Returns the day of the week which is set as the beginning of the week.</p>
+<p>The day of the week is returned as one of the date part constants: <span class=code>kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</span>.</p>
+<p>Omnis Studio also has a <span class=code>$weekstart</span> property stored in each library's preference property.</p>
+<p class=code><span class=omcomment>; Get the current (global) Omnis Studio week start.</span><br>
+Calculate OmnisWeekStart as getws()<br>
+<br>
+<span class=omcomment>; Each library has a $weekstart property.</span><br>
+Calculate LibraryWeekStart as $clib.$prefs.$weekstart()</p>
+<ol>
+ <li>Select any library in the <span class=nav>F2 Browser</span>.</li>
+ <li>Press <kbd>F6</kbd> to open the <span class=nav>Property Manager</span>.</li>
+ <li>Click the <span class=nav>Prefs</span> tab, and look for the <span class=code>$weekstart</span> property.</li>
+</ol>The <span class=code>$weekstart</span> property and <span class=code>getws()</span> function are independent of each other.
+</a><a name=isoweek>
+<h3>isoweek()</h3>
+<p class=nav>ISO Week</p>
+<p><span class=code>isoweek(Date)</span></p>
+<p>Returns the ISO 8601 standard week number for the week containing the specified date.</p>
+<p class=code><span class=omcomment>; Get the ISO week for today.</span><br>
+Calculate ISOWeekNum as isoweek(#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=lday>
+<h3>lday()</h3>
+<p><strong>Last Day</strong></p>
+<p><span class=code>lday(kDateConstant,Date)</span></p>
+<p>Calculates the last day of the <span class=code>kDateConstant</span> unit.</p>
+<p class=code>Calculate LastDateOfYear as lday(kYear,#D)<br>
+Calculate LastDateOfMonth as lday(kMonth,#D)<br>
+Calculate LastDateOfWeek as lday(kWeek,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=nday>
+<h3>nday()</h3>
+<p><strong>Next Day</strong></p>
+<p><span class=code>nday(kDateConstant,Date)</span></p>
+<p>Calculates the next day occurence of the <span class=code>kDateConstant</span> unit, after the <span class=code>Date</span>.</p>
+<p>Constants that can be used: <span class=code>kDay, kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</span></p>
+<p class=code>Calculate NextDay as nday(kDay,#D)<br>
+Calculate NextSaturday as nday(kSaturday,#D)<br>
+Calculate NextWednesday as nday(kWednesday,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=pday>
+<h3>pday()</h3>
+<p><strong>Previous Day</strong></p>
+<p><span class=code>pday(kDateConstant,Date)</span></p>
+<p>Calculates the previous day occurence of the <span class=code>kDateConstant</span> unit, after the <span class=code>Date</span>.</p>
+<p>Constants that can be used: <span class=code>kDay, kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</span></p>
+<p class=code>Calculate PrevDay as pday(kDay,#D)<br>
+Calculate PrevSaturday as pday(kSaturday,#D)<br>
+Calculate PrevWednesday as pday(kWednesday,#D)</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> for a demonstration.
+</a><a name=setfye>
+<h3>setfye()</h3>
+<p><strong>Set Fiscal Year End</strong></p>
+<p><span class=code>setfye('Month Day')</span></p>
+<p class=code><span class=omcomment>; Set the current (global) Omnis Studio fiscal year end.</span><br>
+Do setfye('JAN 31')<br>
+<br>
+<span class=omcomment>; Check the Omnis Studio fiscal year end.</span><br>
+Calculate OmnisFiscalYrEnd as getfye()</p>
+<p>This affects fiscal <span class=code>kDateConstants</span> such as: <p class=code>kMonthofQuarter, kWeekofQuarter, kDayofQuarter</p>
+<p></p>
+<div class=image_sideline><img src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="35" height="35"><rect fill-opacity="0"/></svg>' alt=Warning style=content:var(--sf-img-3)!important><p>The fiscal year related date functions depend on the current Omnis Studio fiscal year end date. If your code makes use of the fiscal year date functions you must be careful to always set the Omnis Studio fiscal year end when you startup your application, or if the user can switch from one company to another company with different fiscal year ends within the same session of Omnis Studio.</p>
+</div><p>Omnis Studio also has a fiscal year end date stored in each library's preference property.</p>
+<p class=code><span class=omcomment>; Each library has a $fiscalyearend property.</span><br>
+Calculate LibraryFiscalYrEnd as $clib.$prefs.$fiscalyearend()</p>
+<ol>
+ <li>Select any library in the <span class=nav>F2 Browser</span>.</li>
+ <li>Press <kbd>F6</kbd> to open the <span class=nav>Property Manager</span>.</li>
+ <li>Click the <span class=nav>Prefs</span> tab, and look for the <span class=code>$fiscalyearend</span> property.</li>
+</ol>
+<p>You can use notation to set the library fiscal year end property.</p>
+<p class=code><span class=omcomment>; Set the $fiscalyearend property for the current library.</span><br>
+Calculate LibraryFiscalYrEnd as dat('31-JAN-1900','D-m-Y')<br>
+Do $clib.$prefs.$fiscalyearend.$assign(LibraryFiscalYrEnd)<br>
+<br>
+<span class=omcomment>; Check the library fiscal year end property.</span><br>
+Calculate LibraryFiscalYrEnd as $clib.$prefs.$fiscalyearend()</p>
+</a><a name=setws>
+<h3>setws()</h3>
+<p>SET WEEK START</p>
+<p>setws(kDayConstant)</p>
+<p>Sets the beginning of the week to a particular day, using one of the day of the week datepart constants.</p>
+<p>The day of the week is returned as one of the datepart constants: kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday.</p>
+<p><strong>Set Week Start</strong></p>
+<p><span class=code>setws(kDayConstant)</span></p>
+<p>Sets the beginning of the week to a particular day. The datepart constants must be one of the following: <span class=code>kSunday, kMonday, kTuesday, kWednesday, kThursday, kFriday, kSaturday</span>.</p>
+<p class=code><span class=omcomment>; Set the current (global) Omnis Studio week start day.</span><br>
+Do setws(kSunday)<br>
+<br>
+<span class=omcomment>; Check the Omnis Studio week start.</span><br>
+Calculate WeekStart as getws()</p>
+<p>Omnis Studio also has a week start stored in each library's preference property.</p>
+<p class=code><span class=omcomment>; Each library has a $weekstart property.</span><br>
+Calculate LibraryWeekStart as $clib.$prefs.$weekstart()</p>
+<ol>
+ <li>Select any library in the <span class=nav>F2 Browser</span>.</li>
+ <li>Press <kbd>F6</kbd> to open the <span class=nav>Property Manager</span>.</li>
+ <li>Click the <span class=nav>Prefs</span> tab, and look for the <span class=code>$weekstart</span> property.</li>
+</ol>
+<p>You can use notation to set the library week start property.</p>
+<p class=code><span class=omcomment>; Set the $weekstart property for the current library.</span><br>
+Do $clib.$prefs.$weekstart.$assign(kSunday)<br>
+<br>
+<span class=omcomment>; Check the library fiscal year end property.</span><br>
+Calculate LibraryWeekStart as $clib.$prefs.$weekstart()</p>
+</a><a name=tim>
+<h3>tim()</h3>
+<p class=nav>Time Function</p>
+<p><span class=code>tim(StringOrNumber,[Format])</span></p>
+<p>Convert a string or number to a time format.</p>
+<p>The time format will default to the current <span class=code>#FT</span> format, unless you specific a format in the 2nd parameter.</p>
+<p>It is pretty hard to mess up the <span class=code>tim()</span> function. You can send it <span class=code>'17:30'</span> or <span class=code>'5:30 PM'</span> and it works for any <span class=code>#FT</span> setting.</p>
+<p class=code><span class=omcomment>; Check the Omnis Studio week start.</span><br>
+Calculate ShortTimeVar as tim('5:30 PM')<br>
+Calculate ShortTimeVar as tim('17:30')</p>
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=tim>
+</a>

@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>TCP — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="1_internet.html">Internet</a></li><li><a href="2_ftp.html">FTP</a></li><li><a href="3_fcp.html" aria-current="page">TCP</a></li><li><a href="4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="5_web_client.html">Web Client</a></li><li><a href="6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Internet</span><span aria-hidden="true">/</span><span aria-current="page">TCP</span></nav>
+    <p class="original-link"><a href="../../4_internet/3_fcp.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_internet_all_contents.html"> Internet </a>   &gt;   TCP</p>
+
+<h2 id="tcp" name="tcp">TCP</h2>
+<p>Omnis has a whole group of TCP commands which you can use.</p>
+<pre class="code-block"><code>TCPAccept 
+
+TCPAddr2Name 
+
+TCPBind 
+
+TCPBlock 
+
+TCPClose 
+
+TCPConnect 
+
+TCPGetMyAddr 
+
+TCPGetMyPort 
+
+TCPGetRemoteAddr 
+
+TCPListen 
+
+TCPName2Addr 
+
+TCPPing 
+
+TCPReceive 
+
+TCPSend 
+
+TCPSocket </code></pre>
+<p>You can look up information on each of these command in the <strong>F1 Help</strong>.</p>
+This section contains tips, demos, and sample code on some of the Omnis TCP commands, things you can do, and things you want to watch out for.
+
+<h3 id="tcpname2addr" name="tcpname2addr">TCPName2Addr</h3>
+<p>Use the <code>TCPName2Addr</code> Omnis command to convert a domain name to an IP address.</p>
+<p><code>TCPName2Addr (hostname) Returns address</code></p>
+<pre class="code-block"><code>; Note: IPAddr will be an error code number if the hostname could not be looked up.
+
+
+
+; Test with the vencor.ca domain.
+
+Calculate HostName as 'vencor.ca'
+
+
+
+TCPName2Addr (HostName) Returns IPAddr
+
+If isnumber(IPAddr)
+
+   OK message TCPName2Addr (Icon) {Unable to get a valid IP address for the host name '[HostName]'}
+
+Else
+
+   OK message TCPName2Addr (Icon) {The IP address for the host name '[HostName]' is '[IPAddr]'}
+
+End If</code></pre>
+<p>Note: This command fails if the address of a Domain Name Server has not been defined in your computer. Not all host IP Addresses may be known to the Domain Name Server. If the Domain Name Server is busy or unavailable, the command times out and returns an error. Defining often-used servers to a local host�s file or using a caching Domain Name Server increases performance of this command.</p>
+<p>I tested to see what this method does if you feed it an IP address rather than a domain name. If the IP address is a valid format, the method simply returns the IP address. If the IP address is not a valid format, e.g. one of the numbers is greater than 255, the method returns and error.</p>
+<pre class="code-block"><code>; Test with the IP address of the vencor.ca domain from the previous code snip.
+
+Calculate HostName as IPAddr
+
+
+
+TCPName2Addr (HostName) Returns IPAddr
+
+If isnumber(IPAddr)
+
+   OK message TCPName2Addr (Icon) {Unable to get a valid IP address for the host name '[HostName]'}
+
+Else
+
+   OK message TCPName2Addr (Icon) {The IP address for the host name '[HostName]' is '[IPAddr]'}
+
+End If
+
+
+
+
+
+; Test with an valid IP address that likely doesn't exist.
+
+Calculate HostName as '192.255.254.253'
+
+
+
+TCPName2Addr (HostName) Returns IPAddr
+
+If isnumber(IPAddr)
+
+   OK message TCPName2Addr (Icon) {Unable to get a valid IP address for the host name '[HostName]'}
+
+Else
+
+   OK message TCPName2Addr (Icon) {The IP address for the host name '[HostName]' is '[IPAddr]'}
+
+End If
+
+
+
+
+
+; Test with an invalid IP address.
+
+Calculate HostName as '192.168.1.258'
+
+
+
+TCPName2Addr (HostName) Returns IPAddr
+
+If isnumber(IPAddr)
+
+   OK message TCPName2Addr (Icon) {Unable to get a valid IP address for the host name '[HostName]'}
+
+Else
+
+   OK message TCPName2Addr (Icon) {The IP address for the host name '[HostName]' is '[IPAddr]'}
+
+End If</code></pre>
+<p>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to run the sample code.</p>
+You can use the <code>TCPAddr2Name</code> Omnis command to convert an IP address to a domain name. I have not always been successful in converting a valid IP address to the domain name.
+
+<h3 id="tcpping" name="tcpping">TCPPing</h3>
+<p>Use the <code>TCPPing</code> Omnis command to ping a server.</p>
+<p><code>TCPPing (hostname[,size,timeout]) Returns milliseconds</code></p>
+<pre class="code-block"><code>; Test with the vencor.ca domain.
+
+Calculate HostName as 'vencor.ca'
+
+
+
+; (Hostname[,Size,Timeout])
+
+TCPPing (HostName) Returns Milliseconds
+
+If Milliseconds&lt;0
+
+   OK message TCPPing (Icon) {TCPPing to [HostName] failed.}
+
+Else
+
+   OK message TCPPing (Icon) {TCPPing to [HostName] succeeded.}
+
+End If
+
+
+
+; Test with an invalid domain name.
+
+Calculate HostName as 'vencor.xyz'
+
+
+
+TCPPing (HostName) Returns Milliseconds
+
+If Milliseconds&lt;0
+
+   OK message TCPPing (Icon) {TCPPing to [HostName] failed.}
+
+Else
+
+   OK message TCPPing (Icon) {TCPPing to [HostName] succeeded.}
+
+End If</code></pre>
+<p>The problem I have run into with using <code>TCPPing</code> is that numerous servers ignore TCP ping on purpose. e.g. Try pinging <code>apple.com</code></p>
+<p>You can not assume that a server is going to respond when you send it a <code>TCPPing</code>.</p>
+<p>I was using <code>TCPPing</code> to test communication with a host before attempting to do an <code>SMTPSend</code>, and <code>FTPConnect</code>, or <code>$logon</code> to a database.</p>
+<p>If the client computer is not connected to their local area network or the network is not connected to the internet a lot of time can be wasted attempting to send an email or $logon to a database. To test for a connection to the internet you could use a server which you know responds to TCPPing, and in case that server happens to be down, you could try a series of 2 or 3 servers which you know to respond to TCPPing.</p>
+<pre class="code-block"><code>; Test with the a host server that we know does not respond to TCPPing.
+
+Calculate HostName as 'apple.com'
+
+
+
+; (Hostname[,Size,Timeout])
+
+; Cut the default size and timeout to reduce the TCPPing wait time.
+
+Calculate Size as 256/4
+
+Calculate Timeout as 3000/10
+
+TCPPing (HostName,Size,Timeout) Returns Milliseconds
+
+If Milliseconds&lt;0
+
+   
+
+   ; Try another known domain.
+
+   Calculate HostName as 'scsinternet.com'
+
+   TCPPing (HostName,Size,Timeout) Returns Milliseconds
+
+   If Milliseconds&lt;0
+
+      
+
+      ; Test with the vencor.ca domain.
+
+      Calculate HostName as 'vencor.ca'
+
+      TCPPing (HostName,Size,Timeout) Returns Milliseconds
+
+      
+
+   End If
+
+End If
+
+If Milliseconds&lt;0
+
+   OK message TCPPing (Icon) {TCPPing to [HostName] failed.}
+
+Else
+
+   OK message TCPPing (Icon) {TCPPing to [HostName] succeeded.}
+
+End If</code></pre>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to run the sample code.
+
+<h3 id="whois" name="whois">Whois</h3>
+<p>You can use the TCP commands to get whois information on a domain.</p>
+<pre class="code-block"><code>; Samplecode to query the whois database with omnis
+
+; based on the examples in the Omnis helpfile RRG / 08/03/14
+
+
+
+; the whois server : more here : http://www.addspice2life.com/2008/02/whois-servers-list.html or http://www.mit.edu/afs/athena/contrib/potluck/Net-Services/whois-servers.list
+
+; internic.net
+
+; http://www.netdemon.net/tutorials/whois.txt
+
+; http://www.iana.org/domains/root/db/index.html
+
+
+
+Calculate WhoisDomain as 'whois.internic.net'
+
+Calculate Port as 43 ;; Port for the whois server
+
+Calculate TestDomain as 'omniscentral.com'
+
+Calculate SendMssg as con(TestDomain,kCr,kLf) ;; append querystring for whois server
+
+
+
+TCPConnect (WhoisDomain,Port) Returns Socket
+
+If Socket&lt;0
+
+   OK message {Unable to TCPConnect with '[WhoisDomain]' on port [Port]}
+
+Else
+
+   
+
+   ; Connected
+
+   TCPSend (Socket,SendMssg) Returns CharCount
+
+   TCPReceive (Socket,ReceiveMssg) 
+
+   TCPClose (Socket) 
+
+   
+
+   Calculate ShortMssg as mid(ReceiveMssg,pos('Domain Name:',ReceiveMssg))
+
+   
+
+   OK message {Whois result for '[TestDomain]' is////[ShortMssg]}
+
+   
+
+End If</code></pre>
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="2_ftp.html"><span>Previous</span><strong>FTP</strong></a><a class="pager-next" href="4_ultra_thin_client.html"><span>Next</span><strong>Ultra-Thin Client</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#tcp">TCP</a></li><li class="outline-level-3"><a href="#tcpname2addr">TCPName2Addr</a></li><li class="outline-level-3"><a href="#tcpping">TCPPing</a></li><li class="outline-level-3"><a href="#whois">Whois</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

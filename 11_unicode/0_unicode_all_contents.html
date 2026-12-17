@@ -1,0 +1,74 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/unicode/all.html 
+ saved date: Thu Dec 17 2026 14:04:16 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Unicode (All Contents)</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}li{padding-bottom:10px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.omcomment{color:red}ul{list-style-type:square}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/unicode/all.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/unicode/index.html> Unicode </a> &nbsp; &gt; &nbsp; Unicode (All Contents)</p>
+<a name=unicode>
+<h2>Unicode</h2>
+This section covers topics relating to the unicode version of Omnis Studio.
+</a><a name=isunicodefunction>
+<h3>isunicode() Function</h3>
+<p>The <span class=code>isunicode()</span> function was introduced in Omnis Studio version 4.1.</p>
+<p>I was curious what would happen with a 4.0 version of Omnis Studio if it hit the <span class=code>isunicode()</span> function in a library created in 4.1.</p>
+<p>Here's what happens:</p>
+<p>The <span class=code>isunicode()</span> function becomes <span class=code>()</span> and returns false.</p>
+<p class=code><span class=omcomment>; Unicode test in 4.1 or greater</span><br>
+If isunicode()<br>
+&nbsp;&nbsp;OK message {unicode}<br>
+Else<br>
+&nbsp;&nbsp;OK message {non-unicode}<br>
+End If<br>
+<br>
+<span class=omcomment>; Same function when opened in 4.0</span><br>
+<span class=omcomment>; The result is false, so the test is okay in 4.0</span><br>
+If ()<br>
+&nbsp;&nbsp;OK message {unicode}<br>
+Else<br>
+&nbsp;&nbsp;OK message {non-unicode}<br>
+End If</p>
+</a><a name=registerdllunicodefolderp>
+<h3>Register DLL - Unicode Folder Paths</h3>
+<p>If you use Register DLL to get file paths, you will need to modify your code for the unicode version of Omnis Studio.</p>
+<p>With unicode version you will probably need to use the WIDE unicode calls.</p>
+<p><span class=code>SHGetFolderPathW</span> instead of <span class=code>SHGetFolderPathA</span></p>
+<p>The following is an example of what I had to do for the method which returns the path to the user preferences folder on the Windows platform.</p>
+<p class=code>If isunicode()<br>
+&nbsp;&nbsp;&nbsp;Register DLL ('shfolder.dll','SHGetFolderPathW','NJJJJC') Returns ErrCode<br>
+&nbsp;&nbsp;&nbsp;If not(ErrCode)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Call DLL ('shfolder.dll','SHGetFolderPathW',Handle,28,'#NULL#',0,Path) Returns ErrCode<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;Register DLL ('shfolder.dll','SHGetFolderPathA','NJJJJC') Returns ErrCode<br>
+&nbsp;&nbsp;&nbsp;If not(ErrCode)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Call DLL ('shfolder.dll','SHGetFolderPathA',Handle,28,'#NULL#',0,Path) Returns ErrCode<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+End If</p>
+StudioTips Members can download the oPaths library which includes
+</a><a name=sys2andunicode>
+<h3>sys(2) and Unicode</h3>
+I use the <span class=code>sys(2)</span> function to test whether the <em>developer</em> version or <em>runtime</em> version of Omnis Studio was being used.
+<ul>
+<li> <span class=code>sys(2)=1</span> - developer
+<li> <span class=code>sys(2)=2</span> - runtime user
+</ul>
+I soon discovered with my unicode version of Omnis Studio that the above test doesn't work for unicode.
+<span class=code>sys(2)</span> is the sum of the possible bits as follows:
+<ul>
+<li> bit 0 = full program (value 1),
+<li> bit 1 = runtime (value 2),
+<li> bit 2 = evaluation (value 4),
+<li> bit 3 = integrated (value 8),
+<li> bit 4 = Unicode (value 16).
+So to test for a runtime version of Omnis Studio using <span class=code>sys(2)</span>you could use this:
+<p class=code>If sys(2)=2|sys(2)=2+4|sys(2)=2+16<br>&nbsp;&nbsp;&nbsp;OK message {Runtime version of Omnis Studio}<br>Else<br>&nbsp;&nbsp;&nbsp;OK message {Developer version of Omnis Studio}<br>End If</p>
+Any combination with the developer version is not going to be divisible by one (1), so you could use the <span class=code>mod()</span> function in the test.
+<p class=code>If mod(sys(2),2)<br>&nbsp;&nbsp;&nbsp;OK message {Developer version of Omnis Studio}<br>Else<br>&nbsp;&nbsp;&nbsp;OK message {Runtime version of Omnis Studio}<br>End If</p>
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></ul></a></div><a name=sys2andunicode>
+</a>

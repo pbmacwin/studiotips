@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Find And Replace — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="1_misc.html">Misc</a></li><li><a href="2_component_store.html">Component Store</a></li><li><a href="3_data_importexport.html">Data Import/Export</a></li><li><a href="4_find_and_replace.html" aria-current="page">Find And Replace</a></li><li><a href="5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Misc</span><span aria-hidden="true">/</span><span aria-current="page">Find And Replace</span></nav>
+    <p class="original-link"><a href="../../6_misc/4_find_and_replace.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_misc_all_contents.html"> Misc </a>   &gt;   Find And Replace</p>
+
+<h2 id="findandreplace" name="findandreplace">Find And Replace</h2>
+<p>The <strong>Find and Replace</strong> tool in Omnis Studio is a great help to developers. If you aren't already familiar with this tool you should get to know it. This section covers various topics related to the <strong>Find and Replace</strong> tool.</p>
+<p>Use the shortcut key combination <kbd>Ctrl/Cmnd+F</kbd> to open the <strong>Find and Replace</strong> window.</p>
+<p>The window defaults to a fairly small size. I recommend stretching the window to a fairly large size and resizing the first column in the log list so that it is about 10 cm (4 inches) wide. Also to be safe, check the <strong>Replace all in selected log lines only</strong> checkbox. After you do this right-click anywhere on the window and select <strong>Save Window Setup</strong>.</p>
+<p>Tab one lets you enter the find and replace criteria. Tab two lets you select the library and classes, or multiple libraries which you wish to search.</p>
+<p>After you enter the find and replace criteria, click the Find All button. The occurrences are listed in the log list.</p>
+<p>You can double-click on any line in the log and Omnis Studio will open the appropriate IDE window with the item selected.</p>
+You can select any line(s) in the log list and with <strong>Replace all in selected log lines only</strong> checked click the Replace All button. The find value will be replaced with the replace value for the selected lines if the replacement value is valid.
+
+<h3 id="regularexpresssions" name="regularexpresssions">Regular Expresssions</h3>
+<p>The <strong>Find and Replace</strong> dialog window has a check box for <strong>Regular Expressions</strong>.</p>
+<p><em>Regular expression</em> is a term from the Unix world and is often shortened to <em>regexps</em>.</p>
+<p>If you are not experienced with using the regexps (like me) the following tips and examples will be helpful.</p>
+<p>Most of us are familiar with using the <code>*</code> and <code>?</code> wildcard characters when listing files at the DOS prompt or Unix command line.</p>
+<p>With regular expresssions the meaning of the <code>*</code> and <code>?</code> are different and the dot <code>.</code> is added to the mix.</p>
+<p>The <code>*</code> character means any number of characters including none of the metacharacter that precedes the <code>*</code> character.</p>
+<p><code>t*</code> will find <code>t, tt, ttt</code><br>
+<code>t*</code> will not find <code>ta, tcp, tub</code></p>
+<p>The <code>.</code> (single dot) character means any single character</p>
+<p><code>ta.</code> will find <code>tab, tan, tab</code><br>
+<code>ta.</code> will not find <code>ta</code></p>
+<p>Combining the <code>.</code> and <code>*</code> together matches any number or any character.</p>
+<p><code>t.*</code> will find <code>t, tt, ttt, ta, tab, tan, tap</code></p>
+<p>If we want to find all the lines of code which use a <code>$search</code> within a <code>$search</code> the following regexps would do the trick:</p>
+<p><code>search.*search</code></p>
+<p>The <code>$</code> character is a special character used by regexps so you need to escape the <code>$</code> with a <code>\</code> backslash character if you want to include the actual <code>$</code> character in your regexps</p>
+<p><code>\$search.*\$search</code></p>
+<p>The <code>|</code> vertical bar character means <code>or</code></p>
+<p><code>tt|tan</code> will find <code>tt, ttt, tan, tank</code></p>
+This is only the tip of the iceburg of what you can do with regexps.
+
+<h3 id="advancedregexps" name="advancedregexps">Advanced regexps</h3>
+<p>Square brackets <code>[]</code> give you extra flexibility in your searches.</p>
+<p><code>gr[ae]y</code> will find <code>gray</code>, and <code>grey</code></p>
+<p><code>li[ce]en[sc]e</code> will find <code>license, licence, lisence, licence</code></p>
+<p><code>555-[0-9][0-9][0-9][0-9]</code> will find phone numbers beginning with <code>555-</code></p>
+<p><code>[Tt][Cc][Pp]</code> will find <code>TCP, tcp, TcP</code></p>
+<p>You can use more than one range.</p>
+<p><code>[0-5a-fA-F]</code> will find any number between 0 and 5 or a letter A to F or a to f</p>
+<p>The <code>^</code> character means begins with.</p>
+<p>Note: If you are searching comment lines remember they begin with the <code>;</code> character followed by 2 spaces.</p>
+<p><code>^;..555-</code> will find all the comment lines that begin with <code>555</code> (The dot . is a single character wildcard)</p>
+<p>The <code>$</code> character means ends with.</p>
+<p><code>$-1212</code> will find all the lines that end with <code>-1212</code></p>
+For more information on regexps check out <a href="http://www.regular-expressions.info/">http://www.regular-expressions.info</a>
+
+<h3 id="findandreplace-2" name="findandreplace">$findandreplace</h3>
+<p>Omnis Studio has a <code>$findandreplace</code> class method.</p>
+<p><code>$findandreplace(cFind,cReplace[,bIgnoreCase=kTrue,bWholeWord=kFalse,bRegExp=kFalse])</code></p>
+<p>Note the 4th optional parameter, <code>bRegExp</code>. If you send <code>bRegExp</code> as <code>kTrue</code> Omnis will allow you to use the power of regular expressions (regexps) in your find and replace notation! This makes it possible to do some pretty crazy find and replace code and save yourself a ton of work and time if you need to do some extensive changes to existing code. (Always work with a test copy of your library!)</p>
+<p>How about adding regexps intelligence to the correspondence module of an application you have written? With a little creative code you can use OMST's regexps engine for this feature. Here's how.</p>
+<ol>
+ <li>Create a bogus object class.</li>
+ <li>Copy the text you want to process to the <code>$desc</code> property of the object class</li>
+ <li>Send a <code>$findandreplace</code> regexps message to the class.</li>
+ <li>Copy the text back from the object class <code>$desc</code> property.</li>
+</ol>
+<p>Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> to try it out.</p>
+<p>Here's the demo code.</p>
+<pre class="code-block"><code>; Correct the spelling of the word 'license' in the following string.
+
+
+
+Calculate InputString as 'license, licence, lisense, lisence'
+
+
+
+; Copy the string to the $desc property of the object class.
+
+Do $clib.$objects.oRegExps.$desc.$assign(InputString)
+
+
+
+; Use regexps for the 'find' parameter
+
+Calculate Find as 'li[cs]en[cs]e'
+
+
+
+Calculate Replace as 'license'
+
+
+
+; Send a $findandreplace message to the object class.
+
+; $findandreplace(cFind,cReplace[,bIgnoreCase=kTrue,bWholeWord=kFalse,bRegExp=kFalse])
+
+Do $clib.$objects.oRegExps.$findandreplace(Find,Replace,kFalse,kFalse,kTrue)
+
+
+
+; Copy back the $desc property of the object class.
+
+Calculate OutputString as $clib.$objects.oRegExps.$desc</code></pre>
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="3_data_importexport.html"><span>Previous</span><strong>Data Import/Export</strong></a><a class="pager-next" href="5_multiple_libraries.html"><span>Next</span><strong>Multiple Libraries</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#findandreplace">Find And Replace</a></li><li class="outline-level-3"><a href="#regularexpresssions">Regular Expresssions</a></li><li class="outline-level-3"><a href="#advancedregexps">Advanced regexps</a></li><li class="outline-level-3"><a href="#findandreplace-2">$findandreplace</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

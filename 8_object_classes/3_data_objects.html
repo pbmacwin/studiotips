@@ -1,0 +1,61 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/objectclasses/dataobjects.html 
+ saved date: Thu Dec 17 2026 14:02:07 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Data Objects</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}li{padding-bottom:10px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/objectclasses/dataobjects.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/objectclasses/index.html> Objectclasses </a> &nbsp; &gt; &nbsp; Data Objects</p>
+<a name=dataobjects>
+<h2>Data Objects</h2>
+<p>When you get fairly deep into the object-oriented mindset, you start to see that everything in Omnis Studio is an <em>object</em>. Objects have <em>attributes</em>, also know as <em>properties</em>, plus <em>methods</em> that do things. Omnis Studio classes have built in properties and methods which you can view in the <span class=nav>F6 Property Manager</span> after you select the class in the <span class=nav>F2 Browser</span>.</p>
+<p>Let's say we create an object class called <span class=code>oApplicationProperties</span>.</p>
+<p>Now we decide to add some <em>properities</em> to this object. A public method is added to <span class=code>oApplicationProperties</span> for each property. e.g. <p class=code>$:AppName, $:DeveloperName, $:VersionNum/code&gt;)<br>
+<br>
+The code behind each of these <em>property</em> methods ends with <code>Quit method RetValue</code></p><code>
+.<p></p>
+<p>You can make a property <em>assignable</em>, by creating a <span class=code>$assign</span> method for the property.</p>
+<p>e.g. <span class=code>$:AppName.$assign(pAppName)</span></p>
+<p>The public method name actually includes the <span class=code>.$assign</span> suffix in the method name!</p>
+<p>You can now instantiate <span class=code>oApplicationProperties</span> using an instance variable in a window class, and then use the instance variable name followed by the public method name as the <span class=code>$dataname</span> for the entry fields in the window class.</p>
+<p>e.g. Instead of <span class=code>iList.ColName</span>, you would use <span class=code>ioProperties.$:AppName</span></p>
+<p>If there is a <span class=code>.$assign</span> suffixed method available for a property, Omnis Studio will automatically call the <span class=code>$assign</span> method in the data object just prior to the <span class=code>evAfter</span> event for the entry field.</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> window to open a Data Object demo window.
+</code></a><code><a name=dataobjectadvantages>
+<h3>Data Object Advantages</h3>
+<p>There are several advantages for using data objects:</p>
+<ol>
+ <li>You can use data objects to create a <em>layer</em> between your interface classes (window and report classes) and your persistence classes (table classes/database). This layer can give you finer control and data validation between these classes and the flexibility to use different field names.</li>
+ <li>You can encapsulate all the functionality of a complex set of data into a single object with a clearly defined public interface.</li>
+ <li>The <span class=code>$assign</span> suffixed method is called before <span class=code>evAfter</span> allowing you to execute code prior to the evAfter event. There may be situations where this would be useful.</li>
+</ol>
+</a><a name=dataobjectproblems>
+<h3>Data Object Problems</h3>
+<p>There are some drawbacks to using data objects.</p>
+<ol>
+ <li>A list property cannot be directly used in a window object <span class=code>$dataname</span>.<br>
+<br>
+If I have a data object property which is a list, you can't put that property name directly into a window list object. The work around is to create a list variable in the window class and <span class=code>Calculate iListVar as ioDataObject.$:TheList</span></li>
+ <li>Data objects can not be used in web client remote forms. To the best of my knowledge remote forms will only support row and list variables.</li>
+ <li>Creating the data objects can be time consuming. You have to create a public method for each property, and a <span class=code>.$assign</span> suffix method for each assignable property.</li>
+</ol>
+</a><a name=dataobjectivars>
+<h3>Data Object ivars</h3>
+<p>You can directly access the ivars in your data object. This is demonstrated in the demo included in StudioTips with the tip.</p>
+<p>Instead of setting the <span class=code>$dataname</span> property of a field to <span class=code>ioDataObject.$PropertyMethodName</span>, you set it to <span class=code>ioDataObject.iVarName</span>.</p>
+<p>The advantages of doing this are:</p>
+<ol>
+ <li>You don't need to create a property method and <span class=code>$assign</span> method for each property.</li>
+ <li>You can display list and row variables directly in list field objects.</li>
+</ol>
+<p>The disadvantages of doing this are:</p>
+<ol>
+ <li>You can't intercept getting and setting the data object's properties.</li>
+ <li>Changing the name of an ivar in your data object will break any GUI objects that were using the ivar name.</li>
+</ol>Object-oriented purists would argue against directly accessing a data object's variables... and they do so for valid reasons, if you only access and manipulate an object's properties through its interface (public methods) your code will be stronger.
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></code></div><code><a name=dataobjectivars>
+</a></code>

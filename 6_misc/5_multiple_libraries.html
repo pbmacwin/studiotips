@@ -1,0 +1,74 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en style><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/misc/multiplelibraries.html 
+ saved date: Thu Dec 17 2026 13:59:01 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Multiple Libraries</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}kbd{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt;text-decoration:underline;color:black}li{padding-bottom:10px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.file{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:blue}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/misc/multiplelibraries.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/misc/index.html> Misc </a> &nbsp; &gt; &nbsp; Multiple Libraries</p>
+<a name=multiplelibraries>
+<h2>Multiple Libraries</h2>
+<p>I recommend that you build your application using multiple libraries. It makes your code a lot easier to view because the code is broken into logical groups (libraries). Instead of looking at a list of all the schemas, or all the file classes, or all the window classes, or all the report classes, in your entire application, using multiple libraries you just view the classes in, for example, the Accounts Payable library.</p>
+<p>There are just a few things to get used to/do differently with multiple libraries, but once you get those things set up, it's very easy to work with.</p>
+<p>You need a <em>main</em> library which the users double-click on to open your application. In the <span class=code>$construct</span> of the <span class=code>Startup_Task</span> of the main library, you call a method ie. <span class=code>openLibraries</span>, which the automatically opens your sub-libraries.</p>
+<p>See the topic <span class=nav>Directory Structure</span> for a recommended way of organizing your sub-libaries in subfolders.</p>
+<p>In my app, the main library only contains <em>generic</em> code. Superclass tables, superclass windows, superclass objects are all stored in the main library. That way if there is a problem with a superclass, I go straight to the main library and can always find it there. Commonly used menus, toolbars, and objects are also stored in the main library.</p>
+<p>There's a couple things you have to watch with multiple libraries.</p>
+<ol>
+ <li>Set the <span class=code>$defaultname</span> property of <strong>every</strong> library. If the <span class=code>$defaultname</span> is not set, the library name will change if you or the user changes the file name. Changing the library name will break multi-library dependent code.</li>
+ <li>If you create a subclass in one library and then drag the class to another library, you must prefix the <span class=code>$superclass</span> property of the class with the name of the library which contains the superclass. A better way to handle superclasses is to set the <span class=code>$issupercomponent</span> property to <span class=code>kTrue</span> and create the subclass through the <span class=nav>Class Wizard</span>. See the <span class=nav>Super Components</span> topic for more information.</li>
+ <li>Set the $designtaskname property in all your windows, reports, objects to the main library startup task. In my application, the main library default name is 'CSP', so all my Window, Report, Table, Schema, object classes have the $designtaskname property set to "CSP.Startup_Task".</li>
+ <li>If you need to access a window, report, or object class in a different library, the <span class=code>$external</span> property of the class must be set to <span class=code>kTrue</span>, otherwise it won't be visible in design mode and won't be accessible in runtime mode. Omnis Studio defaults new classes to <span class=code>$external=kTrue</span>. You can set <span class=code>$external</span> to <span class=code>kFalse</span> if you don't want the class to be visible or accessible from outside of the library.</li>
+ <li>Be aware of the current task instance (<span class=code>$ctask</span>). Unless you need multiple tasks, just run your application under the main library's <span class=code>Startup_Task</span> task instance... the one that automatically opens when the main library is opened. </li>
+ <li>When you open sub-libraries from your main library check the <span class=code>Do not close others</span> and <span class=code>Do not open startup task</span> options. This will prevent the sub-libraries from having their own tasks. You can even go so far as to delete the <span class=code>Startup_Task</span> class from your sub-libraries. To make my life easier for the developer I put a modified copy of the main library <span class=code>Startup_Task</span> in each sub-library so that the main library <span class=code>Startup_Task</span> task variables are <em>visible</em> to all the classes in each sub-library in design mode. In the sub-libraries I delete all of the <span class=code>Startup_Task</span> methods and then add a $construct method with a single line of code which immediately closes the task instance. <span class=code>Do $cinst.$close()</span></li>
+</ol>
+<p>Think of the task instance as a <em>container of instances</em>. When you open your main library it automatically opens up a task instance. When you install a menu from the task instance, the menu instance is <em>contained</em> in the task instance. When you use that menu to open a window (in the same library, or another library), that window instance is now also <em>contained</em> in the task instance. Being part of the task instance gives anything within the task access to the task variables. They are said to be in <em>scope</em> of the task.</p>
+<p>If you are working in development mode on a window in a sub library and you <kbd>Ctrl/Cmnd+T</kbd> to open the window instance, you will find if you step through code that is run by the window, the task variables in the main library's startup task instance are <em>out of scope</em>. You can't access them. That is because the window instance was not opened by something which was contained in to the main library startup task instance. When you did a Ctrl/Cmnd+T to open the window instance the window instance was probably opened in the default task. Runtime users don't get the chance to do this, it's more when you are developing that you run into this.</p>
+Multi-libraries, I strongly recommend them! There's lots of advantages, very few disadvantages. Easy to do. See the sample code and demo in this section for <span class=nav>Open Sub-Libraries</span>.
+</a><a name=directorystructure>
+<h3>Directory Structure</h3>
+<p>There are many ways to set up your directory structure for multiple libraries.</p>
+<p>Here is a sample multi-library file structure which I use for my applications.</p>
+<p>(<span class=code>&gt;</span> character is used for indenting)</p>
+<p class=file><br>
+MyApp (folder)<br>
+<br>
+&gt; open_MyApp.lbs<br>
+<br>
+&gt; libraries (folder)<br>
+<br>
+&gt; &gt; MainLibrary.lbs<br>
+<br>
+&gt; &gt; modules (folder)<br>
+<br>
+&gt; &gt; &gt; SubLibrary1.lbs<br>
+&gt; &gt; &gt; SubLibrary2.lbs<br>
+</p>
+<p>The user double-clicks <span class=file>open_MyApp.lbs</span>, its <span class=code>Startup_Task $construct</span> method looks for a <span class=file>libraries</span> folder within the same parent folder and then opens any libraries <em>directly</em> contained in the <span class=file>libraries</span> folder. In this case, there is only one library, <span class=file>MainLibrary.lbs</span>. The <span class=code>Startup_Task</span> of <span class=code>MainLibrary</span> looks for a <span class=file>modules</span> folder within the same parent folder and then opens any libraries directly contained in the <span class=file>modules</span> folder.</p>
+<p>You could have other folders within the <span class=file>libraries</span> folder that contain special utilities or demo libraries.</p>
+<p>When the main library is closed, the <span class=code>$destruct</span> method of its <span class=code>Startup_Task</span> closes any libraries who's <span class=code>$pathname</span> is within the main library's parent folder.</p>
+<p>In the <span class=file>studiotips/demos</span> folder there is a <span class=file>multi_library</span> folder which gives you an idea of how you can set it up. Double-clicking on <span class=file>open_MyApp.lbs</span> opens <span class=file>/libraries/MainLib.lbs</span> which then opens a main window. The main window has an <span class=nav>Open Sub-Libraries</span> button which opens the modules and a window in each of the modules.</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> window to open the multi-library demo. Feel free to experiment with the multi-library demo.
+</a><a name=opensublibraries>
+<h3>Open Sub-Libraries</h3>
+<p>This method is in the main library and is used to open all the sub-libraries. The sub-libraries are located in the <span class=file>modules</span> folder which is located within the same parent folder as the main library.</p>
+Click the <span class=nav>Run Demo</span> method in the <span class=nav>StudioTips Browser</span> window and then look at the <span class=code>oOpenLibraries</span> object class in the <span class=code>MainLib</span>.
+</a><a name=autoupdater>
+<h3>AutoUpdater</h3>
+<p>Tired of manually uploading new versions of your software to the server, telling users to download the updates, and then having users mess up on the relatively simply job of dragging the updated version from the server to their computer?</p>
+<p>Here's a strategy that I use with my multi-library applications, that has relieved me of all of the above.</p>
+<p>Rather than having the users directly open the main library of your application have them double-click on an <span class=nav>AutoUpdater</span> library. Place your application's libraries in a <span class=file>libraries</span> subfolder. See the <span class=nav>Directory Structure</span> topic for a suggested folder structure.</p>
+<p>When the user opens the <span class=nav>AutoUpdater</span> library on their local computer, it first checks a <em>files server</em> for any newer version libraries, downloads them to the local computer, and then proceeds with opening the main library. The main library's <span class=code>Startup_Task</span> then automatically opens all the sub-libraries on the user's local computer.</p>
+<p>I developed a utility called <span class=nav>AutoUpdater</span> which does all of the above plus the following extra features:</p>
+<ol>
+ <li>Each time <span class=nav>AutoUpdater</span> is opened it compares the subfolder structure and files specified on the files server to its own subfolder structure and files and automatically creates any new subfolders and downloads any new files. Initially all you need on the user's computer is the <span class=file>AutoUpdater.lbs</span> file in an empty folder. The first time <span class=nav>AutoUpdater</span> is opened it will automatically download all the subfolders and files from the files server.</li>
+ <li>Allows the developer to easily upload newer version libraries to the files server as stable or beta release libraries.</li>
+ <li>Allows the runtime user to switch from stable to beta release versions of the libraries.</li>
+ <li>Support using FTP or a database as the files server.</li>
+ <li>Users can be given a <span class=nav>Check for Updates...</span> menu option.</li>
+</ol>For more information visit </a><a href=http://www.studiotips.net/docs/autoupdater/autoupdater.html>http://www.studiotips.net/docs/autoupdater/autoupdater.html</a>
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></div>

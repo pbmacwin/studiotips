@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Object Classes (All Contents) — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="0_object_classes_all_contents.html" aria-current="page">Object Classes (All Contents)</a></li><li><a href="1_object_classes.html">Object Classes</a></li><li><a href="2_custom_constants.html">Custom Constants</a></li><li><a href="3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Object Classes</span><span aria-hidden="true">/</span><span aria-current="page">Object Classes (All Contents)</span></nav>
+    <p class="original-link"><a href="../../8_object_classes/0_object_classes_all_contents.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_object_classes_all_contents.html"> Objectclasses </a>   &gt;   Object Classes (All Contents)</p>
+
+<h2 id="objectclasses" name="objectclasses">Object Classes</h2>
+<p>When I started learning Omnis Studio, I disliked object classes and couldn't see how they were supposed to be better than code classes. Code classes seemed so much easier to create, call, and use. After a year of working without object classes I attended my first Omnis conference and was <em>enlightened</em> by Geir Fjaerli on the beauty of object classes. His words <em>"Anything you can do with a code class, you can do better with an object class"</em> has proved true many times over.</p>
+Now object classes are my favorite!
+
+<h3 id="objectclassvscodeclass" name="objectclassvscodeclass">Object Class vs. Code Class</h3>
+<p>There are several advantages that object classes have over code classes.</p>
+<ol>
+ <li>Object classes can have their own instance variables. This means you can send a bunch of data to an object class at different times, then later tell the object class to process the data. (Just be sure to hold the object class instance open). This gives you the flexibility of breaking a large process into logical steps, rather than having to prepare everything before hand and then sending a whole slug of parameters to a specific method. Also since the object class can store its own instance variable, onces you've told the object something (like a window instance reference) you don't have to keep sending the parameter to the same object class instance.</li>
+ <li>Object classes can extend task instances. If you try to create a table class instance inside a code class method, you will discover that inside the table class the task variables have vanished out of scope.</li>
+ <li>Object classes can have private methods. If you create a code class to handle a complex task and break the code into lots of subroutines you end up with a lot of <em>visible</em> methods when you want to use the code class. It is confusing trying to find the method you are supposed to call vs. the ones that you shouldn't call. If there is more than one developer working on the project, it is really hard to decide. With object classes you can hide all the subroutines by not prefixing them with <code>$</code>. The methods which are to be called from outside are prefixed with <code>$</code> and will show up in the <strong>Interface manager</strong>. The result is a class that has a very clear <em>public interface</em>, and is able to <em>hide</em> its subroutines from the public.<br>
+<br>
+Object-oriented code is like a road map. A road map is useful not only for what is shows, but just as much for the detail it <strong>doesn't</strong> show. Imagine trying to use a road map that not only gave you the roads, but also listed the topographic, demographic, and annual precipitation information ... not a very useful road map. The same goes for object-oriented programming ... you just want to show the information that is needed for using the object, not everything subroutine inside of the object.</li>
+</ol>Object classes, they're <strong>G-R-E-A-T </strong>! ! !
+
+<h3 id="objectclassinterface" name="objectclassinterface">Object Class Interface</h3>
+<p>Omnis has done a fantastic job on the developer interface for object classes.</p>
+<p>When you need to use an object class.</p>
+<ol>
+ <li>Create a variable of the scope you need.<br>
+<br>
+<li. set="" the="" variable="" type="" to="" <span="" class="code">Object or <code>Object reference</code>.</li.></li>
+ <li>Set the variable subtype to the object class you wish to use. </li>
+ <li>Right-click on the variable and select <strong>Interface manager</strong> from the context menu. </li>
+ <li>Shazam! Omnis Studio opens the <strong>Interface Manager</strong> window which lists all the methods in the object class along with the parameters. </li>
+ <li>Type a <code>Do</code> statement in your code.</li>
+ <li>Drag and drop a method from the <code>Interface manager</code> ... Omnis Studio puts all the parameters in brackets for you!</li>
+</ol>
+<p>If you use good consistent naming conventions for your parameters, it will be very obvious to you (and others) what each parameter means. (See <strong>StudioTips - Naming Conventions</strong>)</p>
+You can use the <strong>Interface Manager</strong> to drag and drop methods from other types of classes, but you can't create a variable and right click on it, the way you can with object classes. (You can for table classes as of Omnis Studio v4.2)
+
+<h3 id="objectvsobjectreferenceva" name="objectvsobjectreferenceva">Object vs. Object Reference Variable Type</h3>
+<p>Omnis Studio v4.1 introduced the <em>Object reference</em> variable type. This gives you two options for the variable <strong>Type</strong>: <strong>Object</strong> or <strong>Object reference</strong>.</p>
+<p>When you use <strong>Object</strong> as the variable <strong>Type</strong>, Omnis Studio automatically creates an instance of the object class the first time you send a message to the object. The object instance is bound to the variable and is automatically closed when the variable is closed. If a local variable was used for the object instance, the object instance closes when the method is finished. The trouble with <strong>Object</strong> type instances is that it is very difficult to pass and store references to them in other instances. What often happens is that you end up with a <strong>new</strong> instance, rather then a reference to the original instance. To solve this problem Omnis Studio introduce the <strong>Object reference</strong> variable type.</p>
+<p>When you use <strong>Object Reference</strong> as the variable <strong>Type</strong>, you must use <code>$newref</code> to create an instance of the object class.</p>
+<p><code>Do $clib.$objects.ObjectClassName.$newref() Returns oObjRef</code></p>
+<p><code>oObjRef</code> is a pointer to the object instance. The instance is given a life of its own in memory. You can now pass around and make as many copies of <code>oObjRef</code> as you like. Everything points to the original instance of <code>ObjectClassName</code>. Even though <code>oObjRef</code> might be a local variable, the object instance will continue to live on after the method execution is finished. The object instance lives as long as the task which contains it is open. This makes it possible (and easy) to have several windows point to the data in a single object instance. Changing the data in the object instance will be reflected in all the windows which point to that instance. There is a downside to Object reference object instances... you are responsible to delete the object instance if and when you are done with it. You use the <code>$deleteref</code> method to close the instance.</p>
+<p><code>Do oObjRef.$deleteref()</code></p>
+<p>If you forget to delete the object instances that you no longer need, and keep opening new ones, significant memory and resource leaks will occur.</p>
+<p>You can get a list of all <strong>Object reference</strong> instances using <code>$listrefs</code>.</p>
+<p><code>Do $listrefs() Returns List</code></p>
+<p>You can also check if an <strong>Object reference</strong> is valid using <code>$validref</code>.</p>
+<p><code>If oObjRef.$validref()</code></p>
+<p>You can copy a <strong>Object Reference</strong> object instance using <code>$copyref</code></p>
+<p><code>Calculate oObjRef2 as oObjRef.$copyref()</code></p>
+David Swain has written some excellent Omnis Technical Newsletters on Object Classes and Object vs. Object Reference variable types. <a href="http://www.omnis.net/technews/">www.omnis.net/technews/</a>
+
+<h3 id="objectclassesonthefly" name="objectclassesonthefly">Object Classes on-the-fly</h3>
+<p>You can call an object class method in a single line, without creating an object type variable.</p>
+<p>The syntax for doing this is as follows:</p>
+<p><code>Do $libs.LibName.$objects.ClassName.$new().$MethodName(Parameters) Returns Value</code></p>
+<p>This single line of code will instantiate the object, call the method, return the value, and then close the object instance. Omnis Studio evaluates the first part up to (), then calls the method in the object, sending along the parameters if any.</p>
+<p><code>Do</code> and <code>Calculate</code> are equivalent, so the following line of code, though different in format is exactly the same as the previous "Do" statement.</p>
+<p>Calculate <code>Value</code> as <code>Do $libs.LibName.$objects.ClassName.$new().$MethodName(Parameters)</code></p>
+<p>If you have an object type variable which has the subtype empty (not pointed to an object) you can set the<br>
+subtype using the following syntax:</p>
+<p><code>Do $libs.LibName.$objects.ClassName.$new() Returns oObjectVariable</code></p>
+<p>Once you've set the object type variable's subtype you can use the variable the way you normally would.</p>
+<p><code>Do oObjectVariable.$MethodName(Parameters) Returns Value</code></p>
+You don't have to use objects on-the-fly. I use them in situations where the default object class might be substituted with a different object class. For example I may switch the object class I'm using inside a table class depending on the data base the application is currently connected to, or in a multi-library application I might look for an object class in the <code>$clib</code> and point to it instead of the default object class in a base classes library.
+
+<h3 id="sharinganobjectinstance" name="sharinganobjectinstance">Sharing an Object Instance</h3>
+<p>If you want to share an object instance with another class instance of any type, use the <strong>Object Reference</strong> variable <strong>Type</strong> and instantiate the object instance using <code>$newref</code>.</p>
+<p>See the topic <strong>Object vs. Object Reference Variable Type</strong></p>
+Instead of setting item references to the object instance, you can receive and copy the Object Reference. All the copies of the <strong>Object Reference</strong> point to the <strong>same</strong> object instance.
+
+<h2 id="customconstants" name="customconstants">Custom Constants</h2>
+<p>There are many differing opinions on the best place to store your own <em>global</em> variables. I have tried a few different things. I don't have the perfect solution, but I'm pretty happy with it.</p>
+<p>I regard constants as <em>memory-only</em> type data which gets set up on opening the library, or at the moment a method requests the value of the constant. Therefore, I don't want to store my constants in the 'data file'.</p>
+<p>When I first started using Omnis Studio, I put my <em>constants</em> in the <code>Startup_Task</code> task variables. This worked until my task variables pane started to get cluttered with all kinds of constants, many of which I only needed occassionally.</p>
+<p>I tried using a <strong>File Class</strong> as a memory only file mode. Using a file class works pretty nice with the <strong>F9 Catalog</strong>. You can view, and drag and drop the constants directly into your code. However, I use multiple libraries for my application and any constants in my sub-libraries would get scary to read when I closed the other library which had the memory-only file format. They change to the file format mapping number right before your eyes making the code a bit hard to read.</p>
+<p>I tried moving my constants from the <code>Startup_Task</code> <em>task</em> variables to the <code>Startup_Task</code> <em>instance</em> variables. This worked good for decluttering my task variables pane, but I could no longer view the constant variable names from other classes in my application. A spelling error meant the code would not work, and if I forgot the exact spelling, I'd have to go to the <code>Startup_Task</code>, look inside, click the instance variables pane, then go back to my code. Not very convenient.</p>
+<p>The solution I finally settled on was to create an <code>oConstants</code> object class which gets instantiated by the <code>Startup_Task</code> task variable <code>cn</code>.</p>
+<p>I then add a property method for each constant value which I need for my application.</p>
+<ul>
+ <li><code>$:AppName</code> returns the name of the application.</li>
+ <li><code>$:DeveloperName</code> returns the name of the developer.</li>
+ <li><code>$:CompanyName</code> returns the name of the main company.</li>
+ <li><code>$:CompanyLogo</code> returns the company logo.</li>
+</ul>
+<p>Each of these property methods returns the specified constants value.</p>
+<p>If I want to be able to set any of the properties I add a <code>$:AppName.$assign(pValue)</code> setter method.</p>
+<p>I then add an object type task variable, <code>cn</code>, to the <code>Startup_Task</code> and point it to <code>oConstants</code>.</p>
+<p>Now in the method editor from any one of my classes I can easily access any of my custom constants. The Omnis Studio notation helper assists me as I type the code.</p>
+<p><code>Calculate AppName as cn.$:AppName</code></p>
+<p>or</p>
+<p><code>Calculate Mssg as con("Please contact the developer, ",cn.$:DeveloperName,".")</code></p>
+Click the <strong>View oConstants</strong> button in the <strong>StudioTips Browser</strong> window to view a sample <code>oConstants</code> object class.
+
+<h3 id="constantsobjectclass" name="constantsobjectclass">Constants Object Class</h3>
+<p>Setting up an <code>oConstants</code> object class for your application's custom constants if easy to do.</p>
+<ol>
+ <li>Create and object class and name it <code>oConstants</code></li>
+ <li>Add a property method for each custom constant you wish to make available to your application. For example:</li><ul>
+ <li><code>$:AppName</code> returns the name of the application.</li>
+ <li><code>$:DeveloperName</code> returns the name of the developer.</li>
+ <li><code>$:CompanyName</code> returns the name of the main company.</li>
+ <li><code>$:CompanyLogo</code> returns the company logo.</li>
+</ul><br>
+<br>
+Each of these property methods returns the value you specify.<br>
+<br>
+<pre class="code-block"><code>; $:AppName (method)
+
+
+
+; Hard coded application name.
+
+Quit method 'StudioTips'</code></pre>
+ <li>If you want to be able to assign any of these value during startup, you add the appropriate <code>.$assign</code> suffixed method and use an instance variable for holding the value. e.g. <code>$:AppName.$assign(pValue)</code><br>
+<br>
+<pre class="code-block"><code>; $:AppName.$assign (method)
+
+
+
+; Copy the value to an ivar.
+
+Calculate iAppName as pValue
+
+Quit method kTrue
+
+
+
+; $:AppName (modified method)
+
+
+
+; Return the ivar value.
+
+Quit method iAppName</code></pre>
+</li>
+ <li>Add an <strong>Object</strong> type task variable, <code>cn</code>, to your <code>Startup_Task</code>, and point the variable to your <code>oConstants</code> object class.</li>
+</ol>
+<p>Now in the method editor from any one of your classes you can easily access any of your custom constants. The Omnis Studio notation helper assists as you type the code. You can use your custom constants for in-line calculations.</p>
+<pre class="code-block"><code>Calculate Mssg as con("The application ",cn.$:AppName," has been updated.")</code></pre>
+Click the <strong>View oConstants</strong> button in the <strong>StudioTips Browser</strong> window to view a sample <code>oConstants</code> object class.
+
+<h3 id="storingconstants" name="storingconstants">Storing Constants</h3>
+<p>There are a number of techniques you can use to save and restore your custom constants. I like to use a row variable for all of the custom constants and then save the row in the database. That way, if I add a new custom constant I don't have to modify the table in the database.</p>
+<p>Here's the steps for implementing the technique which I use:</p>
+<ol>
+ <li>Create a schema class and name it <code>sConstants_listdef</code>.</li>
+ <li>Leave the <code>$servertablename</code> property empty.</li>
+ <li>Add a column to the schema class for each custom constant which you need. e.g. <code>AppName</code>, <code>DeveloperName</code>, etc.</li>
+ <li>Add an <code>$initialize</code> method to <code>oConstants</code> with the following code.<br>
+<br>
+<pre class="code-block"><code>; $initialize (method)
+
+
+
+; Define the constants row variable used in this object.
+
+Do iRow.$definefromsqlclass('sConstants_listdef')
+
+If iRow.$colcount=0
+
+   
+
+   ; Log an error.
+
+   ; Enter code here to suit how you are handling errors.
+
+   Calculate FlagOK as kFalse
+
+Else
+
+   
+
+   ; Load the constants row from the database or some other source.
+
+   ; Enter code here to load iRow from where ever the data is stored.
+
+   Calculate FlagOK as kTrue
+
+End If
+
+
+
+Quit method FlagOK</code></pre>
+</li>
+</ol>Click the <strong>View sConstants_listdef</strong> button in the <strong>StudioTips Browser</strong> window to view a sample <code>sConstants_listdef</code> object class.
+
+<h3 id="autoaddconstantspropertym" name="autoaddconstantspropertym">Auto-Add Constants Property Methods</h3>
+<p>You can automatically add property methods to your <code>oConstants</code> object using notation.</p>
+<p>The technique I use is to loop through the columns of the row variable defined by <code>sConstants_listdef</code> in the <code>$initialize</code> method lof <code>oConstants</code> and check for the appropriate getter property methods in the <code>oConstants</code> object class. If a getter method is missing, I add the getter and setter methods using notation.</p>
+<pre class="code-block"><code>; $init_syncPropertyMethods (method called by $initialize)
+
+
+
+; Preset the flag to true.
+
+Calculate FlagOK as kTrue
+
+
+
+Set reference rClass to $cinst().$class
+
+
+
+; Loop through the iRow columns and check for a setter property method for each column.
+
+Do iRow.$cols.$first Returns rCol
+
+While rCol
+
+   
+
+   ; Does a getter method exist.
+
+   Calculate MethodName as con('$:',rCol().$name)
+
+   If not($cinst.[MethodName].$cando)
+
+      
+
+      ; The method does not exist. Add it.
+
+      Do rClass.$methods.$add(MethodName) Returns rMethod
+
+      If rMethod
+
+         
+
+         ; Set the method text.
+
+         Calculate Text as con("Quit method iRow.",rCol().$name)
+
+         Do rMethod.$methodtext.$assign(Text)
+
+         
+
+         ; Does a setter method exist.
+
+         Calculate MethodName as con('$:',rCol().$name,'.$assign')
+
+         If not($cinst.[MethodName].$cando)
+
+            
+
+            ; The method does not exist. Add it.
+
+            Do rClass.$methods.$add(MethodName) Returns rMethod
+
+            If rMethod
+
+               
+
+               ; Add a field reference parameter. (Last parameter 'bIsParameter')
+
+               Do rMethod.$lvardefs.$add('pfValue',kFieldreference,,,kTrue) Returns rVar
+
+               If rVar
+
+                  
+
+                  ; Set the method text.
+
+                  Calculate Text as con("Calculate iRow.",rCol().$name," as pfValue")
+
+                  Calculate Text as con(Text,kCr,"Quit method kTrue")
+
+                  Do rMethod.$methodtext.$assign(Text)
+
+                  
+
+               End If
+
+            End If
+
+         End If
+
+      End If
+
+   End If
+
+   
+
+   ; Next column
+
+   Do iRow.$cols.$next(rCol) Returns rCol
+
+   
+
+End While
+
+
+
+Quit method FlagOK</code></pre>
+With this code in place, you simply add a new column to the <code>sConstants_listdef</code> schema class, and the next time you initialize the <code>oConstants</code> object, the getter and setter methods are added for you.
+
+<h2 id="dataobjects" name="dataobjects">Data Objects</h2>
+<p>When you get fairly deep into the object-oriented mindset, you start to see that everything in Omnis Studio is an <em>object</em>. Objects have <em>attributes</em>, also know as <em>properties</em>, plus <em>methods</em> that do things. Omnis Studio classes have built in properties and methods which you can view in the <strong>F6 Property Manager</strong> after you select the class in the <strong>F2 Browser</strong>.</p>
+<p>Let's say we create an object class called <code>oApplicationProperties</code>.</p>
+<p>Now we decide to add some <em>properities</em> to this object. A public method is added to <code>oApplicationProperties</code> for each property. e.g. </p><pre class="code-block"><code>$:AppName, $:DeveloperName, $:VersionNum/code&gt;)
+
+
+
+The code behind each of these property methods ends with Quit method RetValue</code></pre><code>
+.<p></p>
+<p>You can make a property <em>assignable</em>, by creating a <code>$assign</code> method for the property.</p>
+<p>e.g. <code>$:AppName.$assign(pAppName)</code></p>
+<p>The public method name actually includes the <code>.$assign</code> suffix in the method name!</p>
+<p>You can now instantiate <code>oApplicationProperties</code> using an instance variable in a window class, and then use the instance variable name followed by the public method name as the <code>$dataname</code> for the entry fields in the window class.</p>
+<p>e.g. Instead of <code>iList.ColName</code>, you would use <code>ioProperties.$:AppName</code></p>
+<p>If there is a <code>.$assign</code> suffixed method available for a property, Omnis Studio will automatically call the <code>$assign</code> method in the data object just prior to the <code>evAfter</code> event for the entry field.</p>
+Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> window to open a Data Object demo window.
+</code><code>
+<h3 id="dataobjectadvantages" name="dataobjectadvantages">Data Object Advantages</h3>
+<p>There are several advantages for using data objects:</p>
+<ol>
+ <li>You can use data objects to create a <em>layer</em> between your interface classes (window and report classes) and your persistence classes (table classes/database). This layer can give you finer control and data validation between these classes and the flexibility to use different field names.</li>
+ <li>You can encapsulate all the functionality of a complex set of data into a single object with a clearly defined public interface.</li>
+ <li>The <code>$assign</code> suffixed method is called before <code>evAfter</code> allowing you to execute code prior to the evAfter event. There may be situations where this would be useful.</li>
+</ol>
+
+<h3 id="dataobjectproblems" name="dataobjectproblems">Data Object Problems</h3>
+<p>There are some drawbacks to using data objects.</p>
+<ol>
+ <li>A list property cannot be directly used in a window object <code>$dataname</code>.<br>
+<br>
+If I have a data object property which is a list, you can't put that property name directly into a window list object. The work around is to create a list variable in the window class and <code>Calculate iListVar as ioDataObject.$:TheList</code></li>
+ <li>Data objects can not be used in web client remote forms. To the best of my knowledge remote forms will only support row and list variables.</li>
+ <li>Creating the data objects can be time consuming. You have to create a public method for each property, and a <code>.$assign</code> suffix method for each assignable property.</li>
+</ol>
+
+<h3 id="dataobjectivars" name="dataobjectivars">Data Object ivars</h3>
+<p>You can directly access the ivars in your data object. This is demonstrated in the demo included in StudioTips with the tip.</p>
+<p>Instead of setting the <code>$dataname</code> property of a field to <code>ioDataObject.$PropertyMethodName</code>, you set it to <code>ioDataObject.iVarName</code>.</p>
+<p>The advantages of doing this are:</p>
+<ol>
+ <li>You don't need to create a property method and <code>$assign</code> method for each property.</li>
+ <li>You can display list and row variables directly in list field objects.</li>
+</ol>
+<p>The disadvantages of doing this are:</p>
+<ol>
+ <li>You can't intercept getting and setting the data object's properties.</li>
+ <li>Changing the name of an ivar in your data object will break any GUI objects that were using the ivar name.</li>
+</ol>Object-oriented purists would argue against directly accessing a data object's variables... and they do so for valid reasons, if you only access and manipulate an object's properties through its interface (public methods) your code will be stronger.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></code></div><code>
+</code></article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="../7_notation/3_notation_references.html"><span>Previous</span><strong>Notation References</strong></a><a class="pager-next" href="1_object_classes.html"><span>Next</span><strong>Object Classes</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#objectclasses">Object Classes</a></li><li class="outline-level-3"><a href="#objectclassvscodeclass">Object Class vs. Code Class</a></li><li class="outline-level-3"><a href="#objectclassinterface">Object Class Interface</a></li><li class="outline-level-3"><a href="#objectvsobjectreferenceva">Object vs. Object Reference Variable Type</a></li><li class="outline-level-3"><a href="#objectclassesonthefly">Object Classes on-the-fly</a></li><li class="outline-level-3"><a href="#sharinganobjectinstance">Sharing an Object Instance</a></li><li class="outline-level-2"><a href="#customconstants">Custom Constants</a></li><li class="outline-level-3"><a href="#constantsobjectclass">Constants Object Class</a></li><li class="outline-level-3"><a href="#storingconstants">Storing Constants</a></li><li class="outline-level-3"><a href="#autoaddconstantspropertym">Auto-Add Constants Property Methods</a></li><li class="outline-level-2"><a href="#dataobjects">Data Objects</a></li><li class="outline-level-3"><a href="#dataobjectadvantages">Data Object Advantages</a></li><li class="outline-level-3"><a href="#dataobjectproblems">Data Object Problems</a></li><li class="outline-level-3"><a href="#dataobjectivars">Data Object ivars</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

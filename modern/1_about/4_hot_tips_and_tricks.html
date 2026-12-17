@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Hot Tips and Tricks — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="0_about_all_contents.html">About (All Contents)</a></li><li><a href="1_about_studio_tips.html">About StudioTips</a></li><li><a href="2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="4_hot_tips_and_tricks.html" aria-current="page">Hot Tips and Tricks</a></li><li><a href="5_books.html">Books</a></li><li><a href="6_omnis_organization.html">Omnis Organizations</a></li><li><a href="7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="../5_lists/0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="../5_lists/1_lists.html">Lists</a></li><li><a href="../5_lists/2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="../5_lists/3_lists_notation.html">Lists Notation</a></li><li><a href="../5_lists/4_lists_sendall.html">Lists Sendall</a></li><li><a href="../5_lists/5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>About</span><span aria-hidden="true">/</span><span aria-current="page">Hot Tips and Tricks</span></nav>
+    <p class="original-link"><a href="../../1_about/4_hot_tips_and_tricks.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_about_all_contents.html"> About </a>   &gt;   Hot Tips and Tricks</p>
+<span name="hottipsandtricks" id="hottipsandtricks"></span>
+<h2 id="hot-tips-and-tricks">Hot Tips and Tricks</h2>
+This section lists my favorite tips and tricks. The tips and tricks are in alphabetic order (Not rated from best to least.)
+<span name="breakintookmessage" id="breakintookmessage"></span>
+<h3 id="break-into-ok-message">Break into OK Message</h3>
+<p>You can break into the method editor and continue stepping through the code from any <code>OK, Yes/No, No/Yes, Prompt for Input</code> dialog window.</p>
+<p>When the prompt dialog window is open, depending on your platform press the following key(s):</p>
+<ul>
+ <li>Mac platform - <kbd>Cmnd+Opt+Delete</kbd> </li>
+ <li>Windows platform - <kbd>Break</kbd></li>
+</ul><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Use OK messages to assist with debugging by adding OK messages into your code which report the method being executed and the values you want to watch. Run the process you are trying to debug and at any one of the OK messages you can break into the code and continue stepping through the code in the method editor.<br>
+<br>
+I like to include <code>@DEBUG</code> in the title of any debug OK messages so that I can easily search for <code>@DEBUG</code> to find and remove them later on.</p>
+</aside>In the <strong>StudioTips Browser</strong> click the <strong>Run Demo</strong> button and trying breaking into the demo code.
+<span name="changeomniscommand" id="changeomniscommand"></span>
+<h3 id="change-omnis-command">Change Omnis Command</h3>
+<p>You can change some of the Omnis commands without losing the calculations or text which you've entered. You can:</p>
+<ul>
+ <li>Change between <code>If calculation</code> and <code>Else if calculation</code>.</li>
+ <li>Change a prompt message between <code>OK message</code>, <code>Yes/No message</code>, and <code>No/Yes Message</code></li>
+ <li>Change between <code>Calculate</code> and <code>Do</code>.</li>
+</ul>You simply select the line of code in the method editor and then click on the <em>other</em> Omnis command in the commands list. Omnis Studio switches the command while retaining the text you've entered.
+<span name="changevariablescope" id="changevariablescope"></span>
+<h3 id="change-variable-scope">Change Variable Scope</h3>
+<p>You can change the scope of any variable by dragging it from one tab pane to another tab pane of the <strong>Variables</strong> pane in the method editor.</p>
+<p>If you are decreasing the scope from a class or instance variable to a local or parameter variable you might get a message that tells you that the scope can't be changed while the class is open. If this occurs use the <strong>Window</strong> menu to <strong>Close Others</strong>, then try again.</p>
+<p>If you are decreasing the scope of a variable it can't be in more than one method and you must have that one method selected at the time you decrease the scope.</p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>If you are changing the scope of a class variable or instance variable, make sure you don't have any subclasses which are using that variable! The subclass methods will not be aware of the change. The next time you look at the subclass method, those variables will be prefixed with <code>$cinst.</code> and your subclass method code will be broken.</p>
+</aside><p>A situation where this trick comes in useful, is if you have a very long method which you want to break down into several submethods in the same class, or even into a separate object class.</p>
+<ol>
+ <li>Select and copy a block of the long method to the clipboard</li>
+ <li>Create the submethod and paste in the code.</li>
+ <li>Look at the local variables in the variable pane and decide which local variables need to become parameters to be send to the submethod. </li>
+ <li>Add a letter <code>p</code> prefix to the local variable name. (if you follow this naming convention).</li>
+ <li>Drag the local variable to the <strong>Parameter</strong> variables pane.</li>
+ <li>If you following the coding convention of always returning something from a method, a value or a true or false flag, at the end of the method add a <code>Quit method Returns FlagOrValue</code>.</li>
+ <li>Back in the long method, delete the copied code and replace it with:<br>
+<br>
+<code>Do method newMethodName(parameters) Returns RetFlagOrValue</code></li>
+</ol>
+
+<h3 id="chromacoding">ChromaCoding</h3>
+<p>Omnis Studio notation methods displays in <em>plain brown text</em> in the method editor.</p>
+<p>Custom methods display in <em>bold green text</em> in the method editor.</p>
+<p>If you misspell an Omnis Studio notation method it displays in bold green text. Once you pick up on this you can immediately notice if you've correctly or incorrectly typed an Omnis Studio notation method.</p>
+<pre class="code-block"><code>; $doesfileexist is displayed in plain brown text.
+
+Do FileOps.$doesfileexist(Path) Returns bFileExists
+
+
+
+; Misspelled $doesfilexist (missing the double 'ee') is displayed in bold green text.
+
+Do FileOps.$doesfilexist(Path) Returns bFileExists</code></pre>
+<span name="copyfieldproperties" id="copyfieldproperties"></span>
+<h3 id="copy-field-properties">Copy Field Properties</h3>
+<p>I use this trick a lot if I decide to change a <code>kEntry</code> field to a <code>kMaskedEntry</code> field or a <code>kMultiline</code> field.</p>
+<ol>
+ <li>Select the <code>kEntry</code> field.</li>
+ <li>Press <kbd>F6</kbd> to open the <strong>Property Manager</strong>.</li>
+ <li>Right-click in the blank area of the <strong>Property Manager</strong> window below the last property and select <strong>Copy Properties</strong>. This copies the field's properties to the clipboard.</li>
+ <li>Move the <code>kEntry</code> field away from its current location on the window.</li>
+ <li>Drag a <code>kMaskedEntry</code> or <code>kMultiline</code> entry field out of the <strong>Component Store</strong> anywhere onto your window class. The field will be selected.</li>
+ <li>Right-click in the blank area of the <strong>Property Manager</strong> window and select <strong>Paste Properties</strong>. A warning message appear, click <strong>Yes</strong>. All of the applicable properties from the original <code>kEntry</code> field will be copied to the selected field. The field will move to the exact location of the <code>kEntry</code> field before you moved it. (That's why we moved the kEntry field after copying the properties.)</li>
+ <li>If there are any methods behind the <code>kEntry</code> field, you will need to copy and paste those methods to the new field.</li>
+ <li>Delete the <code>kEntry</code> field.</li>
+</ol>
+<span name="currentnotation" id="currentnotation"></span>
+<h3 id="current-notation">Current Notation</h3>
+When and wherever possible and applicable use <code>$clib, $cinst, $class, $cclass. $cobj, $cfield, $cmethod, $crecipient, $ctask, $cwind, $topwind</code> in your notation. Your notation strings will be much shorter and much more flexible. See the <strong>Notation</strong> section under the <strong>StudioTips</strong> group.
+<span name="cyclethroughwindows" id="cyclethroughwindows"></span>
+<h3 id="cycle-through-windows">Cycle Through Windows</h3>
+<p>You can cycle through the open IDE windows using a shortcut key combination.</p>
+<ul>
+ <li>Mac platform - <kbd>Cmnd+`</kbd> (backquote character)</li>
+ <li>Windows platform - Does anyone know the key combination?</li>
+</ul>This is very handy when you have multiple method editor windows open and are comparing or copy and pasting code from one class to another.
+<span name="dragcopyfields" id="dragcopyfields"></span>
+<h3 id="drag-copy-fields">Drag Copy Fields</h3>
+<p>You probably already know about this trick because it is used in lots of drawing program... but in case you don't here it is.</p>
+<p>To copy an existing field in a window.</p>
+<ol>
+ <li>Select the field(s).</li>
+ <li>Hold down the <strong>Ctrl</strong> key (Windows) or the <strong>Opt</strong> key (Mac).</li>
+ <li>Drag the field(s) to a new location on the window. When you release the mouse Omnis Studio <strong>copies</strong> the dragged field(s) to the new location.</li>
+</ol>
+<span name="editcodeastext" id="editcodeastext"></span>
+<h3 id="edit-code-as-text">Edit Code as Text</h3>
+<p>You can comment out a line of code in the method editor, edit the code as text, and then uncomment the line of code.</p>
+<p>A couple of situations where I use this trick:</p>
+<ul>
+ <li>Change <code>Do method $MethodName</code> to <code>Do $cinst.$MethodName</code></li>
+ <li>Change <code>Do List.$search(...</code> to <code>If List.$search(...</code></li>
+</ul>
+<p>The steps for editing code as text are shown in the following example.</p>
+<ol>
+ <li>Select the line of code you wish to edit.<br>
+<br>
+<pre class="code-block"><code>Do iList.$search($ref.ColName=Value,1,0,0,0) Returns LineNum
+
+If LineNum
+
+   ; Do something
+
+End If</code></pre>
+</li>
+ <li>Press <kbd>Ctrl/Cmnd+;</kbd> to comment out the code.<br>
+<br>
+<pre class="code-block"><code>; Do iList.$search($ref.ColName=Value,1,0,0,0) Returns LineNum</code></pre>
+</li>
+ <li>Change the commented out code.<br>
+<br>
+<pre class="code-block"><code>; If iList.$search($ref.ColName=Value,1,0,0,0)</code></pre>
+</li>
+ <li>Press <kbd>Ctrl/Cmnd+:</kbd> to uncomment the code.<br>
+<br>
+<pre class="code-block"><code>If iList.$search($ref.ColName=Value,1,0,0,0)
+
+   ; Do something
+
+End If</code></pre>
+</li>
+</ol>
+<span name="f9catalog" id="f9catalog"></span>
+<h3 id="f9-catalog">F9 Catalog</h3>
+<p>The <strong>F9 Catalog</strong> is <strong>loaded</strong> with <strong>Constants</strong>, <strong>Functions</strong>, and other goodies which you need to know about when writing code. A very cool feature of the <strong>Functions</strong> is that you can drag any function along with its parameters directly into your code.</p>
+Be sure you have tooltips enabled! Hovering over a function or other item displays a tooltiip with more information. Right-click on the <strong>Catalog</strong> to set it and then right-click and <strong>Save Window Setup</strong> after you have it set.
+<span name="findandreplaceselectedlines" id="findandreplaceselectedlines"></span>
+<h3 id="find-and-replace-selected-lines">Find and Replace Selected Lines</h3>
+<p>You can use the Omnis Studio Find and Replace tool on selected lines in the method editor. As situation where I use this trick is if I copy a block of code from one method to another, but after copying the code I see that one of the variables used in the pasted in section of code needs to be change to the name of a local variable already included in the existing method. The steps for changing the variable name in pasted section of code area as follows:</p>
+<ol>
+ <li>Select the pasted in lines of code in the code list of the method editor.</li>
+ <li>Press <kbd>Ctrl/Cmnd+F</kbd> to open the <strong>Find and Replace</strong> window.</li>
+ <li>Enter the old variable name in the <strong>Find</strong> field.</li>
+ <li>Enter the new variable name in the <strong>Replace</strong> field.</li>
+ <li>Check the following checkboxes: <strong>Match whole words only, Use selected method, Select lines only</strong>.</li>
+ <li>Click the <strong>Replace All</strong> button.</li>
+</ol>
+<p>Find and relace selected lines... a handy feature of OMST!</p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>You can remove selected <strong>Find and Replace</strong> log lines by right-clicking and selecting <strong>Delete Selected Lines</strong>.</p>
+</aside>
+<span name="incorrectvariablecase" id="incorrectvariablecase"></span>
+<h3 id="incorrect-variable-case">Incorrect Variable Case</h3>
+<p>After you enter a line of code Omnis Studio automatically corrects the case (upper or lower) of any characters in variables you type in your code to match the declared variable.</p>
+<p>If you have variable named <code>iBooksList</code> and you enter <code>ibookslist</code> in your code, Omnis Studio will change <code>ibookslist</code> to <code>iBooksList</code> after you press the <strong>Enter</strong> key or move to a different line in the code list.</p>
+<p>If you are editing an existing line of code, you can <em>intentionally</em> type the variable name in all lower case characters and then watch as you press the <kbd>Enter</kbd> key to make sure Omnis Studio changes the case. If the case is changed you know you've correctly entered the variable name.</p>
+<pre class="code-block"><code>; There is no variable declared named 'iBookList' (singular)
+
+Do ibooklist.$search(kTrue)
+
+
+
+; There is a variable named 'iBooksList' plural.
+
+; After I change 'ibooklist' to 'ibookslist' and press the Enter key
+
+; Omnis changes the case to match the declared variable.
+
+Do iBooksList.$search(kTrue)</code></pre>
+<span name="interfacemanager" id="interfacemanager"></span>
+<h3 id="interface-manager">Interface Manager</h3>
+<p>If you aren't using the <strong>Interface Manager</strong>, then you are missing a powerful tool in Omnis Studio which can assist you greatly in writing your code.</p>
+<p>The <strong>Interface Manager</strong> lets you look at all the public methods of a class, their parameters, and description.</p>
+<p>You can drag methods from the <strong>Interface Manager</strong> directly into your code along with the list of parameters.</p>
+To learn more, go throught the StudioTips <strong>Tutorials</strong>. The time you take to go through the tutorials will pay back in the time you save over the next month of writing your own code.
+<span name="jumptoline" id="jumptoline"></span>
+<h3 id="jump-to-line">Jump to Line</h3>
+<p>Omnis Studio allows you to find and jump to lines of interest in the <strong>Trace Log</strong> list, <strong>Find &amp; Replace</strong> list, and <strong>Omnis Commands</strong> list:</p>
+<ol>
+ <li>First, click in the list to move the focus to the list.</li>
+ <li>Type an asterisk followed by the search criteria (Example: <kbd>*do m, *$add</kbd>). The line containing the first occurrence will immediately be selected.</li>
+ <li>Use the plus (+) or minus signs (-) to move to the next or previous occurrence.</li>
+ <li>A single press of the backspace key, or clicking again in the list will reset the search.</li>
+ <li>You can use wild cards any number of times as in <kbd>*$active*kfalse</kbd></li>
+</ol>
+<span name="jumptosuperclassmethod" id="jumptosuperclassmethod"></span>
+<h3 id="jump-to-superclass-method">Jump to Superclass Method</h3>
+<p>If are in the method editor of a sublcass and want to look at the code in the superclass here are a few tricks for getting to the superclass method.</p>
+<ol>
+ <li>If the subclass method is not yet overridden, simple double-click anywhere in code list of the method editor. Omnis Studio will open a new method editor window with the superclass method selected. After viewing or editing the superclass method, you can simply close the method editor window to return to the subclass method.</li>
+ <li>If the subclass method is overridden and you have a <code>Do inherited</code> Omnis command anywhere in the subclass method, select the <code>Do inherited</code> line in the code list and press <kbd>F8</kbd>. Omnis Studio will open a new method editor window with the superclass method selected. After viewing or editing the superclass method, you can simply close the method editor window to return to the subclass method.<br>
+<br>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>If I don't have a <code>Do inherited</code> in the overridden method code, I will often add one at the end of the method <strong>after</strong> a <code>Quit method</code> command.<br>
+<br>
+<code><br>
+; Subclass method code of an overridden superclass method.<br>
+Do iList.$definefromsqlclass('SomeTableClass')<br>
+<br>
+Quit method kTrue<br>
+<br>
+; Include this line AFTER the Quit method.<br>
+Do inherited <br>
+; Select the above line and press F8 to jump to superclass method.<br>
+</code></p>
+</aside></li>
+</ol>
+<span name="menusonthefly" id="menusonthefly"></span>
+<h3 id="menus-on-the-fly">Menus on-the-fly</h3>
+Instead of creating a menu class and manually adding menu lines for each and every menu in your application, create all your menus on-the-fly! See the <strong>Menus</strong> section in the <strong>StudioTips - GUI</strong> group.
+<span name="movingfieldstoadifferenttab" id="movingfieldstoadifferenttab"></span>
+<h3 id="moving-fields-to-a-different-tab">Moving Fields to a Different Tab</h3>
+<p>If you want to move some of the field from one tab to another tab of a tab pane object.</p>
+<ol>
+ <li>Select the fields you want to move.</li>
+ <li>Drag the fields so that the mouse pointer is over the tab you want to move the fields to.</li>
+ <li>Press the Alt/Cmnd key and Omnis Studio will switch the tab pane to that tab without deselecting your fields.</li>
+ <li>Continue dragging the fields to the location you want them on the now current tab and then release the mouse button.</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>If you hold down the Ctrl/Opt key while dragging the fields, they will be <strong>copied</strong> to the other tab.</p>
+</aside>
+<span name="notationerrorsandcando" id="notationerrorsandcando"></span>
+<h3 id="notation-errors-and-cando">Notation Errors and $cando</h3>
+<p>If you want to catch errors in your notation be sure to set the library preference <code>$reportnotationerrors</code> to <code>kTrue</code> for <strong>every</strong> one of your libraries.</p>
+<p>If you have calls to custom methods which may or may not exist, use <code>$cando</code> to test for the existence of the method before calling it. This will avoid hitting a notation error for those optional custom method calls.</p>
+<pre class="code-block"><code>; Optional call to a custom method which might not exist.
+
+If $cinst.$OptionalCustomMethod.$cando
+
+   Do $cinst.$OptionalCustomMethod() Returns FlagOK
+
+End If</code></pre>
+<span name="notationhelper" id="notationhelper"></span>
+<h3 id="notation-helper">Notation Helper</h3>
+<p>Set the notation helper to respond really, really, fast so that you don't have to pause for it to help you when writing your code.</p>
+<ol>
+ <li>Open Omnis Studio <strong>Preferences</strong></li>
+ <li>Select the <strong>General</strong> tab.</li>
+ <li>Set <code>$notationhelptimer</code> to <kbd>50</kbd></li>
+</ol>This tip speeds up my coding, reduces typos, and saves me a <strong>lot</strong> of keystrokes!
+<span name="notationinspector" id="notationinspector"></span>
+<h3 id="notation-inspector">Notation Inspector</h3>
+<p>If you aren't using the <strong>F4 Notation Inspector</strong>, then you are missing one of the more powerful tools in Omnis Studio which can assist you in writing your code. Coupled with the <strong>F6 Property Manager</strong> they a great team. The Notation Inspector lets you brower everything in your Omnis Studio application and the <strong>F6 Property Manange</strong>r tells you all the methods and properties for anything you select in the <strong>Notation Inspector</strong>.</p>
+<p>You can drag properties or methods from the <strong>Property Manager</strong> directly into your methods.</p>
+To learn more, go throught the StudioTips <strong>Tutorials</strong>. The time you take to go through the tutorials will pay back in the time you save over the next month of writing your own code.
+<span name="pingmethod" id="pingmethod"></span>
+<h3 id="ping-method">Ping Method</h3>
+<p>I like to include the following <code>$ping</code> method in the class methods of all my object, window, and table classes.</p>
+<pre class="code-block"><code>; Return true. Open OK message if not(pbSilent).
+
+If not(pbSilent)
+
+   OK message Ping (Icon) {$ping message received by... ////$lib: [$cclass.$lib().$name] ////$cclass: [$cclass().$name] ////$cinst: [$cinst().$name] ////$container: [$cinst.$container().$name]}
+
+End If
+
+Quit method kTrue</code></pre>
+<p>If you are debugging and want to test sending a message to a class instance the <code>$ping</code> method is a handy way to jump into the class instance's class methods.</p>
+<pre class="code-block"><code>Do $clib.$windows.wWinClassName.$openonce() Returns rWin
+
+If rWin
+
+   
+
+   ; Test sending a ping message to the window.
+
+   Do rWin.$ping() Returns FlagOK
+
+   
+
+End If</code></pre>
+<p>I sometimes use the <code>$ping</code> method with the <code>pbSilent</code> parameter set to <code>kTrue</code> in order to test for a valid instance in my runtime code as follows:</p>
+<pre class="code-block"><code>; Dynamically point a variable to an object class instance.
+
+Do $clib.$objects.oObjectName.$new() Returns oObjInst
+
+
+
+; Test for a valid instance using the $ping method.
+
+Do oObjInst.$ping(kTrue) Returns FlagOK
+
+If not(FlagOK)
+
+   OK message Error (Icon) {Unable to $ping the object instance.}
+
+Else
+
+   ; Continue
+
+End If
+
+Quit method Flag</code></pre>
+<span name="programmertests" id="programmertests"></span>
+<h3 id="programmer-tests">Programmer Tests</h3>
+<p>The StudioTips <strong>Tips</strong> menu has some handy menu lines which you can use for testing code.</p>
+<ol>
+ <li><strong>Programmer Test Method</strong> - selecting this menu line takes you too a <code>Breakpoint</code> in the menu's <code>$event</code> method. Write any test code you below the <code>Breakpoint</code> and the run the code.</li>
+ <li><strong>Programmer Test Window</strong> - selecting this menu line opens the <code>wProgrammerTests</code> window class where you can drag fields from the <strong>Component Store</strong> and test various window related objects and methods.</li>
+</ol>Consider both of these programmer test menu lines as your code testing scratch pad. Alway nearby and ready to use!
+<span name="pushbuttonshiftclickbreakpoint" id="pushbuttonshiftclickbreakpoint"></span>
+<h3 id="pushbutton-shift-click-breakpoint">Pushbutton Shift+Click Breakpoint</h3>
+<p>This trick is great a great help for developer testing and debugging! I put the following code in the <code>$event</code> method of all my pushbuttons.</p>
+<pre class="code-block"><code>On evClick
+
+If #SHIFT
+
+   Breakpoint
+
+End If</code></pre>
+<p>This allows me to hold the shift key down when I click on any pushbutton or toolbar button and very easily break in and start stepping through the code.</p>
+<p>To save having to copy and paste the code into each pushbutton, you can add the code to the pushbutton in your <strong>Component Store</strong> as follows:</p>
+<ol>
+ <li>Select and double-click any window class in the <strong>F2 Browser</strong>.</li>
+ <li>Press <kbd>F3</kbd> to open the <strong>Component Store</strong>.</li>
+ <li>Right-click anywhere on the <strong>Component Store</strong> window &gt; select <strong>Show Component Library in Browser</strong>.</li>
+ <li>F2 Browser &gt; select ComponentStore library &gt; double-click the <code>_FieldComponents</code> window class.</li>
+ <li>Double-click the <strong>Push button</strong> field to get to the field methods.</li>
+ <li>Enter the following code in the <code>$event</code> method of the <strong>Push button</strong> field.<br>
+<br>
+<pre class="code-block"><code>On evClick
+
+If #SHIFT
+
+   Breakpoint
+
+End If</code></pre>
+</li>
+ <li>Close the <strong>Method Editor</strong>. </li>
+ <li>Close the <code>_FieldComponents</code> window class.</li>
+ <li>Click the <strong>Hide Component Store</strong> button in the <strong>F2 Browser</strong>.</li>
+</ol>
+<p>The next pushbutton you drag out of the <strong>Component Store</strong> will include the code you just added to the <code>$event</code> method.</p>
+<p>I also include the <code>If #SHIFT Breakpoint End if</code> code in the <code>$event</code> method of my tab pane objects, just after <code>On evTabSelected</code>. This allows me to break into my code by shift+clicking on a tab.</p>
+<p>An extension of this trick is to include on all your window classes a tiny <strong>Programmer Test</strong> pushbutton which is only visible to developers. You add a <code>$construct</code> method to the pushbutton and put the following code in the button to hide it from non-developers.</p>
+<pre class="code-block"><code>; $construct method of Programmer Test pushbutton
+
+; Hide the pushbutton from non-developers.
+
+If sys(2)&lt;&gt;1
+
+   Do $cfield.$visible.$assign(kFalse)
+
+End If</code></pre>
+<span name="selectingfieldsinacontainer" id="selectingfieldsinacontainer"></span>
+<h3 id="selecting-fields-in-a-container">Selecting Fields in a Container</h3>
+<p>Trying to select a group of fields which are inside a container field (Paged Pane, Tab Pane, Group Box, Scrollbox) can be a real pain. If you try to drag a rectangle marque around the fields, the container field gets selected and you never get a chance to draw the marque rectangle around the fields inside the container.</p>
+Hold down the Ctrl/Cmnd key and you will be able to drag a marque around the field inside the container field without selecting the container field.
+<span name="topwindowmethods" id="topwindowmethods"></span>
+<h3 id="top-window-methods">Top Window Methods</h3>
+<p>Do you ever want to get to the methods of a window instance without breaking the instance?</p>
+<p>The StudioTips <strong>Top Window Methods</strong> menu line in the <strong>Tips</strong> menu does this for you.</p>
+<p>If you are reading this tip in the <strong>StudioTips Browser</strong>, press <kbd>Ctrl/Cmnd+Shift+T</kbd> right now. This is the shortcut key combination for the <strong>Top Window Methods</strong> menu line. (Think of it as an alternate to Ctrl/Cmnd+T)</p>
+Once you are <em>behind</em> the window instance, you can select a method, set a red breakpoint, then close the method editor and run the method from the instance. When code execution reaches the red breakpoint the method editor will open at that point and you can continue stepping through the code.
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="3_learning_omnis_studio.html"><span>Previous</span><strong>Learning Omnis Studio</strong></a><a class="pager-next" href="5_books.html"><span>Next</span><strong>Books</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#hot-tips-and-tricks">Hot Tips and Tricks</a></li><li class="outline-level-3"><a href="#break-into-ok-message">Break into OK Message</a></li><li class="outline-level-3"><a href="#change-omnis-command">Change Omnis Command</a></li><li class="outline-level-3"><a href="#change-variable-scope">Change Variable Scope</a></li><li class="outline-level-3"><a href="#chromacoding">ChromaCoding</a></li><li class="outline-level-3"><a href="#copy-field-properties">Copy Field Properties</a></li><li class="outline-level-3"><a href="#current-notation">Current Notation</a></li><li class="outline-level-3"><a href="#cycle-through-windows">Cycle Through Windows</a></li><li class="outline-level-3"><a href="#drag-copy-fields">Drag Copy Fields</a></li><li class="outline-level-3"><a href="#edit-code-as-text">Edit Code as Text</a></li><li class="outline-level-3"><a href="#f9-catalog">F9 Catalog</a></li><li class="outline-level-3"><a href="#find-and-replace-selected-lines">Find and Replace Selected Lines</a></li><li class="outline-level-3"><a href="#incorrect-variable-case">Incorrect Variable Case</a></li><li class="outline-level-3"><a href="#interface-manager">Interface Manager</a></li><li class="outline-level-3"><a href="#jump-to-line">Jump to Line</a></li><li class="outline-level-3"><a href="#jump-to-superclass-method">Jump to Superclass Method</a></li><li class="outline-level-3"><a href="#menus-on-the-fly">Menus on-the-fly</a></li><li class="outline-level-3"><a href="#moving-fields-to-a-different-tab">Moving Fields to a Different Tab</a></li><li class="outline-level-3"><a href="#notation-errors-and-cando">Notation Errors and $cando</a></li><li class="outline-level-3"><a href="#notation-helper">Notation Helper</a></li><li class="outline-level-3"><a href="#notation-inspector">Notation Inspector</a></li><li class="outline-level-3"><a href="#ping-method">Ping Method</a></li><li class="outline-level-3"><a href="#programmer-tests">Programmer Tests</a></li><li class="outline-level-3"><a href="#pushbutton-shift-click-breakpoint">Pushbutton Shift+Click Breakpoint</a></li><li class="outline-level-3"><a href="#selecting-fields-in-a-container">Selecting Fields in a Container</a></li><li class="outline-level-3"><a href="#top-window-methods">Top Window Methods</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

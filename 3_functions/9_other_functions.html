@@ -1,0 +1,118 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en style><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/functions/otherfunctions.html 
+ saved date: Thu Dec 17 2026 12:55:17 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Other Functions</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}li{padding-bottom:10px}div.image_sideline{min-height:45px;margin-top:5px;margin-bottom:5px;border-top:1px solid silver;border-bottom:1px solid silver}div.image_sideline img{float:left;padding-top:5px;padding-bottom:5px}div.image_sideline p{padding-left:50px;margin-top:5px;margin-bottom:5px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.omcomment{color:red}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/functions/otherfunctions.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/functions/index.html> Functions </a> &nbsp; &gt; &nbsp; Other Functions</p>
+<a name=otherfunctions>
+<h2>Other Functions</h2>
+<p>There are some many functions in Omnis Studio, we tend to forget about some of them.</p>
+<p>I had created a "$retRemoveLeadingTrailingSpaces" method that used the mid() function in two While loops. I was proud of this fine function until Rudolf Bargholz pointed out the "trim()". Wow ... trim() did the job a lot easier in a single line of code and has all kinds of flexibility.</p>
+This topic covers some of the handy Omnis Studio functions not covered by the other topics in this section.
+</a><a name=isclearisclear>
+<h3>isclear - Is Clear</h3>
+<p class=code>isclear(expression|fieldname)</p>
+<p>Returns true if the expression or field has value NULL, zero (for numeric data types only) or empty.</p>
+<p>Testing a value that can be null is always tricky. If you set a variable to a null value, then some comparison tests using the normal operators (<span class=code>= &lt; &gt;</span>) will fail because null is not a value. For example:</p>
+<p class=code>Calculate NumVar as #NULL<br>
+If NumVar&lt;&gt;5<br>
+&nbsp;&nbsp;&nbsp;Breakpoint {You will miss this breakpoint because null is not a value.}<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;Breakpoint {You will end up at this breakpoint because null is not a value.}<br>
+End If<br>
+Quit method </p>
+<p>The <span class=code>isclear()</span> function is handy where you want to test whether a value is null, empty, or zero (test for zero is only done for numeric variables. Trying to test for null, empty, or zero in a single line is very difficult to do (you have to use a pick function).</p>
+<p><strong>GOTCHA</strong>: Do not use the <span class=code>isclear()</span> function inline with an <span class=code>OR</span> test. The following <span class=code>If/Else</span> will go to the <span class=code>Else</span></p>
+<p class=code>Calculate NumVar as #NULL<br>
+If isclear(NumVar)|NumVar&gt;5 <br>
+&nbsp;&nbsp;; assume it is null, zero, or greater than 5<br>
+Else<br>
+&nbsp;; assume it is non-null and less than or equal to 5<br>
+End if</p>
+<p>...because it will evaluate to:</p>
+<p><span class=code>If TRUE | NULL</span></p>
+<p>...which is <span class=code>NULL</span></p>
+So you go to the else part... because you have ended up with something that was not <span class=code>TRUE</span>.
+</a><a name=isnullisnull>
+<h3>isnull - Is Null</h3>
+<p class=code>isnull(expression|fieldname)</p>
+<p>Returns true if the expression or field has value of NULL.</p>
+<p>Testing a value that can be null is always tricky. If you set a variable to a null value, then some comparison tests using the normal operators (<span class=code>= &lt; &gt;</span>) will fail because null is not a value. For example:</p>
+<p class=code>Calculate NumVar as #NULL<br>
+If NumVar&lt;&gt;5<br>
+&nbsp;&nbsp;&nbsp;Breakpoint {You will miss this breakpoint because null is not a value.}<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;Breakpoint {You will end up at this breakpoint because null is not a value.}<br>
+End If<br>
+Quit method </p>
+<p><strong>GOTCHA</strong>: Do not use the <span class=code>isnull()</span> function inline with an <span class=code>OR</span> test. The following <span class=code>If/Else</span> will go to the <span class=code>Else</span></p>
+<p class=code>Calculate NumVar as #NULL<br>
+If isnull(NumVar)|NumVar&gt;5 <br>
+&nbsp;&nbsp;; assume it is null or greater than 5<br>
+Else<br>
+&nbsp;; assume it is non-null and less than or equal to 5<br>
+End if</p>
+<p>...because it will evaluate to:</p>
+<p><span class=code>If TRUE | NULL</span></p>
+<p>...which is <span class=code>NULL</span></p>
+So you go to the else part... because you have ended up with something that was not <span class=code>TRUE</span>.
+</a><a name=modmodulus>
+<h3>mod - Modulus</h3>
+<p class=code>mod(number1,number2)</p>
+<p>Returns the remainder of a number division, that is, when number1 is divided by number2 to produce a remainder; it is a true modulus function.</p>
+<p class=code>Calculate Remainder as mod(6,4) <span class=omcomment>;; Returns 2</span><br>
+<br>
+Calculate Remainder as mod(4,6) <span class=omcomment>;; Returns 4</span><br>
+<br>
+Calculate Remainder as mod(-5,-2) <span class=omcomment>;; Returns -1</span><br>
+<br>
+Calculate Remainder as mod(4,2) <span class=omcomment>;; Returns 0</span></p>
+</a><a name=msgcancelledmessagecancelled>
+<h3>msgcancelled - Message Cancelled</h3>
+<p>Use this function to detect if the user cancels in a Yes/No or No/Yes message which has the optional <span class=nav>Cancel</span> button checked.</p>
+Yes/No message (Cancel button) {Do you want to proceed?}<br>
+If flag false<br>
+If msgcancelled()<br>
+user chose Cancel<br>
+Else<br>
+user chose No<br>
+End If<br>
+Else<br>
+user chose Yes<br>
+End If
+</a><a name=pickpick>
+<h3>pick - Pick</h3>
+<p class=code>pick(number,value0,value1[,value2]...) </p>
+<p>Selects an item from a list of values (strings or numbers) depending on the value or result of the number argument. The number argument is rounded to an integer and used to select the item. value0 is returned if the result is 0, value1 if the result is 1, value2 if the result is 2, and so on.</p>
+<p>If the number is less than zero or greater than the number of values in the list, an empty value is returned. Note the list of values can be a mixture of string and numeric values.</p>
+I find pick() to work great for working with radio button results, picking day or month short forms, and for concatenating fields where some of the field values might be empty.
+</a><a name=rndround>
+<h3>rnd - Round</h3>
+<p class=code>rnd(Value,DecimalPlaces)</p>
+<p class=code>Calculate RoundedValue as rnd(2.105693,5) <span class=omcomment>;; Returns�2.10569</span><br>
+Calculate RoundedValue as rnd(2.105693,3) <span class=omcomment>;; Returns�2.106</span><br>
+Calculate RoundedValue as rnd(0.5,1) <span class=omcomment>;; Returns�1</span></p>
+<div class=image_sideline><img src=data:image/gif;base64,R0lGODlhIwAjANUAAK+cRunIGeHh4JWUif/WALCbPP/prf7UZP/TFbq3qevr6/7vzP/RAP/dAP7+/v/NAP/dDv/hC//hAP/omf/DAf/457mlTfT09LGtnNOsJPvVNv7gg+bEIfW+E//KJf3EDfr6+v/bWf3VI//ieM3Mxv/KA8yhGv/UQa6rl/zOR//LAP/RCf/HAMOcGv769vn+///IA+K9J+/u7rqyj//TAZmSZf/MB+fn5//LA/n6/vjFGv/8+v/aAOnp6f/ZAP///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8hkUZGYkRwOpfQos2hEscR0S8QEJI1I4cbd9goQnq8RQJWn3gZvLia/keeIfM52349eEj4EhDx1f0V5PggjEyE0Em2IXV8rC0MhBIeTeTwiO0MTkJKTgT4iLqE0YWNRbw49AHqLFUMbNDyRfneBcjSXQpk8rDeuW7CyDXIMBkIOGgTDurxfyjwMG0IVCD7DYQDFxzeyYL4hQgsra8q6xkoOvdYEJ1EGDN3K33ZS43r5PARE1Jpwz1uDaXA4lNtDwNKPEQXzNYAAjh8ACHvUDHrQ7FG3OXMkcNiFBINCkBoJYPuhgYaPj3wo7jMSK83Lm4QYHHCBgAaB6ps3G4xMYrIB0Jc5P5x44PMnUB4yj9QcRKgqDQY4UhzwwLSqV6Ekh5j0QaOsWQYMSmzI8aOCB7RmzRJAUJFIrJ5o8+b9sOBFlAMs9OolMLRLjKuCGTx4QKGvEMAPEqOlu08GAASKF2terIJFigUuDHwooWLzZgZZhgiwgOOBitewX5dgQaGDBwosWJCODftBBxSuFADQ8QCH8RLGcZQoAYN2bhjLkyufbiNDAlA/LiQo0MKE9+/gw4v/3qJADQEghICQQQLFgPfw48ufHz+BgAuuHIC4IENBj/8ABijggD0oIMMFILgzyRZBAAA7 alt=Warning><p>The return value of the <span class=code>rnd()</span> function is a character string. This is the only representation of the returned number guaranteed to hold the result correctly, due to potential floating point inaccuracies. You need to be careful when comparing the return values of two calls to rnd(), since the return values are character strings, and will be compared as strings.</p>
+</div><p>The <span class=code>rnd()</span> function in Omnis does <strong>not</strong> round to the <em>left</em> of the decimal place. <span class=nav>Excel</span> does this with negative parameter values: <span class=code>-1,-2,-3</span>. You can round to the left of the decimal place by:</p>
+<ol>
+ <li>Multiplying the value by <span class=code>.1, .01, .001</span></li>
+ <li>Rounding the multiplied value to zero decimal places.</li>
+ <li>Multiplying the result by <span class=code>10,100,1000, </span></li>
+</ol>
+<p>The above can be compressed into one-liners as follows:</p>
+<p class=code><span class=omcomment>; Round to the left of the decimal. Nearest 10.</span><br>
+Calculate RoundedValue as rnd(1386*.1,0)*10 <span class=omcomment>;; Returns�1390</span><br>
+<br>
+<span class=omcomment>; Round to the left of the decimal. Nearest 100.</span><br>
+Calculate RoundedValue as rnd(1386*.01,0)*100 <span class=omcomment>;; Returns�1400</span><br>
+<br>
+<span class=omcomment>; Round to the left of the decimal. Nearest 1000.</span><br>
+Calculate RoundedValue as rnd(1386*.001,0)*1000 <span class=omcomment>;; Returns�1000</span></p>
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=rndround>
+</a>

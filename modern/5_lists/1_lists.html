@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en" data-site-root="../" data-search-index="../search-index.json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Lists — StudioTips</title>
+<script>(function(){try{var t=localStorage.getItem('studiotips-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(_e){}})();</script>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <button class="mobile-menu-button" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  <a class="brand" href="../0_table_of_contents.html">StudioTips</a>
+  <form class="search-form" role="search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+    <input id="site-search" type="search" autocomplete="off" placeholder="Search documentation" aria-label="Search documentation">
+    <kbd class="search-shortcut">Ctrl K / Cmd K</kbd>
+  </form>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+    <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+    <span>Theme</span>
+  </button>
+</header>
+<div class="search-results" id="search-results" role="listbox" aria-label="Search results" hidden></div>
+<div class="mobile-scrim" data-close-menu hidden></div>
+<div class="site-layout">
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Documentation navigation">
+    <nav><a class="home-link" href="../0_table_of_contents.html">Table of Contents</a><details class="sidebar-module" open><summary>About</summary><ul><li><a href="../1_about/0_about_all_contents.html">About (All Contents)</a></li><li><a href="../1_about/1_about_studio_tips.html">About StudioTips</a></li><li><a href="../1_about/2_studiotips_libraries.html">StudioTips Libraries</a></li><li><a href="../1_about/3_learning_omnis_studio.html">Learning Omnis Studio</a></li><li><a href="../1_about/4_hot_tips_and_tricks.html">Hot Tips and Tricks</a></li><li><a href="../1_about/5_books.html">Books</a></li><li><a href="../1_about/6_omnis_organization.html">Omnis Organizations</a></li><li><a href="../1_about/7_versions.html">Versions</a></li></ul></details><details class="sidebar-module" open><summary>Externals</summary><ul><li><a href="../2_externals/0_externals_all_contents.html">Externals (All Contents)</a></li><li><a href="../2_externals/1_external_components.html">External Components</a></li><li><a href="../2_externals/2_blowfish_object.html">Blowfish Object</a></li><li><a href="../2_externals/3_html_control.html">HTMLControl</a></li><li><a href="../2_externals/4_timer_object.html">Timer Object</a></li></ul></details><details class="sidebar-module" open><summary>Functions</summary><ul><li><a href="../3_functions/0_functions_all_contents.html">Functions (All Contents)</a></li><li><a href="../3_functions/1_functions.html">Functions</a></li><li><a href="../3_functions/2_data_functions.html">Date Functions</a></li><li><a href="../3_functions/3_file_ops.html">FileOps</a></li><li><a href="../3_functions/4_font_ops.html">FontOps</a></li><li><a href="../3_functions/5_string_functions.html">String Functions</a></li><li><a href="../3_functions/6_sys_functions.html">Sys Functions</a></li><li><a href="../3_functions/7_sys_functions_database.html">Sys Functions - Database</a></li><li><a href="../3_functions/8_sys_functions_hardware.html">Sys Functions - Hardware</a></li><li><a href="../3_functions/9_other_functions.html">Other Functions</a></li></ul></details><details class="sidebar-module" open><summary>Internet</summary><ul><li><a href="../4_internet/0_internet_all_contents.html">Internet (All Contents)</a></li><li><a href="../4_internet/1_internet.html">Internet</a></li><li><a href="../4_internet/2_ftp.html">FTP</a></li><li><a href="../4_internet/3_fcp.html">TCP</a></li><li><a href="../4_internet/4_ultra_thin_client.html">Ultra-Thin Client</a></li><li><a href="../4_internet/5_web_client.html">Web Client</a></li><li><a href="../4_internet/6_web_server.html">Web Server</a></li></ul></details><details class="sidebar-module" open><summary>Lists</summary><ul><li><a href="0_lists_all_contents.html">Lists (All Contents)</a></li><li><a href="1_lists.html" aria-current="page">Lists</a></li><li><a href="2_lists_miscellaneous.html">Lists Miscellaneous</a></li><li><a href="3_lists_notation.html">Lists Notation</a></li><li><a href="4_lists_sendall.html">Lists Sendall</a></li><li><a href="5_lists_row_sendall.html">Row Sendall</a></li></ul></details><details class="sidebar-module" open><summary>Misc</summary><ul><li><a href="../6_misc/0_misc_all_contents.html">Misc (All Contents)</a></li><li><a href="../6_misc/1_misc.html">Misc</a></li><li><a href="../6_misc/2_component_store.html">Component Store</a></li><li><a href="../6_misc/3_data_importexport.html">Data Import/Export</a></li><li><a href="../6_misc/4_find_and_replace.html">Find And Replace</a></li><li><a href="../6_misc/5_multiple_libraries.html">Multiple Libraries</a></li><li><a href="../6_misc/6_speeding_up_studio.html">Speeding up Studio</a></li></ul></details><details class="sidebar-module" open><summary>Notation</summary><ul><li><a href="../7_notation/0_notation_all_contents.html">Notation (All Contents)</a></li><li><a href="../7_notation/1_notation.html">Notation</a></li><li><a href="../7_notation/2_current_notation.html">Current Notation</a></li><li><a href="../7_notation/3_notation_references.html">Notation References</a></li></ul></details><details class="sidebar-module" open><summary>Object Classes</summary><ul><li><a href="../8_object_classes/0_object_classes_all_contents.html">Object Classes (All Contents)</a></li><li><a href="../8_object_classes/1_object_classes.html">Object Classes</a></li><li><a href="../8_object_classes/2_custom_constants.html">Custom Constants</a></li><li><a href="../8_object_classes/3_data_objects.html">Data Objects</a></li></ul></details><details class="sidebar-module" open><summary>Reports</summary><ul><li><a href="../9_reports/0_reports_all_contents.html">Reports (All Contents)</a></li><li><a href="../9_reports/1_reports.html">Reports</a></li><li><a href="../9_reports/2_dynamic_report_page_header.html">Dynamic Report Page Header</a></li></ul></details><details class="sidebar-module" open><summary>Tasks</summary><ul><li><a href="../10_tasks/0_tasks_all_contents.html">Tasks (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Unicode</summary><ul><li><a href="../11_unicode/0_unicode_all_contents.html">Unicode (All Contents)</a></li></ul></details><details class="sidebar-module" open><summary>Utilities</summary><ul><li><a href="../12_utilities/0_utilities_all_contents.html">Utilities (All Contents)</a></li><li><a href="../12_utilities/1_code_documenter.html">Code Documenter</a></li><li><a href="../12_utilities/2_constant_companion.html">Constant Companion</a></li><li><a href="../12_utilities/3_omnis_startup_folder.html">Omnis Startup Folder</a></li><li><a href="../12_utilities/4_sync_styles.html">Sync Styles</a></li></ul></details></nav>
+  </aside>
+  <main class="main-content" id="main-content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../0_table_of_contents.html">Home</a><span aria-hidden="true">/</span><span>Lists</span><span aria-hidden="true">/</span><span aria-current="page">Lists</span></nav>
+    <p class="original-link"><a href="../../5_lists/1_lists.html" target="_blank" rel="noopener noreferrer">View original HTML</a></p>
+    <article class="doc-content">
+<div>
+<p><a href="../0_table_of_contents.html"> Tips </a>   &gt;   <a href="0_lists_all_contents.html"> Lists </a>   &gt;   Lists</p>
+
+<h2 id="lists" name="lists">Lists</h2>
+<p>When you code in Omnis Studio, you should not use the <code>Set current list</code>, <code>#L</code>, <code>#LN</code>, and the other commands that require a <em>current list</em>. <em>Global variables</em> and <em>global methods</em> are not good for object-oriented programming. Code and values which depends on the <em>current list</em> will get you into trouble. This is espcially true with remote forms and multi-tasking.</p>
+<p>With object-oriented programming what goes on inside your objects should <strong>not</strong> be affected by things happening outside of your objects. <code>Set current list</code>, <code>#L</code>, and <code>#LN</code> are <em>global</em> and therefore <strong>not</strong> a good thing for object-oriented programming.</p>
+<p>In the <strong>List</strong> section I first give you the most common list operations grouped by the types of operations.</p>
+<p>The <strong>List Notation</strong> section lists all the notational list commands in alphabetic order.</p>
+<p><strong>List Sendall</strong> and <strong>Row Sendall</strong> are special sections devoted to explaining and demonstration the use of $sendall for lists and rows.</p>
+<p>Hope you find this <strong>Lists</strong> section helpful!</p>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>Not all Omnis Studio developers are in agreement with the statements I make in the preceeding section.<br>
+<br>
+There are developers far more experienced than me who state that the Omnis commands are easier to read in the code, faster to type, and execute quicker. (all true) <br>
+<br>
+I admit that remembering and reading the parameters for $search is harder than clicking/reading the checkboxes in the Omnis command <code>Search list</code>. The downside with <code>Search list</code> is you have to first <code>Set current list</code> and doing so you have to be careful that you aren't affecting another method which is depending on the <em>current list</em>. This can be overcome with <code>Begin reversible block</code> and <code>End reversible block</code> ... but then that's 3 more lines of code to allow use of <code>Search list</code>.<br>
+<br>
+The choice is yours. If you like using the Omnis commands, Omnis Studio graciously allows you to do so... but be warned, you are going against object-oriented programming principles if you do.</p>
+</aside>
+
+<h3 id="definelist" name="definelist">Define List</h3>
+<p>There are many ways to define a list in Studio.</p>
+<p>The most common methods which I use are:</p>
+<ul>
+ <li><code>$definefromsqlclass</code></li>
+ <li><code>$cols.$add()</code></li>
+ <li><code>Calculate List2 as List1</code></li>
+</ul>
+<p><strong>$definefromsqlclass</strong></p>
+<pre class="code-block"><code>Do ListOrRow.$definefromsqlclass([LibName.] TableSchemaOrQueryClassName) 
+
+Do ListOrRow.$definefromsqlclass('t_author')
+
+Do ListOrRow.$definefromsqlclass(SchemaOrTableRef)</code></pre>
+<p>The list is defined to match all the columns listed in the schema or query class.</p>
+<p>Once I got into SQL, <code>$definefromsqlclass</code> became a favourite for me. Fast and easy, a very handy command. If you use table classes (and you should!), <code>$definefromsqlclass</code> <em>binds</em> an instance of the table class to the list/row variable, giving you direct access to all your table class methods from the variable. This is similar to object type variables where the object class is <em>bound</em> to the object type variable.</p>
+<p><strong>$cols.$add</strong></p>
+<p><code>Do ListRow.$cols.$add(variable|'ColName' [,kDataType,kDataSubtype,iMaxLen]) Returns ColRef </code></p>
+<p>It took me a while to catch on to this one, but now I use it all the time. You can start with an undefined list or row variable and use <code>$cols.$add</code> to completely define the list.</p>
+<p>I used to think figuring out the extra <code>kConstants</code> was too much of a hassle, but now that I found the <strong>F9 Catalog</strong> &gt; <strong>Constants</strong> tab &gt; <strong>Data type</strong> and <strong>Data subtypes</strong>, it's much quicker and easier to use.</p>
+<p>Example: Define a 3 column list.</p>
+<pre class="code-block"><code>Do List.$cols.$add('name',kCharacter,kSimplechar,200) 
+
+Do List.$cols.$add('total',kInteger,kLongint)
+
+Do List.$cols.$add('Active',kBoolean)</code></pre>
+<p>You can also use a variable which you've already defined. The column name becomes the variable name.<br>
+</p><pre class="code-block"><code>Do List.$cols.$add(VarName)</code></pre>
+<p></p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>If you use a local variable, the column name is lost when you leave the scope of the class instance. Because of this, and the fact that I first have to declare the variable, I rarely use a variable with <code>$cols.$add()</code></p>
+</aside><p>You can also use <code>$addbefore</code>, <code>$addafter</code> on <code>$cols</code>.</p>
+<pre class="code-block"><code>Do List.$cols.$addbefore(1,'Test',kBoolean) 
+
+Do List.$cols.$addafter(2,'Test2',kBoolean) </code></pre>
+<p>You can move a column to a new position using the <code>$ident</code><br>
+<code>Do List.$cols.1.$ident.$assign(3)</code></p>
+<p>You can also use <code>$cols.$remove(rCol)</code>.<br>
+<code>Do List.$cols.$remove(rCol)</code></p>
+<aside class="callout callout-note" aria-label="Note"><p class="callout-title">Note</p>
+<p>Omnis Studio will not let you affect the original coulmns of a list or row defined using <code>$definefromsqlclass</code>. Omnis Studio will ignore <code>$addbefore</code>, <code>$addafter</code>, <code>$ident.$assign</code>, <code>$name.$assign</code>, or <code>$remove</code> if it affects the original columns of a list or row that has been defined using <code>$definefromsqlclass</code>. The reason for this is that SQL statements generated for you by Omnis Studio depend on the original set of columns that are mapped to the schema or query class.</p>
+</aside><p><strong>Calculate List1 as List2</strong></p>
+<p>This copies the list definition and data from one list to another</p>
+<p>You can copy the current row in a list to a row variable.<br>
+<code>Calculate Row as List</code></p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p>If the list is large, <code>Calculate Row as List</code>, is very slow. You are better to <code>Calculate Row as List</code> when the list is empty, and then use <code>Row.$assignrow(List)</code> in your loop.</p>
+</aside>I use the <code>Calculate Row as List</code> a lot immediately after <code>Do List.$definefromsqlclass('TableClassName')</code>. The <code>Row</code> is also bound to the table class, just the same as the <code>List</code>.
+
+<h3 id="loopingthroughalist" name="loopingthroughalist">Looping through a list</h3>
+<p>There are several methods for looping through a list of records using notation. The best ones I've found are listed below.</p>
+<p>For looping through all of the lines in a list:</p>
+<pre class="code-block"><code>For List.$line from 1 to List.$linecount step 1
+
+  ; The current line is automatically set by the For loop
+
+End For</code></pre>
+<p>For looping through the selected lines in a list use <code>$first</code> and <code>$next</code> with the appropriate parameters:</p>
+<pre class="code-block"><code>Do List.$first([bOnlySelectedNY,bBackwardsNY])
+
+Do List.$next(LineN,[bOnlySelectedNY,bBackwardsNY])</code></pre>
+<pre class="code-block"><code>Do List.$first(kTrue) ;; Only selected lines
+
+While List.$line
+
+  ; The current line is automatically set by $first, then $next 
+
+  Do List.$next(0,kTrue) ;; 0=starting with the current line, kTrue=next selected line
+
+End While</code></pre>
+<p>You could use <code>$first</code> and <code>$next</code> to loop through all the lines in a list but it is not as fast or as simple as <code>For List.$line from 1 to List.$linecount step 1</code>.</p>
+<aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>The Omnis command <code>For each line in list...</code> is still the fastest. If you have a large list (100,000+ lines) and speed is critical you may want to use the Omnis command <code>Set current list</code> in a reversible block and the Omnis command <code>For each line in list</code> to loop through the list. <br>
+<br>
+If you click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> you can compare the performance of the above loops. On my computer the results for looping through the 100,000 line list are as follows:<br>
+<br>
+</p><ul><br>
+ <li>0.30 seconds - <code>For List.$line</code><br>
+</li>
+ <li>0.45 seconds - <code>$first</code> and <code>$next</code><br>
+</li>
+ <li>0.08 seconds - <code>For each line in list</code><br>
+</li>
+</ul><br>
+<br>
+All of the 100,000 line loops come in under 1 second, so I'm not sure that the end user will notice if you use <code>For List.$line</code> vs. <code>For each line in list</code>.<p></p>
+</aside>
+
+<h3 id="movinglines" name="movinglines">Moving Lines</h3>
+<p>Moving a line in the same list can be tricky because the line number of the line your are moving will change if you insert the line higher up the list. Or if you insert the line lower in the list, the position you are moving the line to will be reduce by one after you remove the old line.</p>
+<p>The following code could be put into a <code>$moveLineInList</code> method with the appropriate parameters.</p>
+<pre class="code-block"><code>; If the "ToLineNum" is less than or equal to the "FromLineNum", then "ToLineNum" must be incremented.
+
+If ToLineNum&gt;=FromLineNum
+
+   Calculate ToLineNum as ToLineNum+1
+
+End If
+
+
+
+; If the "FromLineNum" is greater than or equal to the "ToLineNum", then "FromLineNum" must be incremented.
+
+If FromLineNum&gt;=ToLineNum
+
+   Calculate FromLineNum as FromLineNum+1
+
+End If
+
+
+
+; Add a line before the "ToLineNum" and immediately assign the "LineFrom" values to the new line.
+
+Do List.$addbefore(ToLineNum).$assignrow(List.[FromLineNum])
+
+
+
+; Remove the "FromLineNum" line.
+
+Do List.$remove(FromLineNum)</code></pre>
+
+<h3 id="setcurrentline" name="setcurrentline">Set current line</h3>
+<p>You can set the current line using <code>$line</code>, <code>$search</code>, <code>$first</code>, or <code>$next</code></p>
+<p>Remember that the <em>selected</em> line and the <em>current</em> line are <strong>not</strong> the same thing, they can be different. You can have 50 lines selected in a list and no current line. You can have a current line and no lines selected.</p>
+<p>You can set and get a value from a column in a list without setting the current line, but then you must specify the line number in your calculation.</p>
+<p><code>Calculate Value as List.[LineNum].ColName</code></p>
+<p>If the current line is set, you do not need to specify the line number.</p>
+<p><code>Calculate Value as List.ColName</code></p>
+<p>Be sure to always set the current line before you try to set or get column values. This is an easy mistake to make when you are first learning to use Omnis Studio.</p>
+<p>For row variable the one and only row is always the current row, you never need to set the current line for a row variable.</p>
+<p><code>Calculate Value as Row.ColName</code></p>
+<p><code>$line</code> tells you the current line number in the list. Using <code>$assign</code> you can set the current line.</p>
+<pre class="code-block"><code>; Set the current line to the value of LineNum, provided LineNum is between 1 and List.$linecount.
+
+Do List.$line.$assign(LineNum)
+
+
+
+; Set the current line to zero. No line selected.
+
+Do List.$line.$assign(0)
+
+
+
+; Set the current line to the last line in the list.
+
+Do List.$line.$assign($ref.$linecount)
+
+
+
+; Either of the following will tell you the current line.
+
+Calculate %L as List.$line
+
+Do List.$line Returns %L</code></pre>
+<p>The <code>$search</code> method with the parameters <code>1,0,0,0</code> will set the current line.<br>
+</p><pre class="code-block"><code>; Set the current line to the first line which matches the search criteria.
+
+Do List.$search($ref.ColName=Value,1,0,0,0)</code></pre>
+<p></p>
+<p>See the topic for <code>$search</code> or <strong>Search to Select/Deselect</strong> for more information.</p>
+<p>The <code>$first</code> method can be used to set the current line in a list.</p>
+<p><code>Do List.$first([kOnlySelectedNY,kBackwardsNY])</code></p>
+<pre class="code-block"><code>; Set current line to the first line in the list.
+
+Do List.$first()
+
+
+
+; Set current line to the first selected line in the list.
+
+Do List.$first(kTrue)
+
+
+
+; Set current line to the last line in the list.
+
+Do List.$first(kFalse,kTrue)
+
+
+
+; Set current line to the last selected line in the list.
+
+Do List.$first(kTrue,kTrue)</code></pre>
+<p>The <code>$next</code> method can be used to set the current line in a list.</p>
+<p><code>Do List.$next(LineN,[kOnlySelectedNY,kBackwardsNY])</code></p>
+<pre class="code-block"><code>; Set current line to the next line in the list, starting from the current line
+
+Do List.$next(0)
+
+
+
+; Set current line to the next selected line in the list.
+
+Do List.$next(0,kTrue) ;; (From current line, Selected lines)
+
+
+
+; Set current line to the next lines in the list, going backwards.
+
+Do List.$next(0,kFalse,kTrue) ;; (From current line, Selected lines, Backwards)
+
+
+
+; Set current line to the next selected line in the list, going backwards.
+
+Do List.$next(0,kTrue,kTrue) ;; (From current line, Selected lines, Backwards)</code></pre>
+<br>
+
+<h3 id="totals" name="totals">Totals</h3>
+<p>There are a number of notational commands for totaling columns in a list: <code>$total</code>, <code>$average</code>, <code>$maximum</code>, <code>$minimum</code></p>
+<pre class="code-block"><code>; Total of the values in a column of the list.
+
+Calculate Total as List.$cols.ColName.$total()
+
+
+
+; Average of the values in a column of the list.
+
+Calculate Average as List.$cols.ColName.$average()
+
+
+
+; Maximum of the values in a column of the list.
+
+Calculate Maximum as List.$cols.ColName.$maximum()
+
+
+
+; Minimum of the values in a column of the list.
+
+Calculate Minimum as List.$cols.ColName.$minimum()
+
+
+
+; Count the number of non-null values in a column of the list.
+
+Calculate Count as List.$cols.ColName.$count()
+
+
+
+; You can add the parameter kTrue to any of the above to include selected lines only.
+
+
+
+; Total value of the values in a column of the list, selected lines only.
+
+Calculate Total as List.$cols.ColName.$total(kTrue) ;; (Selected lines)
+
+
+
+; Count the number of non-null values in a column of the list, selected lines only.
+
+Calculate Count as List.$cols.ColName.$count(kTrue) ;; (Selected lines)</code></pre>
+<p>Use <code>$totc</code> to find the total number of selected lines in list.</p>
+<pre class="code-block"><code>; Number of selected lines in a list.
+
+Calculate %N as List.$totc(#LSEL)</code></pre>
+
+<h3 id="workingmessage" name="workingmessage">Working Message</h3>
+<p>The Omnis Studio built in <code>Working Message</code> has a number of parameters which allow you to show a progress bar when looping through a list. To show a progress bar in a loop do the following:</p>
+<ol>
+ <li>On a new line in the method editor, type: <kbd>Wor</kbd>, Omnis completes the line for you selecting <code>Working message</code> in the Omnis commands list.</li>
+ <li>Click the <strong>Configure</strong> button, this opens a dialog window were you can set various <strong>Title</strong> properties for your working message. </li>
+ <li>Click the <code>OK</code> button to accept the default settings. Omnis will enter the default settings in the working message's <strong>Title</strong> field.<br>
+<br>
+<code>Working/-1073735824,-1073735820;50;0;60</code></li>
+ <li>The syntax for the <code>Title</code> field is as follows:<br>
+<br>
+<code>Title text/start id,end id;speed;progress bar range;display delay</code></li>
+ <li>The <strong>F1 Help</strong> defines each <strong>Title</strong> field parameters as follows:</li><ul>
+ <li><code>start id</code> and <code>end id </code>specify a range of icon ids, which identify the icons drawn in the alternating sequence on the working message window. These are usually negative numbers, as each id is the sum of the icon id and the value of the constant <code>k16x16</code>, <code>k32x32</code> or <code>k48x48</code>, to indicate the size of the icon. These icons can come from <code>#ICONS</code> for the library, or <code>OmnisPic</code> or <code>UserPic</code>.</li>
+ <li><code>speed</code> indicates the time, in 1/60th second units, that an icon in the alternating sequence is displayed.</li>
+ <li><code>progress bar range</code> specifies the range of a progress bar. If you specify a non-zero value, then the working message window displays a progress bar, and each call to the <code>Working message</code> command increases the length of the bar until it reaches the range.</li>
+ <li><code>display delay</code> specifies the time in 1/60th second units, that must elapse before the working message window becomes visible. This allows you to use the <code>Working message</code> command in situations where the processing is sometimes very rapid, and in that case avoid the message displaying and disappearing almost immediately.</li>
+</ul>	<li>When putting the <code>Working message</code> in a loop, I normally calculate the <code>List.$linecount</code> to a local variable <code>%LN</code>, and the use <code>[%LN]</code> as the progress bar range parameter. (See the sample code in the demo below)</li>
+</ol><aside class="callout callout-tip" aria-label="Tip"><p class="callout-title">Tip</p>
+<p>Note</p>
+</aside><p>: You need to include <code>Redraw working message</code> in the loop if you have a variable in the <strong>Message</strong> field that changes for each cycle through the loop.</p>
+<aside class="callout callout-warning" aria-label="Warning"><p class="callout-title">Warning</p>
+<p><code>Redraw working message</code> slightly affects performance in a large loop (100,000+ lines). If you evaluated a variable in the working message text it severely affects performance. (as of Omnis Studio 4.2) Click the <strong>Run Demo</strong> button in the <strong>StudioTips Browser</strong> to see the speed differences.</p>
+</aside>
+<p class="footer">StudioTips Documentation - Copyright 2006 Vencor Software </p></div>
+</article>
+    <nav class="page-pager" aria-label="Page navigation"><a class="pager-previous" href="0_lists_all_contents.html"><span>Previous</span><strong>Lists (All Contents)</strong></a><a class="pager-next" href="2_lists_miscellaneous.html"><span>Next</span><strong>Lists Miscellaneous</strong></a></nav>
+    <footer class="site-footer">StudioTips documentation</footer>
+  </main>
+  <aside class="page-outline" aria-label="On this page">
+    <h2 id="page-outline-heading">On this page</h2><nav><ul><li class="outline-level-2"><a href="#lists">Lists</a></li><li class="outline-level-3"><a href="#definelist">Define List</a></li><li class="outline-level-3"><a href="#loopingthroughalist">Looping through a list</a></li><li class="outline-level-3"><a href="#movinglines">Moving Lines</a></li><li class="outline-level-3"><a href="#setcurrentline">Set current line</a></li><li class="outline-level-3"><a href="#totals">Totals</a></li><li class="outline-level-3"><a href="#workingmessage">Working Message</a></li></ul></nav>
+  </aside>
+</div>
+</body>
+</html>

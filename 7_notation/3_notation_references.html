@@ -1,0 +1,63 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/notation/notationreferences.html 
+ saved date: Thu Dec 17 2026 14:00:51 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Notation References</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}li{padding-bottom:10px}div.image_sideline{min-height:45px;margin-top:5px;margin-bottom:5px;border-top:1px solid silver;border-bottom:1px solid silver}div.image_sideline img{float:left;padding-top:5px;padding-bottom:5px}div.image_sideline p{padding-left:50px;margin-top:5px;margin-bottom:5px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/notation/notationreferences.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/notation/index.html> Notation </a> &nbsp; &gt; &nbsp; Notation References</p>
+<a name=notationreferences>
+<h2>Notation References</h2>
+<p>A reference is a variable of item reference type which is pointing to something in Omnis. A reference could be pointing to a window instance, window class, window object, object method, list variable...</p>
+<p>If you are using notation, you will either write very long notation strings or use references and write much shorter notation strings. You can use references to make your code more stable and efficient.</p>
+<p>REFERENCES EXPLAINED</p>
+<p>I still get confused by references. When to include $ref, when not to, and a few other issues. The following was taken from a list server posting by Tim Stewart. It should help your understanding.</p>
+Tim wrote a quick overview of the various references. The posting is listed in the sample code below.
+</a><a name=referencingobjectsinsidec>
+<h3>Referencing Objects inside Containers</h3>
+<p>Window objects inside container objects can be referenced notationally directly as window objects. You can leave the 'containers' out of the notation string, and the reference will still be valid. This also applies to subwindow window instance fields. The subwindow's fields become part of the parent window</p>
+<p>All of the following references are valid and will work</p>
+<p>Set reference rField to $cinst.$objs.SCROLLBOX.$objs.NESTEDSCROLLBOX.$objs.ENTRYFIELD<br>
+Do rField.$forecolor.$assign(kRed)</p>
+<p>Set reference rField to $cinst.$objs.SCROLLBOX.$objs.ENTRYFIELD<br>
+Do rField.$forecolor.$assign(kGreen)</p>
+Set reference rField to $cinst.$objs.ENTRYFIELD<br>
+Do rField.$forecolor.$assign(kCyan)
+</a><a name=setreferenceinconstruct>
+<h3>Set Reference in $construct</h3>
+<p>If you are going to use notation to manipulate the properties of any window object, an easy way to get a reference to that object is:</p>
+<ol>
+ <li>Add an item reference instance variable by the name of the field to the window class. (<span class=code>irFieldName</span>)</li>
+ <li>Add a <span class=code>$construct</span> method to the object, if one does not exist already.</li>
+ <li>As the first, and usually only, line of code in the <span class=code>$construct</span>:<br>
+<br>
+<span class=code>Set reference irFieldName to $cfield</span></li>
+</ol>
+<p>This will set the ivar reference to the correct field in a manner that is impervious to renaming of the object or even copying and pasting the object into another window.</p>
+<p><strong>Example</strong></p>
+<p>I might have a treelist object in a window and a class method named <span class=code>$buildTreeList</span>.</p>
+<p>The <span class=code>$construct</span> method of the treelist object has the following line of code in it:</p>
+<p><span class=code>Set reference irTree to $cfield </span></p>
+From the <span class=code>$buildTreeList</span> method I can execute any treelist methods and set any treelist properties using the ivar <span class=code>irTree</span>. If later on I move the treelist object into a scroll box or a tab pane object the <span class=code>$buildTreeList</span> code does not break because the treelist object's <span class=code>$construct</span> method always correctly sets the reference for <span class=code>irTree</span>.
+</a><a name=setreferencewithfindname>
+<h3>Set Reference with $findname</h3>
+<p>There are several ways which you can get or set a reference to something.</p>
+<ol>
+ <li><span class=code>Set reference</span> Omnis command</li>
+ <li>Return a reference from a notational string.</li>
+</ol>
+<p>Thanks to Mark Phillips I rarely use the "Set reference" Omnis command anymore.</p>
+<p>Mark taught me about <span class=code>$findname</span> and then testing the return value for null. I've been using it ever since.</p>
+<p>One advantage of using <span class=code>$findname</span> is that it doesn't get messed up by <span class=code>$</span> characters in a public method name.</p>
+<p>The following <span class=code>Set reference</span> will fail.<br>
+<span class=code>Set refererence $cclass.$methods.$construct to rMethod</span></p>
+<p>Using <span class=code>$findname</span> won't fail.<br>
+<span class=code>Do $cclass.$methods.$findname('$construct) Returns rMethod</span></p>
+<div class=image_sideline><img src=data:image/gif;base64,R0lGODlhIwAjANUAAK+cRunIGeHh4JWUif/WALCbPP/prf7UZP/TFbq3qevr6/7vzP/RAP/dAP7+/v/NAP/dDv/hC//hAP/omf/DAf/457mlTfT09LGtnNOsJPvVNv7gg+bEIfW+E//KJf3EDfr6+v/bWf3VI//ieM3Mxv/KA8yhGv/UQa6rl/zOR//LAP/RCf/HAMOcGv769vn+///IA+K9J+/u7rqyj//TAZmSZf/MB+fn5//LA/n6/vjFGv/8+v/aAOnp6f/ZAP///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8hkUZGYkRwOpfQos2hEscR0S8QEJI1I4cbd9goQnq8RQJWn3gZvLia/keeIfM52349eEj4EhDx1f0V5PggjEyE0Em2IXV8rC0MhBIeTeTwiO0MTkJKTgT4iLqE0YWNRbw49AHqLFUMbNDyRfneBcjSXQpk8rDeuW7CyDXIMBkIOGgTDurxfyjwMG0IVCD7DYQDFxzeyYL4hQgsra8q6xkoOvdYEJ1EGDN3K33ZS43r5PARE1Jpwz1uDaXA4lNtDwNKPEQXzNYAAjh8ACHvUDHrQ7FG3OXMkcNiFBINCkBoJYPuhgYaPj3wo7jMSK83Lm4QYHHCBgAaB6ps3G4xMYrIB0Jc5P5x44PMnUB4yj9QcRKgqDQY4UhzwwLSqV6Ekh5j0QaOsWQYMSmzI8aOCB7RmzRJAUJFIrJ5o8+b9sOBFlAMs9OolMLRLjKuCGTx4QKGvEMAPEqOlu08GAASKF2terIJFigUuDHwooWLzZgZZhgiwgOOBitewX5dgQaGDBwosWJCODftBBxSuFADQ8QCH8RLGcZQoAYN2bhjLkyufbiNDAlA/LiQo0MKE9+/gw4v/3qJADQEghICQQQLFgPfw48ufHz+BgAuuHIC4IENBj/8ABijggD0oIMMFILgzyRZBAAA7 alt=Warning><p>The <span class=code>$cclass.$methods.$findname</span> notation won't find any inherited superclass methods when you are in the subclass</p>
+</div>
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=setreferencewithfindname>
+</a>

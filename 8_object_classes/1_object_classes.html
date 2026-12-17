@@ -1,0 +1,121 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en style><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/objectclasses/objectclasses.html 
+ saved date: Thu Dec 17 2026 14:01:55 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Object Classes</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}li{padding-bottom:10px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.omcomment{color:red}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/objectclasses/objectclasses.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/objectclasses/index.html> Objectclasses </a> &nbsp; &gt; &nbsp; Object Classes</p>
+<a name=objectclasses>
+<h2>Object Classes</h2>
+<p>When I started learning Omnis Studio, I disliked object classes and couldn't see how they were supposed to be better than code classes. Code classes seemed so much easier to create, call, and use. After a year of working without object classes I attended my first Omnis conference and was <em>enlightened</em> by Geir Fjaerli on the beauty of object classes. His words <em>"Anything you can do with a code class, you can do better with an object class"</em> has proved true many times over.</p>
+Now object classes are my favorite!
+</a><a name=objectclassvscodeclass>
+<h3>Object Class vs. Code Class</h3>
+<p>There are several advantages that object classes have over code classes.</p>
+<ol>
+ <li>Object classes can have their own instance variables. This means you can send a bunch of data to an object class at different times, then later tell the object class to process the data. (Just be sure to hold the object class instance open). This gives you the flexibility of breaking a large process into logical steps, rather than having to prepare everything before hand and then sending a whole slug of parameters to a specific method. Also since the object class can store its own instance variable, onces you've told the object something (like a window instance reference) you don't have to keep sending the parameter to the same object class instance.</li>
+ <li>Object classes can extend task instances. If you try to create a table class instance inside a code class method, you will discover that inside the table class the task variables have vanished out of scope.</li>
+ <li>Object classes can have private methods. If you create a code class to handle a complex task and break the code into lots of subroutines you end up with a lot of <em>visible</em> methods when you want to use the code class. It is confusing trying to find the method you are supposed to call vs. the ones that you shouldn't call. If there is more than one developer working on the project, it is really hard to decide. With object classes you can hide all the subroutines by not prefixing them with <span class=code>$</span>. The methods which are to be called from outside are prefixed with <span class=code>$</span> and will show up in the <span class=nav>Interface manager</span>. The result is a class that has a very clear <em>public interface</em>, and is able to <em>hide</em> its subroutines from the public.<br>
+<br>
+Object-oriented code is like a road map. A road map is useful not only for what is shows, but just as much for the detail it <strong>doesn't</strong> show. Imagine trying to use a road map that not only gave you the roads, but also listed the topographic, demographic, and annual precipitation information ... not a very useful road map. The same goes for object-oriented programming ... you just want to show the information that is needed for using the object, not everything subroutine inside of the object.</li>
+</ol>Object classes, they're <strong>G-R-E-A-T </strong>! ! !
+</a><a name=objectclassinterface>
+<h3>Object Class Interface</h3>
+<p>Omnis has done a fantastic job on the developer interface for object classes.</p>
+<p>When you need to use an object class.</p>
+<ol>
+ <li>Create a variable of the scope you need.<br>
+<br>
+<li. set the variable type to <span class=code>Object or <span class=code>Object reference</span>.</li.></li>
+ <li>Set the variable subtype to the object class you wish to use. </li>
+ <li>Right-click on the variable and select <span class=nav>Interface manager</span> from the context menu. </li>
+ <li>Shazam! Omnis Studio opens the <span class=nav>Interface Manager</span> window which lists all the methods in the object class along with the parameters. </li>
+ <li>Type a <span class=code>Do</span> statement in your code.</li>
+ <li>Drag and drop a method from the <span class=code>Interface manager</span> ... Omnis Studio puts all the parameters in brackets for you!</li>
+</ol>
+<p>If you use good consistent naming conventions for your parameters, it will be very obvious to you (and others) what each parameter means. (See <span class=nav>StudioTips - Naming Conventions</span>)</p>
+You can use the <span class=nav>Interface Manager</span> to drag and drop methods from other types of classes, but you can't create a variable and right click on it, the way you can with object classes. (You can for table classes as of Omnis Studio v4.2)
+</a><a name=objectvsobjectreferencevariabletype>
+<h3>Object vs. Object Reference Variable Type</h3>
+<p>Omnis Studio v4.1 introduced the <em>Object reference</em> variable type. This gives you two options for the variable <span class=nav>Type</span>:</p>
+<ol>
+ <li><span class=nav>Object</span></li>
+ <li><span class=nav>Object reference</span></li>
+</ol>
+<p>When you use <span class=nav>Object</span> as the variable <span class=nav>Type</span>, Omnis Studio automatically creates an instance of the object class the first time you send a message to the object. The object instance is bound to the variable and is automatically closed when the variable is closed. If a local variable was used for the object instance, the object instance closes when the method is finished. The trouble with <span class=nav>Object</span> type instances is that it is very difficult to pass and store references to them in other instances. What often happens is that you end up with a <strong>new</strong> instance, rather then a reference to the original instance. To solve this problem Omnis Studio introduce the <span class=nav>Object reference</span> variable type.</p>
+<p>When you use <span class=nav>Object Reference</span> as the variable <span class=nav>Type</span>, you must use <span class=code>$newref</span> to create an instance of the object class.</p>
+<p><span class=code>Do $clib.$objects.ObjectClassName.$newref() Returns oObjRef</span></p>
+<p><span class=code>oObjRef</span> is a pointer to the object instance. The instance is given a life of its own in memory. You can now pass around and make as many copies of <span class=code>oObjRef</span> as you like. Everything points to the original instance of <span class=code>ObjectClassName</span>. Even though <span class=code>oObjRef</span> might be a local variable, the object instance will continue to live on after the method execution is finished. The object instance lives as long as the task which contains it is open. This makes it possible (and easy) to have several windows point to the data in a single object instance. Changing the data in the object instance will be reflected in all the windows which point to that instance. There is a downside to <span class=nav>Object Reference</span> object instances... you are responsible to delete the object instance if and when you are done with it. You use the <span class=code>$deleteref</span> method to close the instance.</p>
+<p><span class=code>Do oObjRef.$deleteref()</span></p>
+<p>If you forget to delete the object instances that you no longer need, and keep opening new ones, significant memory and resource leaks will occur.</p>
+<p>You can get a list of all <span class=nav>Object reference</span> instances using <span class=code>$listrefs</span>.</p>
+<p><span class=code>Do $listrefs() Returns List</span></p>
+<p>You can also check if an <span class=nav>Object reference</span> is valid using <span class=code>$validref</span>.</p>
+<p><span class=code>If oObjRef.$validref()</span></p>
+<p>You can copy a <span class=nav>Object Reference</span> object instance using <span class=code>$copyref</span></p>
+<p><span class=code>Calculate oObjRef2 as oObjRef.$copyref()</span></p>
+David Swain has written some excellent Omnis Technical Newsletters on Object Classes and Object vs. Object Reference variable types. </a><a href=http://www.omnis.net/technews/>www.omnis.net/technews/</a>
+<a name=objectclassesonthefly>
+<h3>Object Classes on-the-fly</h3>
+<p>You can call an object class method in a single line, without creating an object type variable.</p>
+<p>The syntax for doing this is as follows:</p>
+<p><span class=code>Do $libs.LibName.$objects.ClassName.$new().$MethodName(Parameters) Returns Value</span></p>
+<p>This single line of code will instantiate the object, call the method, return the value, and then close the object instance. Omnis Studio evaluates the first part up to (), then calls the method in the object, sending along the parameters if any.</p>
+<p><span class=code>Do</span> and <span class=code>Calculate</span> are equivalent, so the following line of code, though different in format is exactly the same as the previous "Do" statement.</p>
+<p>Calculate <span class=code>Value</span> as <span class=code>Do $libs.LibName.$objects.ClassName.$new().$MethodName(Parameters)</span></p>
+<p>If you have an object type variable which has the subtype empty (not pointed to an object) you can set the<br>
+subtype using the following syntax:</p>
+<p><span class=code>Do $libs.LibName.$objects.ClassName.$new() Returns oObjectVariable</span></p>
+<p>Once you've set the object type variable's subtype you can use the variable the way you normally would.</p>
+<p><span class=code>Do oObjectVariable.$MethodName(Parameters) Returns Value</span></p>
+You don't have to use objects on-the-fly. I use them in situations where the default object class might be substituted with a different object class. For example I may switch the object class I'm using inside a table class depending on the data base the application is currently connected to, or in a multi-library application I might look for an object class in the <span class=code>$clib</span> and point to it instead of the default object class in a base classes library.
+</a><a name=sharinganobjectinstance>
+<h3>Sharing an Object Instance</h3>
+<p>If you want to share an object instance with another class instance of any type, use the <span class=nav>Object Reference</span> variable <span class=nav>Type</span> and instantiate the object instance using <span class=code>$newref</span>.</p>
+<p>See the topic <span class=nav>Object vs. Object Reference Variable Type</span></p>
+Instead of setting item references to the object instance, you can receive and copy the Object Reference. All the copies of the <span class=nav>Object Reference</span> point to the <strong>same</strong> object instance.
+</a><a name=singletondesignpattern>
+<h3>Singleton Design Pattern</h3>
+<p>A <em>singleton</em> is an object that you want one and only one instance of. For more information on the <em>Singleton Design Pattern</em> see Wikipedia.</p>
+<p>If you want a <em>singleton</em> of an Omnis Studio object class the following technique recommended by Bruno Del Sol works quite nicely.</p>
+<p>You would add a method to your <span class=code>Startup_Task</span> with a method name like <span class=code>$getSingleton</span>.</p>
+<p>The <span class=code>$getSingleton</span> method would have the following code: (except for the DEMO ONLY lines)</p>
+<p class=code><span class=omcomment>; Check for any instances of the object.</span><br>
+If $clib.$objects.oSingleton.$insts.$count=0<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; No instance was found. Open a $newref instance.</span><br>
+&nbsp;&nbsp;&nbsp;Do $clib.$objects.oSingleton.$newref() Returns ObjRef<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; If you need to preset any properties in the singleton, you could do that here.</span><br>
+&nbsp;&nbsp;&nbsp;Do ObjRef.$initialize(Value1,Value2)<br>
+&nbsp;&nbsp;&nbsp;<br>
+Else<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; An instance was found. Get the object reference to the instance.</span><br>
+&nbsp;&nbsp;&nbsp;Calculate Row as $clib.$objects.oSingleton.$listrefs()<br>
+&nbsp;&nbsp;&nbsp;Calculate ObjRef as Row.C1<br>
+&nbsp;&nbsp;&nbsp;<br>
+End If<br>
+<br>
+<span class=omcomment>; Send a $doSomething message to the single instance. (DEMO ONLY)</span><br>
+Do ObjRef.$doSomething() <span class=omcomment>;; DEMO ONLY</span><br>
+<br>
+Quit method ObjRef</p>
+<p>To use the singleton you would do the following:</p>
+<p class=code><span class=omcomment>; Get a reference to the singleton</span><br>
+Do $ctask.$getSingleton() Returns ObjRef<br>
+If ObjRef.$validref<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Send a message to the singleton.</span><br>
+&nbsp;&nbsp;&nbsp;Do ObjRef.$doSomething()<br>
+&nbsp;&nbsp;&nbsp;<br>
+End If</p>
+<p>Click the <span class=code>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> window. There is a breakpoint in the demo code. You can step through the code.</p>
+The first time you run the demo the singleton instance will be opened using <span class=code>$newref</span>. The second time you run the demo, the single instance will be found in the <span class=code>$listrefs</span> and simply returned to you.
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=singletondesignpattern>
+</a>

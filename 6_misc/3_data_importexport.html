@@ -1,0 +1,211 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns=http://www.w3.org/1999/xhtml xml:lang=en lang=en style><!--
+ Page saved with SingleFile 
+ url: http://www.studiotips.net/docs/tips/misc/dataimportexport.html 
+ saved date: Thu Dec 17 2026 13:58:48 GMT+0000 (Hora padrão da Europa Ocidental)
+--><meta charset=utf-8>
+<title>StudioTips - Data Import/Export</title>
+<meta name=keywords content="omnis studio, raining data, studiotips documentation">
+<style>:root{--sf-img-0: url("data:image/gif;base64,R0lGODlhKgAqAOYAAP779++8dOqlRRYwgfz9/hkzg/HEhPjfvVtup/337+aTH+64bOmgOvLIjOqkQ+zu9fn6/OeYKv78+u60Y9jd6re/2Onr8/bXrf/+/Pf4+/327O63afvu3OaSHPTRn+aUIiE6h/bas/LFh/XVqLS91/zx4fHz+Pzz5r/G3WZ4rSY/ipumyfTOmueWJXeHtq641EVam/XSovnmy+ibMMrQ4+icMi9Hj0tfnvC9dxs1hOWQGv306VZppFBkofTQneidNfrr1pWixu2xXvjhwPLGiuurUOytVm9/semfOOmhPePm8B44huupTj1Tlv769PfbtVNnovvv3iQ9ieeXJ/njxtDV5vnnzvbZsDRMko2awp6py/XUpffduIKQvO7w9mx9sOqjQD9VmPC+edvf7O2zYay10uDk7ylCjMfO4TpQlebp8qOuzs3T5O61Zt7h7fnlyPLJj/PKkoWTvXGCs/PNl9Xa6RMugOWPF////wAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAqACoAAAf/gHiCg4SFhoeIiYqLjI2JJxcBCwIMNQITAT5Rjo0AMUx3oaKjoQxwCZyHGB4RpKUCCwGyAgJ3HwZOqYMcDqQdZCEaiAAHAQ5DuhcKoy0iqJ0xI5x0pAvCugAljRejHyG6ulbLoTNA4Kk7M6IR2uecG6Idb+6cMqPS9IIPi0aiG/mC1mhRxEFUix0AXwwgoUiEKCIAKxQoYEYRmFAKrrlDUcDOCkUJdISakI9GDjsIFlERdYVeFRB2bHhZtCWUjmfg6qiwMwANozihkrhzc8aOnSyNDIQSkohAIjU2jPZwyqhBKByJvlAtZAGLURUWHLEIZQARDTsVDD1oYnQACk5cqsgiQmCHRyETMIzakZOq4B0xhygMMEphUIYbem9sddSqzaEjel0IggBFrxQl4OA5MGSho9ElJgjQ1ZsW3IE7CgAUYuPZaJAUeu1IPoehxp0DhsrEHqw3DAR6Y7EaWhFbL4gx+SQgmSLhUJfidl4AxHPaAyLYeudMF9TgR3NDEEanybBd0IQGiDLAyFG4PB4ARWQgesDQvSAAC07YZ4Thier9AAYo4IAEIhIIADs=")}</style><style>#container{margin:0 auto;width:580px;text-align:left}body{text-align:center;font-family:"Times New Roman",Georgia,Times,serif;font-size:11pt}h2,h3{font-family:lucida grande,geneva,helvetica,arial,sans-serif}h2{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:0px 0px;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:20px;font-size:16pt;font-weight:bold}h3{font-size:14pt;font-weight:bold}li{padding-bottom:10px}div.image_sideline{min-height:45px;margin-top:5px;margin-bottom:5px;border-top:1px solid silver;border-bottom:1px solid silver}div.image_sideline img{float:left;padding-top:5px;padding-bottom:5px}div.image_sideline p{padding-left:50px;margin-top:5px;margin-bottom:5px}p.footer{background-image:var(--sf-img-0);background-repeat:no-repeat;background-position:bottom right;min-height:40px;padding-left:60px;padding-top:5px;padding-bottom:30px;font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-size:9pt}p.code{font-family:courier new,courier,monaco,monospace;font-size:9pt;color:black;border:1px solid silver;background:whitesmoke;padding:2px 5px 2px 5px}span.code{font-family:courier new,courier,monaco,monospace;font-size:10pt;color:black}span.omcomment{color:red}span.nav{font-family:lucida grande,geneva,helvetica,arial,sans-serif;font-weight:bold;font-size:9pt;color:black}</style>
+<meta name=referrer content=no-referrer><link rel=canonical href=http://www.studiotips.net/docs/tips/misc/dataimportexport.html><meta http-equiv=content-security-policy content="default-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'unsafe-inline'; media-src 'self' data:; script-src 'unsafe-inline' data:; object-src 'self' data:; frame-src 'self' data:; form-action 'none'; base-uri 'none';"></head>
+<body>
+<div id=container>
+<p><a href=http://www.studiotips.net/docs/tips/index.html> Tips </a> &nbsp; &gt; &nbsp; <a href=http://www.studiotips.net/docs/tips/misc/index.html> Misc </a> &nbsp; &gt; &nbsp; Data Import/Export</p>
+<a name=dataimportexport>
+<h2>Data Import/Export</h2>
+<p>Importing data in Omnis Studio is easy and extremely fast. You can import data from a file into a list variable. You simply define the list columns to match the order of the data you wish to import, then tell Omnis Studio to import the data. Once the data is imported into the list variable you can loop through the list and process the data.</p>
+This section covers topics relating to importing and exporting data, and includes sample code and demos.
+</a><a name=exportdatatofile>
+<h3>Export Data to File</h3>
+<p>The following sample code makes a list of classes in the current library, prompts the user to enter a file name and location, and then exports the data to the file.</p>
+<p class=code><span class=omcomment>; Create a list of classes in the current library.</span><br>
+Do $clib.$classes.$makelist($ref.$name,$ref.$classtype,$ref.$moddate) Returns List<br>
+Do List.$cols.1.$name.$assign('name')<br>
+Do List.$cols.2.$name.$assign('classtype')<br>
+Do List.$cols.3.$name.$assign('moddate')<br>
+<br>
+<span class=omcomment>; Prompt the user for a file name and location.</span><br>
+Calculate Title as "Save Export Records As"<br>
+Calculate cPath as "ClassesList.txt"<br>
+<span class=omcomment>; FileOps.$putfilename(path[,prompt,filter,initial-directory,appflags])</span><br>
+Do FileOps.$putfilename(cPath,Title) Returns bContinue<br>
+If bContinue<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Proceed with exporting the data to the file.</span><br>
+&nbsp;&nbsp;&nbsp;Begin reversible block<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Set print or export file name {[cPath]}<br>
+&nbsp;&nbsp;&nbsp;Prepare for export to file {Delimited (tabs)}<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;End reversible block<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Export the list to the file.</span><br>
+&nbsp;&nbsp;&nbsp;Export data List<br>
+&nbsp;&nbsp;&nbsp;End export<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Close print or export file<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {Open the exported file using Excel or another spreadsheet program to check the contents.////[cPath]}<br>
+End If<br>
+<br>
+Quit method kTrue</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> window to try out the code.
+</a><a name=importdatafromfile>
+<h3>Import Data from File</h3>
+<p>This method prompts the user to select an import file. The records are then imported into a predefined list variable.</p>
+<p class=code><span class=omcomment>; Make sure the exoprt data method has been run.</span><br>
+Yes/No message (Icon) {You must first run the 'Export Data' demo, before running this Import data demo.////Have you run the 'Export Data' demo?}<br>
+If flag true<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Define a list for importing the data.</span><br>
+&nbsp;&nbsp;&nbsp;Do List.$cols.$add('name',kCharacter,kSimplechar,500)<br>
+&nbsp;&nbsp;&nbsp;Do List.$cols.$add('classtype',kCharacter,kSimplechar,500)<br>
+&nbsp;&nbsp;&nbsp;Do List.$cols.3.$name.$assign('moddate')<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Prompt the user to select the file.</span><br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; $getfilename(path[,prompt,filter,initial-directory,appflags])</span><br>
+&nbsp;&nbsp;&nbsp;Calculate Title as "Select the import file"<br>
+&nbsp;&nbsp;&nbsp;Do FileOps.$getfilename(cPath,Title,'*.txt',cPath) Returns bContinue<br>
+&nbsp;&nbsp;&nbsp;If bContinue<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Begin reversible block<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Set import file name {[cPath]}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Prepare for import from file {Delimited (tabs)}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;End reversible block<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Import data List<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Close import file<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OK message (Icon,Sound bell) {The import list has [List.$linecount] records.}<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+End If<br>
+Quit method kTrue</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> window to try out the code.
+</a><a name=importingdatafromexcel>
+<h3>Importing Data from Excel</h3>
+<p>When importing multiple columns of data, I generally use a spreadsheet program like <span class=nav>Excel</span> to review and cleanup the data, and then save the spreadsheet as a tab delimited <em>text</em> file.</p>
+<p>You can then import the tab delimited text file into a list variable defined to match the <span class=nav>Excel</span> columns.</p>
+<p>There are some things you need to watch out with when importing data from text files saved from an Excel spreadsheet:</p>
+<ol>
+ <li><span class=nav>Excel</span> suppresses leading zeroes in fields that it regards as numbers. Thus Americal postal codes (aka ZIP codes) for the Eastern Coastal states are changed. Example: <span class=code>00123</span> becomes <span class=code>123</span>. This can be fixed with programming after import. <br>
+<br>
+<span class=code>Calculate Company.PostalCode as jst(ImportedPostalCode,'-6p0')</span></li>
+ <li>There is feature in <span class=nav>Excel</span> which counters its propensity to strip preceding zeros. It involves formatting the columns with this type of data to <span class=nav>Text</span>. When you open a text file in <span class=nav>Excel</span>, the three part wizard asks several questions. On the third page of the wizard, choose <span class=nav>Text</span> for the relevant column.</li>
+ <li>Always double check exported and imported dates. They can get messed up by <span class=nav>Excel</span> misreading the date columns.</li>
+</ol>
+</a><a name=includingcolumnnamesinexp>
+<h3>Including Column Names in Export File</h3>
+<p>You may want to include the column names at the top of your export data file. If all of the columns in your list variable were text columns you could simply add a line at the top of the list variable and calculate each column value to be the column name. However, there will be times when the list has date and number columns, so you need a better solution.</p>
+<p>One technique it to create a special column names row variable which has all character type columns and each column value in the row is the column name of the list variable which is being exported.</p>
+<p>You then first export the column names row variable, and then the actual export list variable.</p>
+<p>The following sample code demonstrates how this would be done.</p>
+<p class=code><span class=omcomment>; Create a list of classes in the current library.</span><br>
+Do $clib.$classes.$makelist($ref.$name,$ref.$classtype,$ref.$moddate) Returns List<br>
+Do List.$cols.1.$name.$assign('name')<br>
+Do List.$cols.2.$name.$assign('classtype')<br>
+Do List.$cols.3.$name.$assign('moddate')<br>
+<br>
+<span class=omcomment>; Prompt the user for a file name and location.</span><br>
+Calculate Title as "Save Export Records As"<br>
+Calculate cPath as "ClassesList.txt"<br>
+<span class=omcomment>; FileOps.$putfilename(path[,prompt,filter,initial-directory,appflags])</span><br>
+Do FileOps.$putfilename(cPath,Title) Returns bContinue<br>
+If bContinue<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Proceed with exporting the data to the file.</span><br>
+&nbsp;&nbsp;&nbsp;Begin reversible block<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Set print or export file name {[cPath]}<br>
+&nbsp;&nbsp;&nbsp;Prepare for export to file {Delimited (tabs)}<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;End reversible block<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Prepare a special row variable for exporting the column names.</span><br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Loop the the export list's columns.</span><br>
+&nbsp;&nbsp;&nbsp;Do List.$cols.$first() Returns rCol<br>
+&nbsp;&nbsp;&nbsp;While rCol<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class=omcomment>; Add a column to the row variable.</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do ColNamesRow.$cols.$add(rCol().$name,kCharacter,kSimplechar,1000)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class=omcomment>; Set the value in the row to be the column name.</span><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate ColNamesRow.[rCol().$name] as rCol().$name<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do List.$cols.$next(rCol) Returns rCol<br>
+&nbsp;&nbsp;&nbsp;End While<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Export the column names row.</span><br>
+&nbsp;&nbsp;&nbsp;Export data ColNamesRow<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Add an empty line to the top of the export list.</span><br>
+&nbsp;&nbsp;&nbsp;Do List.$addbefore(1)<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; Export the list to the file.</span><br>
+&nbsp;&nbsp;&nbsp;Export data List<br>
+&nbsp;&nbsp;&nbsp;End export<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;Close print or export file<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon) {Open the exported file using Excel or another spreadsheet program to check the contents.////[cPath]}<br>
+End If<br>
+<br>
+Quit method kTrue</p>
+<p>Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> window to try out the code.</p>
+<div class=image_sideline><img src="data:image/gif;base64,R0lGODlhIwAjANUAAOTk5Ojo6KGhofPz89LS0r29vdfX16Wlpc7OzpGRkZ2dnbm5ueDg4K6urrS0tI2NjeLi4ubm5n5+foaGhtjY2JaWllxcXNzc3Kmpqdra2sbGxpmZmcLCwnFxccrKynl5eczMzNDQ0MTExNTU1MjIyGFhYWdnZ4qKioODg97e3mxsbHV1de/v7/Hx8e3t7ff39/r6+vX19fv7+/j4+P39/erq6v7+/vz8/Ovr6/T09O7u7vb29vDw8Pn5+ezs7P///yH5BAAAAAAALAAAAAAjACMAAAb/wJ9wSCwaj8ikcslsOpu9C6iwWHAIgSfSNhIkBA2ORlPAbBKOrFbo+Rp2NKPMx6kI1E3W5hAZ2miAgTZCMwgJBU0EDx43PzcykJGSMjdxPAcKO0oGJww/MjChoqM9jUIwNDcLFS9IOg8XNjOztLWzNy4eDiIvM6ENDUgbIjQvxsfILzs3EAkmJhowxjADCQRGFAk5MzHd3t8xLwMVJiUgP98yBgmmQjYKJD0D8/T18zIcHRYONDn1OTkSGCDSYkKNHC0SKlzYIoePBxYSiGPY4kUZIiMq8ODBoqPHjywsqjBxIQbIjjkIJOgxhIMCFjpcyJwZUyYLHwksCNgxs6cL/x4XUAwYUkCBCxw1kibVoaMjjhYeOpgwwEOp1RouUqBo4U5EhRoBwobFEULAAQMwBZRIwEOs27A+Rkzg+oMGhQkA3uIAIVUCAwYSSmjQ8dYtnQQx3LlAESIAgMePfRQoJ4CDiQ8AIkDe/DgAGJZCdhy4A6F0aQA41HZAUeIADtOwT1+QQEHGEBgUPhAA8Lc3gBQSnplAwLu3cQYADmxoMcgdDwywLkifDsByCRQMpmuXzkDDCgozisAAMEEAhQwG0hugwKCCBQwM1MuncMGDBAcDmhPZQUHCBgIGECAgARRo0IEIFAw44AgGcCABBjjYZoQNA3AiQQECIqAhAQsgEJOChhqGQAACB6zQQACgHdEPBCUmsAAIGsIIAgge1OiBBhhIgIIGOKSYxAw4ILDBCigo4AAHSIrhAQkgVNBBAym00M4SN+QQAAENnLDCCh98wOUBGoBwQgM+wLBGXS/oAMAFCHBAxQEfoLDAAxrEcaYfMMywQwwD1NCFBBNccKcSNuyAg3Q52DkoEjRQMuWikEaqRBAAOw==" alt=Tip><p>One of the things you have to watch when including column names in the export file, is to <strong>not</strong> process them as <em>data</em> if you import the file. A technique I use for indentifying column names is to add XML style tags in the line before and after the column headings line.<br>
+<br>
+<span class=code><br>
+&lt;columnnames&gt;<br>
+Column1Name Column2Name Column3Name ...<br>
+&lt;/columnnames&gt;<br>
+</span></p>
+</div>
+</a><a name=exporttexttofile>
+<h3>Export Text to File</h3>
+<p>To export text to a file you can use the <span class=code>FileOps</span> <em>external</em> object.</p>
+<p>The following sample code export a string of text to a text file.</p>
+<p class=code><span class=omcomment>; Prompt the user for a file name and location.</span><br>
+Calculate Title as "Save Text as"<br>
+Calculate cPath as "TempText.txt"<br>
+<span class=omcomment>; FileOps.$putfilename(path[,prompt,filter,initial-directory,appflags])</span><br>
+Do FileOps.$putfilename(cPath,Title) Returns bContinue<br>
+If bContinue<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; oFileOpsExt.$createfile(cFile-path [,cFile-type,cCreator-type,bCreateres])</span><br>
+&nbsp;&nbsp;&nbsp;Do oFileOpsExt.$createfile(cPath) Returns FlagOK<br>
+&nbsp;&nbsp;&nbsp;If FlagOK<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Calculate Text as 'Hello World!'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do oFileOpsExt.$writefile(Text) Returns FlagOK<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;Do oFileOpsExt.$closefile()<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon,Sound bell) {The text '[Text]' has been exported to the file.}<br>
+End If<br>
+Quit method kTrue</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> window to try out the code.
+</a><a name=importtextfromfile>
+<h3>Import Text from File</h3>
+<p>To import text from a file you can use the <span class=code>FileOps</span> <em>external</em> object.</p>
+<p>The following sample code imports the contents of a text file into a character variable.</p>
+<p class=code><span class=omcomment>; Prompt the user to select the file.</span><br>
+<span class=omcomment>; $getfilename(path[,prompt,filter,initial-directory,appflags])</span><br>
+Calculate Title as "Select a text file to import"<br>
+Do FileOps.$getfilename(cPath,Title,'*.txt',cPath) Returns bContinue<br>
+If bContinue<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;<span class=omcomment>; oFileOpsExt.$openfile(cFile-path [,bReadonly])</span><br>
+&nbsp;&nbsp;&nbsp;Do oFileOpsExt.$openfile(cPath,bReadonly) Returns FlagOK<br>
+&nbsp;&nbsp;&nbsp;If FlagOK<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Do oFileOpsExt.$readfile(Text) Returns FlagOK<br>
+&nbsp;&nbsp;&nbsp;End If<br>
+&nbsp;&nbsp;&nbsp;Do oFileOpsExt.$closefile()<br>
+&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;OK message (Icon,Sound bell) {The file has been imported into a character variable.////There variable contains [len(Text)] characters.}<br>
+End If<br>
+Quit method kTrue</p>
+Click the <span class=nav>Run Demo</span> button in the <span class=nav>StudioTips Browser</span> window to try out the code.
+<p class=footer>StudioTips Documentation - Copyright 2006 Vencor Software </p></a></div><a name=importtextfromfile>
+</a>
