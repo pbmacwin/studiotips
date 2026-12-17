@@ -158,7 +158,9 @@ def source_files() -> list[Path]:
         )
         current_path = Path(current)
         for name in names:
-            if name.lower().endswith(".html"):
+            if name.lower().endswith(".html") and not (
+                current_path == ROOT and name.casefold() == "index.html"
+            ):
                 files.append(current_path / name)
     return sorted(
         files,
