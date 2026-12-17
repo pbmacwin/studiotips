@@ -9,6 +9,8 @@
   const sidebar = document.querySelector("#site-sidebar");
   const scrim = document.querySelector("[data-close-menu]");
   const indexUrl = root.dataset.searchIndex;
+  const sidebarModules = [...document.querySelectorAll(".sidebar-module[data-module]")];
+  const sidebarStateKey = "studiotips-sidebar-open";
 
   const normalize = (value) => value
     .normalize("NFD")
@@ -34,6 +36,40 @@
     }
   })();
   if (savedTheme === "light" || savedTheme === "dark") setTheme(savedTheme, false);
+
+  let savedSidebarState = null;
+  try {
+    const stored = sessionStorage.getItem(sidebarStateKey);
+    if (stored !== null) {
+      const modules = JSON.parse(stored);
+      if (Array.isArray(modules) && modules.every((module) => typeof module === "string")) {
+        savedSidebarState = new Set(modules);
+      }
+    }
+  } catch (error) {
+    console.warn("Could not restore the table-of-contents state.", error);
+  }
+
+  if (savedSidebarState) {
+    for (const module of sidebarModules) {
+      module.open = savedSidebarState.has(module.dataset.module);
+    }
+  }
+
+  function saveSidebarState() {
+    try {
+      const openModules = sidebarModules
+        .filter((module) => module.open)
+        .map((module) => module.dataset.module);
+      sessionStorage.setItem(sidebarStateKey, JSON.stringify(openModules));
+    } catch (error) {
+      console.warn("Could not save the table-of-contents state.", error);
+    }
+  }
+
+  for (const module of sidebarModules) {
+    module.addEventListener("toggle", saveSidebarState);
+  }
 
   themeToggle?.addEventListener("click", () => {
     const currentlyDark = root.dataset.theme

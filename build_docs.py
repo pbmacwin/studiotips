@@ -612,7 +612,8 @@ def page_shell(
                 f'{html.escape(str(entry["title"]))}</a></li>'
             )
         sidebars.append(
-            f'<details class="sidebar-module" open><summary>{html.escape(str(module["name"]))}</summary>'
+            f'<details class="sidebar-module" data-module="{html.escape(str(module["dir"]), quote=True)}" open>'
+            f'<summary>{html.escape(str(module["name"]))}</summary>'
             f'<ul>{"".join(links)}</ul></details>'
         )
     outline = "".join(
